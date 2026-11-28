@@ -1,10 +1,10 @@
 # Açık Sepet · ECB repricing experiment
 
-**Latest: 2026-11-27 (provisional month-to-date)** · 1593 comparable store-SKU quotes · 100.0% basket-weight coverage.
+**Latest: 2026-11-28 (provisional month-to-date)** · 1592 comparable store-SKU quotes · 100.0% basket-weight coverage.
 
-**Increased:** 25.62% · **Decreased:** 19.46% · **Unchanged:** 54.92%.
+**Increased:** 24.91% · **Decreased:** 20.55% · **Unchanged:** 54.54%.
 
-**Food-only increase frequency:** 25.80% · decrease frequency: 19.56%.
+**Food-only increase frequency:** 25.10% · decrease frequency: 21.00%.
 
 **Food breadth (categories with ≥10% increasing):** 100.0% of configured food weight.
 
@@ -12,25 +12,25 @@
 
 ![Food breadth over time](breadth.svg)
 
-**Quality warning:** 290 / 1596 raw matched quotations (18.2%) changed by ≥20%; 3 almost doubled. Promotions and other outliers remain under investigation.
+**Quality warning:** 276 / 1598 raw matched quotations (17.3%) changed by ≥20%; 3 almost doubled. Promotions and other outliers remain under investigation.
 
-**All-basket matched previous-month same-day change:** -3.04 pp (versus 2026-10-27).
+**All-basket matched previous-month same-day change:** -4.05 pp (versus 2026-10-28).
 
 
 | Category | Quotes | Increases | Decreases | Avg rise | Avg fall |
 |---|---:|---:|---:|---:|---:|
-| Ekmek, tahıllar ve makarna | 165 | 37.0% | 16.4% | +17.00% | -19.32% |
-| Et ve et ürünleri | 93 | 14.0% | 17.2% | +13.22% | -23.95% |
-| Balık ve deniz ürünleri | 29 | 20.7% | 3.4% | +36.41% | -42.86% |
-| Süt ürünleri ve yumurta | 230 | 42.6% | 7.8% | +9.09% | -13.46% |
-| Yağlar | 95 | 17.9% | 16.8% | +39.83% | -19.36% |
-| Meyve | 33 | 15.2% | 39.4% | +14.30% | -19.29% |
-| Sebze | 50 | 30.0% | 42.0% | +24.15% | -19.70% |
-| Şeker, tatlı ve atıştırmalık | 232 | 20.7% | 17.7% | +15.08% | -20.93% |
-| Diğer gıda | 163 | 21.5% | 16.6% | +22.41% | -14.69% |
-| Alkolsüz içecekler | 170 | 15.9% | 8.8% | +8.57% | -19.92% |
-| Ev temizlik sarf malzemeleri | 127 | 24.4% | 21.3% | +22.85% | -22.38% |
-| Kişisel bakım ve kağıt ürünleri | 206 | 23.8% | 14.1% | +16.38% | -29.82% |
+| Ekmek, tahıllar ve makarna | 161 | 35.4% | 16.8% | +17.33% | -19.23% |
+| Et ve et ürünleri | 94 | 12.8% | 20.2% | +13.47% | -22.79% |
+| Balık ve deniz ürünleri | 30 | 16.7% | 10.0% | +41.68% | -22.70% |
+| Süt ürünleri ve yumurta | 230 | 42.2% | 7.0% | +8.93% | -13.69% |
+| Yağlar | 94 | 18.1% | 16.0% | +39.83% | -18.91% |
+| Meyve | 34 | 14.7% | 41.2% | +14.30% | -19.73% |
+| Sebze | 50 | 30.0% | 46.0% | +25.47% | -20.80% |
+| Şeker, tatlı ve atıştırmalık | 234 | 21.4% | 16.7% | +14.80% | -21.47% |
+| Diğer gıda | 160 | 20.0% | 18.1% | +23.23% | -15.73% |
+| Alkolsüz içecekler | 169 | 16.6% | 11.2% | +9.43% | -18.71% |
+| Ev temizlik sarf malzemeleri | 131 | 24.4% | 18.3% | +22.92% | -21.33% |
+| Kişisel bakım ve kağıt ürünleri | 205 | 21.5% | 14.6% | +15.21% | -26.17% |
 
 Method: matched product **and** store, normalized price, same pack size;
 fresh source (≤1 day), previous month-end price within seven days,
