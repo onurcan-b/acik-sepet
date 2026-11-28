@@ -12417,27 +12417,112 @@
   },
   {
     "date": "2026-11-28",
-    "rows": 1562,
-    "source_updated_today": 0,
-    "source_within_3_days": 1562,
+    "rows": 1591,
+    "source_updated_today": 1578,
+    "source_within_3_days": 1591,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 1941,
-    "depot_source_updated_today": 0,
+    "depot_observations": 1983,
+    "depot_source_updated_today": 1970,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1271,
-    "auditable_skus": 1562,
+    "single_source_skus": 1294,
+    "auditable_skus": 1591,
     "source_age_days": {
-      "1": 1562
+      "0": 1578,
+      "1": 13
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-11-27",
-    "matched_slots": 1553,
-    "missing_slots": 2,
-    "new_slots": 9,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "matched_slots": 1541,
+    "missing_slots": 14,
+    "new_slots": 50,
+    "large_price_moves": [
+      {
+        "slot_id": "id:1OJK",
+        "title": "Nivea Men Deodorant Fresh Active 75 Ml",
+        "change_pct": 100.0
+      },
+      {
+        "slot_id": "id:1OTR",
+        "title": "Nivea Deodorant Fresh Natural Kadın 75 Ml",
+        "change_pct": 100.0
+      },
+      {
+        "slot_id": "id:1SJF",
+        "title": "Damla Doğal Kaynak Suyu 5 Lt",
+        "change_pct": -51.01
+      },
+      {
+        "slot_id": "id:1IOQ",
+        "title": "Fairy Sıvı Bulaşık Deterjanı 650 Ml",
+        "change_pct": 41.42
+      },
+      {
+        "slot_id": "id:033E",
+        "title": "Komili Natürel Sızma Zeytinyağı 1 Lt",
+        "change_pct": 35.47
+      },
+      {
+        "slot_id": "id:01PZ",
+        "title": "Domestos Çamaşır Suyu 1.25 Lt",
+        "change_pct": 34.68
+      },
+      {
+        "slot_id": "id:059W",
+        "title": "Işıl Doğal Katı Sabun 800 Gr",
+        "change_pct": 28.24
+      },
+      {
+        "slot_id": "id:0D47",
+        "title": "Nuh'un Ankara Vitaminli Arpa Şehriye 500 Gr",
+        "change_pct": 28.07
+      },
+      {
+        "slot_id": "id:025Q",
+        "title": "Uzman Kasap Poşetli Bütün Piliç 1 Kg",
+        "change_pct": -25.94
+      },
+      {
+        "slot_id": "id:0XRZ",
+        "title": "Eti Lifalif İnce Öğütülmüş Yulaf Ezmesi 350 Gr",
+        "change_pct": 25.79
+      },
+      {
+        "slot_id": "id:0G6N",
+        "title": "Maydanoz 1 Adet",
+        "change_pct": -25.06
+      },
+      {
+        "slot_id": "id:011I",
+        "title": "Saban Yeşil Mercimek 1 Kg",
+        "change_pct": 25.0
+      },
+      {
+        "slot_id": "id:1WHK",
+        "title": "Saka Doğal Mineralli Su 5 Lt",
+        "change_pct": -20.33
+      },
+      {
+        "slot_id": "id:1UZW",
+        "title": "Knorr Kremalı Domates Çorbası 69 Gr",
+        "change_pct": -20.2
+      },
+      {
+        "slot_id": "id:1MRO",
+        "title": "Sensodyne Ferah Nefes Diş Macunu 100 Ml",
+        "change_pct": -20.09
+      },
+      {
+        "slot_id": "id:1PMO",
+        "title": "Sensodyne-F Diş Macunu 100 Ml",
+        "change_pct": -20.09
+      },
+      {
+        "slot_id": "id:1JNW",
+        "title": "Kellogg's Corn Flakes Mısır Gevreği 650 Gr",
+        "change_pct": -20.08
+      }
+    ],
+    "warnings": []
   }
 ]
