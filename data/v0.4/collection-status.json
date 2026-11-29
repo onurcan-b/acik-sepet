@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-28",
-  "checked_at": "2026-11-28T17:25:14.055883+03:00",
-  "status": "published_with_retained_types",
+  "date": "2026-11-29",
+  "checked_at": "2026-11-29T05:19:47.235122+03:00",
+  "status": "published",
   "errors": [],
-  "source_updated_today": 1578,
-  "observed_skus": 1588,
+  "source_updated_today": 0,
+  "observed_skus": 1593,
   "recovered_types": [],
   "recovery": [],
   "observed_by_type": {
     "bread_white": 0,
     "bread_toast": 5,
     "bread_wholewheat": 6,
-    "flour_wheat": 19,
+    "flour_wheat": 22,
     "rice": 19,
     "bulgur": 18,
     "pasta_spaghetti": 4,
@@ -31,7 +31,7 @@
     "sausage": 20,
     "meatballs": 6,
     "tuna": 17,
-    "sardine": 0,
+    "sardine": 1,
     "smoked_salmon": 2,
     "salmon": 3,
     "frozen_fish": 10,
@@ -57,7 +57,7 @@
     "banana": 2,
     "apple": 4,
     "orange": 1,
-    "mandarin": 1,
+    "mandarin": 2,
     "lemon": 3,
     "pear": 2,
     "peach": 1,
@@ -138,30 +138,5 @@
     "paper_towel": 21,
     "wet_wipes": 9,
     "tissues": 11
-  },
-  "retained_same_day_types": [
-    {
-      "type_id": "nuts",
-      "label": "Kuruyemiş",
-      "reason": "Same-day coverage regression for nuts: 13 -> 10",
-      "new_observed_skus": 10,
-      "retained_skus": 13,
-      "collected_at": [
-        "2026-11-28T06:25:00.552122+03:00",
-        "2026-11-28T06:25:00.552135+03:00",
-        "2026-11-28T06:25:00.552139+03:00",
-        "2026-11-28T06:25:00.552141+03:00",
-        "2026-11-28T06:25:00.552143+03:00",
-        "2026-11-28T06:25:00.552145+03:00",
-        "2026-11-28T06:25:00.552147+03:00",
-        "2026-11-28T06:25:00.552150+03:00",
-        "2026-11-28T06:25:00.552152+03:00",
-        "2026-11-28T06:25:00.552154+03:00",
-        "2026-11-28T06:25:00.552156+03:00",
-        "2026-11-28T06:25:00.552158+03:00",
-        "2026-11-28T06:25:00.552160+03:00"
-      ]
-    }
-  ],
-  "published_skus": 1591
+  }
 }
