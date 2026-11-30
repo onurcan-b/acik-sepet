@@ -744983,13 +744983,13 @@
     },
     {
       "date": "2026-11-30",
-      "index": 104.2835,
+      "index": 104.5484,
       "coverage": 0.89,
       "common_coverage": 0.74,
       "previous_date": "2026-11-29",
       "headline_types": 88,
-      "headline_skus": 1430,
-      "collected_skus": 1610,
+      "headline_skus": 1422,
+      "collected_skus": 1597,
       "available_types": 104,
       "configured_types": 130,
       "missing_categories": [
@@ -745053,11 +745053,11 @@
           "available_types": 4,
           "contributing_types": 4,
           "configured_types": 6,
-          "contributing_skus": 32,
+          "contributing_skus": 31,
           "previous_date": "2026-11-29",
           "headline_contributor": true,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 32,
+          "fresh_within_1_day_skus": 31,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -745072,11 +745072,11 @@
           "available_types": 12,
           "contributing_types": 12,
           "configured_types": 13,
-          "contributing_skus": 216,
+          "contributing_skus": 213,
           "previous_date": "2026-11-29",
           "headline_contributor": true,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 216,
+          "fresh_within_1_day_skus": 213,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -745091,11 +745091,11 @@
           "available_types": 4,
           "contributing_types": 4,
           "configured_types": 5,
-          "contributing_skus": 82,
+          "contributing_skus": 81,
           "previous_date": "2026-11-29",
           "headline_contributor": true,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 82,
+          "fresh_within_1_day_skus": 81,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -745103,7 +745103,7 @@
         {
           "group_id": "fruit",
           "label": "Meyve",
-          "index": 81.8687,
+          "index": 82.6423,
           "weight": 0.08,
           "coverage": 0.692308,
           "common_coverage": 0.692308,
@@ -745141,18 +745141,18 @@
         {
           "group_id": "sugar_snacks",
           "label": "Şeker, tatlı ve atıştırmalık",
-          "index": 103.1995,
+          "index": 103.2253,
           "weight": 0.08,
           "coverage": 1.0,
           "common_coverage": 1.0,
           "available_types": 12,
           "contributing_types": 12,
           "configured_types": 12,
-          "contributing_skus": 217,
+          "contributing_skus": 216,
           "previous_date": "2026-11-29",
           "headline_contributor": true,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 217,
+          "fresh_within_1_day_skus": 216,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -745179,18 +745179,18 @@
         {
           "group_id": "drinks",
           "label": "Alkolsüz içecekler",
-          "index": 102.2253,
+          "index": 102.4273,
           "weight": 0.05,
           "coverage": 0.909091,
           "common_coverage": 0.909091,
           "available_types": 10,
           "contributing_types": 10,
           "configured_types": 11,
-          "contributing_skus": 178,
+          "contributing_skus": 176,
           "previous_date": "2026-11-29",
           "headline_contributor": true,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 178,
+          "fresh_within_1_day_skus": 176,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -745217,7 +745217,7 @@
         {
           "group_id": "personal_paper",
           "label": "Kişisel bakım ve kağıt ürünleri",
-          "index": 104.1776,
+          "index": 106.7962,
           "weight": 0.04,
           "coverage": 1.0,
           "common_coverage": 1.0,
@@ -745261,8 +745261,8 @@
             "primary": {
               "status": "complete",
               "pages": 3,
-              "raw_results": 55,
-              "unique_results": 55,
+              "raw_results": 54,
+              "unique_results": 54,
               "exhausted": true,
               "reason": "exhausted"
             },
@@ -745290,7 +745290,7 @@
             "accepted_candidates": 2,
             "rejections": {
               "category": 0,
-              "title": 48,
+              "title": 47,
               "quantity": 5,
               "unit_price": 0,
               "no_offers": 0
@@ -745522,14 +745522,14 @@
             "primary": {
               "status": "complete",
               "pages": 5,
-              "raw_results": 103,
-              "unique_results": 103,
+              "raw_results": 104,
+              "unique_results": 104,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 103,
+            "accepted_candidates": 104,
             "rejections": {
               "category": 0,
               "title": 0,
@@ -745543,7 +745543,7 @@
             "observed_skus": 17,
             "missing_skus": 13,
             "lost_depot_connections": 6,
-            "ready_candidates": 85,
+            "ready_candidates": 86,
             "insufficient_observed_products": false,
             "unavailable_replacements": 4,
             "below_target": false,
@@ -745552,7 +745552,7 @@
             "turnover_allowance": 6,
             "absence_complete": true
           },
-          "candidate_readiness": 85,
+          "candidate_readiness": 86,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 19,
           "freshness_unknown_skus": 0,
@@ -746010,8 +746010,8 @@
             "primary": {
               "status": "complete",
               "pages": 1,
-              "raw_results": 14,
-              "unique_results": 14,
+              "raw_results": 12,
+              "unique_results": 12,
               "exhausted": true,
               "reason": "exhausted"
             },
@@ -746019,18 +746019,18 @@
               {
                 "status": "complete",
                 "pages": 1,
-                "raw_results": 14,
-                "unique_results": 14,
+                "raw_results": 12,
+                "unique_results": 12,
                 "exhausted": true,
                 "reason": "exhausted",
                 "query": "kıyma"
               }
             ],
             "complete": true,
-            "accepted_candidates": 9,
+            "accepted_candidates": 8,
             "rejections": {
               "category": 0,
-              "title": 5,
+              "title": 4,
               "quantity": 0,
               "unit_price": 0,
               "no_offers": 0
@@ -746040,7 +746040,7 @@
             "min_skus": 5,
             "observed_skus": 7,
             "missing_skus": 5,
-            "lost_depot_connections": 2,
+            "lost_depot_connections": 1,
             "ready_candidates": 2,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
@@ -746062,7 +746062,7 @@
           "label": "Dana kuşbaşı / sote",
           "group": "meat",
           "index": 102.3755,
-          "observed_skus": 6,
+          "observed_skus": 5,
           "matched_skus": 5,
           "min_skus": 5,
           "target_skus": 20,
@@ -746117,9 +746117,9 @@
             "panel_size": 13,
             "target_skus": 20,
             "min_skus": 5,
-            "observed_skus": 8,
-            "missing_skus": 5,
-            "lost_depot_connections": 2,
+            "observed_skus": 6,
+            "missing_skus": 7,
+            "lost_depot_connections": 4,
             "ready_candidates": 3,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
@@ -746151,7 +746151,6 @@
           "contributing_skus": 0,
           "headline_contributor": false,
           "reasons": [
-            "lost_depot_connections",
             "unavailable_replacements",
             "rejected_title",
             "insufficient_observed_skus",
@@ -746161,8 +746160,8 @@
             "primary": {
               "status": "complete",
               "pages": 1,
-              "raw_results": 20,
-              "unique_results": 20,
+              "raw_results": 19,
+              "unique_results": 19,
               "exhausted": true,
               "reason": "exhausted"
             },
@@ -746170,8 +746169,8 @@
               {
                 "status": "complete",
                 "pages": 1,
-                "raw_results": 20,
-                "unique_results": 20,
+                "raw_results": 19,
+                "unique_results": 19,
                 "exhausted": true,
                 "reason": "exhausted",
                 "query": "göğüs"
@@ -746179,15 +746178,15 @@
               {
                 "status": "complete",
                 "pages": 1,
-                "raw_results": 20,
-                "unique_results": 20,
+                "raw_results": 19,
+                "unique_results": 19,
                 "exhausted": true,
                 "reason": "exhausted",
                 "query": "tavuk"
               }
             ],
             "complete": true,
-            "accepted_candidates": 1,
+            "accepted_candidates": 0,
             "rejections": {
               "category": 0,
               "title": 19,
@@ -746200,7 +746199,7 @@
             "min_skus": 5,
             "observed_skus": 0,
             "missing_skus": 1,
-            "lost_depot_connections": 1,
+            "lost_depot_connections": 0,
             "ready_candidates": 0,
             "insufficient_observed_products": true,
             "unavailable_replacements": 1,
@@ -746222,16 +746221,17 @@
           "label": "Tavuk but / baget",
           "group": "meat",
           "index": null,
-          "observed_skus": 2,
-          "matched_skus": 2,
+          "observed_skus": 1,
+          "matched_skus": 1,
           "min_skus": 5,
           "target_skus": 20,
-          "coverage": 0.4,
-          "common_coverage": 0.4,
+          "coverage": 0.2,
+          "common_coverage": 0.2,
           "previous_date": "2026-10-05",
           "contributing_skus": 0,
           "headline_contributor": false,
           "reasons": [
+            "lost_depot_connections",
             "rejected_title",
             "insufficient_observed_skus",
             "below_target"
@@ -746277,9 +746277,9 @@
             "panel_size": 5,
             "target_skus": 20,
             "min_skus": 5,
-            "observed_skus": 3,
-            "missing_skus": 2,
-            "lost_depot_connections": 0,
+            "observed_skus": 1,
+            "missing_skus": 4,
+            "lost_depot_connections": 2,
             "ready_candidates": 0,
             "insufficient_observed_products": true,
             "unavailable_replacements": 0,
@@ -746319,8 +746319,8 @@
             "primary": {
               "status": "complete",
               "pages": 1,
-              "raw_results": 20,
-              "unique_results": 20,
+              "raw_results": 21,
+              "unique_results": 21,
               "exhausted": true,
               "reason": "exhausted"
             },
@@ -746328,8 +746328,8 @@
               {
                 "status": "complete",
                 "pages": 1,
-                "raw_results": 20,
-                "unique_results": 20,
+                "raw_results": 21,
+                "unique_results": 21,
                 "exhausted": true,
                 "reason": "exhausted",
                 "query": "piliç"
@@ -746345,7 +746345,7 @@
               }
             ],
             "complete": true,
-            "accepted_candidates": 15,
+            "accepted_candidates": 16,
             "rejections": {
               "category": 0,
               "title": 5,
@@ -746356,8 +746356,8 @@
             "panel_size": 16,
             "target_skus": 16,
             "min_skus": 4,
-            "observed_skus": 12,
-            "missing_skus": 4,
+            "observed_skus": 13,
+            "missing_skus": 3,
             "lost_depot_connections": 0,
             "ready_candidates": 4,
             "insufficient_observed_products": false,
@@ -746479,14 +746479,14 @@
             "primary": {
               "status": "complete",
               "pages": 6,
-              "raw_results": 138,
-              "unique_results": 138,
+              "raw_results": 137,
+              "unique_results": 137,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 137,
+            "accepted_candidates": 136,
             "rejections": {
               "category": 0,
               "title": 1,
@@ -746500,7 +746500,7 @@
             "observed_skus": 18,
             "missing_skus": 10,
             "lost_depot_connections": 3,
-            "ready_candidates": 119,
+            "ready_candidates": 118,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
             "below_target": false,
@@ -746509,7 +746509,7 @@
             "turnover_allowance": 6,
             "absence_complete": true
           },
-          "candidate_readiness": 119,
+          "candidate_readiness": 118,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 21,
           "freshness_unknown_skus": 0,
@@ -746537,14 +746537,14 @@
             "primary": {
               "status": "complete",
               "pages": 4,
-              "raw_results": 92,
-              "unique_results": 92,
+              "raw_results": 90,
+              "unique_results": 90,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 92,
+            "accepted_candidates": 90,
             "rejections": {
               "category": 0,
               "title": 0,
@@ -746558,7 +746558,7 @@
             "observed_skus": 24,
             "missing_skus": 0,
             "lost_depot_connections": 0,
-            "ready_candidates": 68,
+            "ready_candidates": 66,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
             "below_target": false,
@@ -746567,7 +746567,7 @@
             "turnover_allowance": 5,
             "absence_complete": true
           },
-          "candidate_readiness": 68,
+          "candidate_readiness": 66,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 24,
           "freshness_unknown_skus": 0,
@@ -746668,18 +746668,18 @@
               {
                 "status": "complete",
                 "pages": 3,
-                "raw_results": 72,
-                "unique_results": 72,
+                "raw_results": 74,
+                "unique_results": 74,
                 "exhausted": true,
                 "reason": "exhausted",
                 "query": "köfte"
               }
             ],
             "complete": true,
-            "accepted_candidates": 53,
+            "accepted_candidates": 54,
             "rejections": {
               "category": 0,
-              "title": 19,
+              "title": 20,
               "quantity": 0,
               "unit_price": 0,
               "no_offers": 0
@@ -746690,7 +746690,7 @@
             "observed_skus": 10,
             "missing_skus": 7,
             "lost_depot_connections": 5,
-            "ready_candidates": 42,
+            "ready_candidates": 43,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
             "below_target": true,
@@ -746699,7 +746699,7 @@
             "turnover_allowance": 4,
             "absence_complete": true
           },
-          "candidate_readiness": 42,
+          "candidate_readiness": 43,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 6,
           "freshness_unknown_skus": 0,
@@ -746948,14 +746948,14 @@
           "label": "Dondurulmuş balık",
           "group": "fish",
           "index": 97.0146,
-          "observed_skus": 10,
-          "matched_skus": 10,
+          "observed_skus": 9,
+          "matched_skus": 9,
           "min_skus": 3,
           "target_skus": 12,
-          "coverage": 1.0,
-          "common_coverage": 1.0,
+          "coverage": 0.9,
+          "common_coverage": 0.9,
           "previous_date": "2026-11-29",
-          "contributing_skus": 10,
+          "contributing_skus": 9,
           "headline_contributor": true,
           "reasons": [
             "lost_depot_connections",
@@ -746967,14 +746967,14 @@
             "primary": {
               "status": "complete",
               "pages": 1,
-              "raw_results": 24,
-              "unique_results": 24,
+              "raw_results": 23,
+              "unique_results": 23,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 13,
+            "accepted_candidates": 12,
             "rejections": {
               "category": 0,
               "title": 11,
@@ -746985,8 +746985,8 @@
             "panel_size": 12,
             "target_skus": 12,
             "min_skus": 3,
-            "observed_skus": 10,
-            "missing_skus": 3,
+            "observed_skus": 9,
+            "missing_skus": 4,
             "lost_depot_connections": 1,
             "ready_candidates": 4,
             "insufficient_observed_products": false,
@@ -746999,7 +746999,7 @@
           },
           "candidate_readiness": 4,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 10,
+          "fresh_within_1_day_skus": 9,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -747090,10 +747090,10 @@
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 113,
+            "accepted_candidates": 112,
             "rejections": {
               "category": 0,
-              "title": 87,
+              "title": 88,
               "quantity": 0,
               "unit_price": 0,
               "no_offers": 0
@@ -747104,7 +747104,7 @@
             "observed_skus": 24,
             "missing_skus": 6,
             "lost_depot_connections": 3,
-            "ready_candidates": 92,
+            "ready_candidates": 91,
             "insufficient_observed_products": false,
             "unavailable_replacements": 1,
             "below_target": false,
@@ -747113,7 +747113,7 @@
             "turnover_allowance": 6,
             "absence_complete": false
           },
-          "candidate_readiness": 92,
+          "candidate_readiness": 91,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 24,
           "freshness_unknown_skus": 0,
@@ -747125,14 +747125,14 @@
           "label": "Laktozsuz süt",
           "group": "dairy_eggs",
           "index": 98.9572,
-          "observed_skus": 11,
-          "matched_skus": 11,
+          "observed_skus": 10,
+          "matched_skus": 10,
           "min_skus": 5,
           "target_skus": 20,
-          "coverage": 1.0,
-          "common_coverage": 1.0,
+          "coverage": 0.9091,
+          "common_coverage": 0.909091,
           "previous_date": "2026-11-29",
-          "contributing_skus": 11,
+          "contributing_skus": 10,
           "headline_contributor": true,
           "reasons": [
             "lost_depot_connections",
@@ -747144,14 +747144,14 @@
             "primary": {
               "status": "complete",
               "pages": 1,
-              "raw_results": 17,
-              "unique_results": 17,
+              "raw_results": 18,
+              "unique_results": 18,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 15,
+            "accepted_candidates": 16,
             "rejections": {
               "category": 0,
               "title": 2,
@@ -747164,7 +747164,7 @@
             "min_skus": 5,
             "observed_skus": 11,
             "missing_skus": 6,
-            "lost_depot_connections": 4,
+            "lost_depot_connections": 5,
             "ready_candidates": 1,
             "insufficient_observed_products": false,
             "unavailable_replacements": 3,
@@ -747176,7 +747176,7 @@
           },
           "candidate_readiness": 1,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 11,
+          "fresh_within_1_day_skus": 10,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -747213,10 +747213,10 @@
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 160,
+            "accepted_candidates": 161,
             "rejections": {
               "category": 0,
-              "title": 39,
+              "title": 38,
               "quantity": 1,
               "unit_price": 0,
               "no_offers": 0
@@ -747225,9 +747225,9 @@
             "target_skus": 30,
             "min_skus": 8,
             "observed_skus": 23,
-            "missing_skus": 8,
+            "missing_skus": 7,
             "lost_depot_connections": 4,
-            "ready_candidates": 139,
+            "ready_candidates": 140,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
             "below_target": false,
@@ -747236,7 +747236,7 @@
             "turnover_allowance": 6,
             "absence_complete": false
           },
-          "candidate_readiness": 139,
+          "candidate_readiness": 140,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 20,
           "freshness_unknown_skus": 0,
@@ -747248,14 +747248,14 @@
           "label": "Süzme yoğurt",
           "group": "dairy_eggs",
           "index": 102.0013,
-          "observed_skus": 9,
-          "matched_skus": 9,
+          "observed_skus": 8,
+          "matched_skus": 8,
           "min_skus": 6,
           "target_skus": 22,
-          "coverage": 1.0,
-          "common_coverage": 1.0,
+          "coverage": 0.8889,
+          "common_coverage": 0.888889,
           "previous_date": "2026-11-29",
-          "contributing_skus": 9,
+          "contributing_skus": 8,
           "headline_contributor": true,
           "reasons": [
             "lost_depot_connections",
@@ -747285,9 +747285,9 @@
             "panel_size": 13,
             "target_skus": 22,
             "min_skus": 6,
-            "observed_skus": 10,
-            "missing_skus": 3,
-            "lost_depot_connections": 3,
+            "observed_skus": 9,
+            "missing_skus": 4,
+            "lost_depot_connections": 4,
             "ready_candidates": 2,
             "insufficient_observed_products": false,
             "unavailable_replacements": 2,
@@ -747299,7 +747299,7 @@
           },
           "candidate_readiness": 2,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 9,
+          "fresh_within_1_day_skus": 8,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -747309,14 +747309,14 @@
           "label": "Ayran",
           "group": "dairy_eggs",
           "index": 104.2506,
-          "observed_skus": 21,
-          "matched_skus": 21,
+          "observed_skus": 20,
+          "matched_skus": 20,
           "min_skus": 6,
           "target_skus": 24,
-          "coverage": 1.0,
-          "common_coverage": 1.0,
+          "coverage": 0.9524,
+          "common_coverage": 0.952381,
           "previous_date": "2026-11-29",
-          "contributing_skus": 21,
+          "contributing_skus": 20,
           "headline_contributor": true,
           "reasons": [
             "lost_depot_connections",
@@ -747345,9 +747345,9 @@
             "panel_size": 24,
             "target_skus": 24,
             "min_skus": 6,
-            "observed_skus": 14,
-            "missing_skus": 10,
-            "lost_depot_connections": 9,
+            "observed_skus": 13,
+            "missing_skus": 11,
+            "lost_depot_connections": 10,
             "ready_candidates": 35,
             "insufficient_observed_products": false,
             "unavailable_replacements": 1,
@@ -747359,7 +747359,7 @@
           },
           "candidate_readiness": 35,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 21,
+          "fresh_within_1_day_skus": 20,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -747457,10 +747457,10 @@
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 108,
+            "accepted_candidates": 109,
             "rejections": {
               "category": 0,
-              "title": 90,
+              "title": 89,
               "quantity": 0,
               "unit_price": 0,
               "no_offers": 0
@@ -747471,7 +747471,7 @@
             "observed_skus": 20,
             "missing_skus": 10,
             "lost_depot_connections": 7,
-            "ready_candidates": 86,
+            "ready_candidates": 87,
             "insufficient_observed_products": false,
             "unavailable_replacements": 5,
             "below_target": false,
@@ -747480,7 +747480,7 @@
             "turnover_allowance": 6,
             "absence_complete": true
           },
-          "candidate_readiness": 86,
+          "candidate_readiness": 87,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 19,
           "freshness_unknown_skus": 0,
@@ -747673,12 +747673,12 @@
           "label": "Mozzarella",
           "group": "dairy_eggs",
           "index": null,
-          "observed_skus": 4,
-          "matched_skus": 3,
+          "observed_skus": 3,
+          "matched_skus": 2,
           "min_skus": 5,
           "target_skus": 18,
-          "coverage": 0.6,
-          "common_coverage": 0.6,
+          "coverage": 0.4,
+          "common_coverage": 0.4,
           "previous_date": "2026-11-04",
           "contributing_skus": 0,
           "headline_contributor": false,
@@ -747692,14 +747692,14 @@
             "primary": {
               "status": "complete",
               "pages": 1,
-              "raw_results": 6,
-              "unique_results": 6,
+              "raw_results": 5,
+              "unique_results": 5,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 6,
+            "accepted_candidates": 5,
             "rejections": {
               "category": 0,
               "title": 0,
@@ -747710,8 +747710,8 @@
             "panel_size": 7,
             "target_skus": 18,
             "min_skus": 5,
-            "observed_skus": 4,
-            "missing_skus": 3,
+            "observed_skus": 3,
+            "missing_skus": 4,
             "lost_depot_connections": 2,
             "ready_candidates": 1,
             "insufficient_observed_products": true,
@@ -747855,7 +747855,7 @@
           "label": "Ayçiçek yağı",
           "group": "oils_fats",
           "index": 99.627,
-          "observed_skus": 21,
+          "observed_skus": 22,
           "matched_skus": 21,
           "min_skus": 8,
           "target_skus": 30,
@@ -747874,14 +747874,14 @@
             "primary": {
               "status": "complete",
               "pages": 3,
-              "raw_results": 51,
-              "unique_results": 51,
+              "raw_results": 52,
+              "unique_results": 52,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 50,
+            "accepted_candidates": 51,
             "rejections": {
               "category": 0,
               "title": 1,
@@ -747892,9 +747892,9 @@
             "panel_size": 30,
             "target_skus": 30,
             "min_skus": 8,
-            "observed_skus": 24,
-            "missing_skus": 8,
-            "lost_depot_connections": 5,
+            "observed_skus": 26,
+            "missing_skus": 6,
+            "lost_depot_connections": 4,
             "ready_candidates": 26,
             "insufficient_observed_products": false,
             "unavailable_replacements": 1,
@@ -747916,14 +747916,14 @@
           "label": "Zeytinyağı",
           "group": "oils_fats",
           "index": 93.8772,
-          "observed_skus": 20,
-          "matched_skus": 20,
+          "observed_skus": 19,
+          "matched_skus": 19,
           "min_skus": 8,
           "target_skus": 30,
-          "coverage": 1.0,
-          "common_coverage": 1.0,
+          "coverage": 0.95,
+          "common_coverage": 0.95,
           "previous_date": "2026-11-29",
-          "contributing_skus": 20,
+          "contributing_skus": 19,
           "headline_contributor": true,
           "reasons": [
             "lost_depot_connections",
@@ -747952,10 +747952,10 @@
             "panel_size": 30,
             "target_skus": 30,
             "min_skus": 8,
-            "observed_skus": 23,
-            "missing_skus": 7,
+            "observed_skus": 22,
+            "missing_skus": 8,
             "lost_depot_connections": 4,
-            "ready_candidates": 56,
+            "ready_candidates": 57,
             "insufficient_observed_products": false,
             "unavailable_replacements": 1,
             "below_target": false,
@@ -747964,9 +747964,9 @@
             "turnover_allowance": 6,
             "absence_complete": true
           },
-          "candidate_readiness": 56,
+          "candidate_readiness": 57,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 20,
+          "fresh_within_1_day_skus": 19,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -748244,8 +748244,8 @@
             "primary": {
               "status": "complete",
               "pages": 1,
-              "raw_results": 9,
-              "unique_results": 9,
+              "raw_results": 8,
+              "unique_results": 8,
               "exhausted": true,
               "reason": "exhausted"
             },
@@ -748253,15 +748253,15 @@
               {
                 "status": "complete",
                 "pages": 1,
-                "raw_results": 9,
-                "unique_results": 9,
+                "raw_results": 8,
+                "unique_results": 8,
                 "exhausted": true,
                 "reason": "exhausted",
                 "query": "elma"
               }
             ],
             "complete": true,
-            "accepted_candidates": 9,
+            "accepted_candidates": 8,
             "rejections": {
               "category": 0,
               "title": 0,
@@ -748275,7 +748275,7 @@
             "observed_skus": 7,
             "missing_skus": 1,
             "lost_depot_connections": 1,
-            "ready_candidates": 4,
+            "ready_candidates": 3,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
             "below_target": true,
@@ -748284,7 +748284,7 @@
             "turnover_allowance": 3,
             "absence_complete": true
           },
-          "candidate_readiness": 4,
+          "candidate_readiness": 3,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 4,
           "freshness_unknown_skus": 0,
@@ -748364,7 +748364,7 @@
           "type_id": "mandarin",
           "label": "Mandalina",
           "group": "fruit",
-          "index": 124.959,
+          "index": 135.5865,
           "observed_skus": 2,
           "matched_skus": 2,
           "min_skus": 2,
@@ -748376,6 +748376,7 @@
           "headline_contributor": true,
           "reasons": [
             "lost_depot_connections",
+            "unavailable_replacements",
             "below_target"
           ],
           "collection": {
@@ -748410,12 +748411,12 @@
             "panel_size": 3,
             "target_skus": 8,
             "min_skus": 2,
-            "observed_skus": 2,
-            "missing_skus": 1,
-            "lost_depot_connections": 1,
+            "observed_skus": 1,
+            "missing_skus": 2,
+            "lost_depot_connections": 2,
             "ready_candidates": 1,
-            "insufficient_observed_products": false,
-            "unavailable_replacements": 0,
+            "insufficient_observed_products": true,
+            "unavailable_replacements": 1,
             "below_target": true,
             "additions_today": 1,
             "replacements_today": 0,
@@ -748450,8 +748451,8 @@
             "primary": {
               "status": "complete",
               "pages": 1,
-              "raw_results": 5,
-              "unique_results": 5,
+              "raw_results": 4,
+              "unique_results": 4,
               "exhausted": true,
               "reason": "exhausted"
             },
@@ -748459,15 +748460,15 @@
               {
                 "status": "complete",
                 "pages": 1,
-                "raw_results": 5,
-                "unique_results": 5,
+                "raw_results": 4,
+                "unique_results": 4,
                 "exhausted": true,
                 "reason": "exhausted",
                 "query": "limon"
               }
             ],
             "complete": true,
-            "accepted_candidates": 5,
+            "accepted_candidates": 4,
             "rejections": {
               "category": 0,
               "title": 0,
@@ -748481,7 +748482,7 @@
             "observed_skus": 4,
             "missing_skus": 1,
             "lost_depot_connections": 0,
-            "ready_candidates": 3,
+            "ready_candidates": 2,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
             "below_target": true,
@@ -748490,7 +748491,7 @@
             "turnover_allowance": 2,
             "absence_complete": true
           },
-          "candidate_readiness": 3,
+          "candidate_readiness": 2,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 3,
           "freshness_unknown_skus": 0,
@@ -749043,17 +749044,16 @@
           "label": "Domates",
           "group": "vegetables",
           "index": 140.6306,
-          "observed_skus": 7,
-          "matched_skus": 7,
+          "observed_skus": 6,
+          "matched_skus": 6,
           "min_skus": 3,
           "target_skus": 12,
-          "coverage": 1.0,
-          "common_coverage": 1.0,
+          "coverage": 0.8571,
+          "common_coverage": 0.857143,
           "previous_date": "2026-11-29",
           "contributing_skus": 0,
           "headline_contributor": false,
           "reasons": [
-            "lost_depot_connections",
             "rejected_title",
             "below_target",
             "outside_headline_link"
@@ -749090,9 +749090,9 @@
             "panel_size": 12,
             "target_skus": 12,
             "min_skus": 3,
-            "observed_skus": 7,
-            "missing_skus": 6,
-            "lost_depot_connections": 1,
+            "observed_skus": 8,
+            "missing_skus": 5,
+            "lost_depot_connections": 0,
             "ready_candidates": 1,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
@@ -749104,7 +749104,7 @@
           },
           "candidate_readiness": 1,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 7,
+          "fresh_within_1_day_skus": 6,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -749596,12 +749596,12 @@
           "label": "Kabak",
           "group": "vegetables",
           "index": 131.4599,
-          "observed_skus": 3,
-          "matched_skus": 3,
+          "observed_skus": 2,
+          "matched_skus": 2,
           "min_skus": 2,
           "target_skus": 8,
-          "coverage": 1.0,
-          "common_coverage": 1.0,
+          "coverage": 0.6667,
+          "common_coverage": 0.666667,
           "previous_date": "2026-11-29",
           "contributing_skus": 0,
           "headline_contributor": false,
@@ -749614,8 +749614,8 @@
             "primary": {
               "status": "complete",
               "pages": 1,
-              "raw_results": 4,
-              "unique_results": 4,
+              "raw_results": 3,
+              "unique_results": 3,
               "exhausted": true,
               "reason": "exhausted"
             },
@@ -749623,15 +749623,15 @@
               {
                 "status": "complete",
                 "pages": 1,
-                "raw_results": 4,
-                "unique_results": 4,
+                "raw_results": 3,
+                "unique_results": 3,
                 "exhausted": true,
                 "reason": "exhausted",
                 "query": "kabak"
               }
             ],
             "complete": true,
-            "accepted_candidates": 4,
+            "accepted_candidates": 3,
             "rejections": {
               "category": 0,
               "title": 0,
@@ -749642,11 +749642,11 @@
             "panel_size": 4,
             "target_skus": 8,
             "min_skus": 2,
-            "observed_skus": 2,
-            "missing_skus": 2,
+            "observed_skus": 1,
+            "missing_skus": 3,
             "lost_depot_connections": 2,
             "ready_candidates": 1,
-            "insufficient_observed_products": false,
+            "insufficient_observed_products": true,
             "unavailable_replacements": 0,
             "below_target": true,
             "additions_today": 1,
@@ -749656,7 +749656,7 @@
           },
           "candidate_readiness": 1,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 3,
+          "fresh_within_1_day_skus": 2,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -750233,14 +750233,14 @@
           "label": "Bal",
           "group": "sugar_snacks",
           "index": 101.0507,
-          "observed_skus": 12,
-          "matched_skus": 12,
+          "observed_skus": 11,
+          "matched_skus": 11,
           "min_skus": 7,
           "target_skus": 28,
-          "coverage": 1.0,
-          "common_coverage": 1.0,
+          "coverage": 0.9167,
+          "common_coverage": 0.916667,
           "previous_date": "2026-11-29",
-          "contributing_skus": 12,
+          "contributing_skus": 11,
           "headline_contributor": true,
           "reasons": [
             "lost_depot_connections",
@@ -750251,17 +750251,17 @@
             "primary": {
               "status": "complete",
               "pages": 7,
-              "raw_results": 162,
-              "unique_results": 162,
+              "raw_results": 160,
+              "unique_results": 160,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 64,
+            "accepted_candidates": 63,
             "rejections": {
               "category": 0,
-              "title": 98,
+              "title": 97,
               "quantity": 0,
               "unit_price": 0,
               "no_offers": 0
@@ -750269,8 +750269,8 @@
             "panel_size": 20,
             "target_skus": 28,
             "min_skus": 7,
-            "observed_skus": 15,
-            "missing_skus": 5,
+            "observed_skus": 14,
+            "missing_skus": 6,
             "lost_depot_connections": 4,
             "ready_candidates": 51,
             "insufficient_observed_products": false,
@@ -750283,7 +750283,7 @@
           },
           "candidate_readiness": 51,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 12,
+          "fresh_within_1_day_skus": 11,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -750312,17 +750312,17 @@
             "primary": {
               "status": "complete",
               "pages": 7,
-              "raw_results": 162,
-              "unique_results": 162,
+              "raw_results": 160,
+              "unique_results": 160,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 89,
+            "accepted_candidates": 88,
             "rejections": {
               "category": 0,
-              "title": 73,
+              "title": 72,
               "quantity": 0,
               "unit_price": 0,
               "no_offers": 0
@@ -750333,7 +750333,7 @@
             "observed_skus": 22,
             "missing_skus": 6,
             "lost_depot_connections": 5,
-            "ready_candidates": 66,
+            "ready_candidates": 65,
             "insufficient_observed_products": false,
             "unavailable_replacements": 2,
             "below_target": false,
@@ -750342,7 +750342,7 @@
             "turnover_allowance": 6,
             "absence_complete": true
           },
-          "candidate_readiness": 66,
+          "candidate_readiness": 65,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 20,
           "freshness_unknown_skus": 0,
@@ -750372,14 +750372,14 @@
             "primary": {
               "status": "complete",
               "pages": 4,
-              "raw_results": 82,
-              "unique_results": 82,
+              "raw_results": 87,
+              "unique_results": 87,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 82,
+            "accepted_candidates": 87,
             "rejections": {
               "category": 0,
               "title": 0,
@@ -750392,8 +750392,8 @@
             "min_skus": 8,
             "observed_skus": 24,
             "missing_skus": 6,
-            "lost_depot_connections": 3,
-            "ready_candidates": 60,
+            "lost_depot_connections": 4,
+            "ready_candidates": 63,
             "insufficient_observed_products": false,
             "unavailable_replacements": 1,
             "below_target": false,
@@ -750402,7 +750402,7 @@
             "turnover_allowance": 6,
             "absence_complete": true
           },
-          "candidate_readiness": 60,
+          "candidate_readiness": 63,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 24,
           "freshness_unknown_skus": 0,
@@ -750475,7 +750475,7 @@
           "type_id": "wafer",
           "label": "Gofret",
           "group": "sugar_snacks",
-          "index": 108.8607,
+          "index": 109.1876,
           "observed_skus": 19,
           "matched_skus": 19,
           "min_skus": 7,
@@ -750557,14 +750557,14 @@
             "primary": {
               "status": "complete",
               "pages": 3,
-              "raw_results": 73,
-              "unique_results": 73,
+              "raw_results": 74,
+              "unique_results": 74,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 50,
+            "accepted_candidates": 51,
             "rejections": {
               "category": 0,
               "title": 23,
@@ -750799,14 +750799,14 @@
             "primary": {
               "status": "complete",
               "pages": 3,
-              "raw_results": 52,
-              "unique_results": 52,
+              "raw_results": 53,
+              "unique_results": 53,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 52,
+            "accepted_candidates": 53,
             "rejections": {
               "category": 0,
               "title": 0,
@@ -750820,7 +750820,7 @@
             "observed_skus": 17,
             "missing_skus": 7,
             "lost_depot_connections": 3,
-            "ready_candidates": 33,
+            "ready_candidates": 34,
             "insufficient_observed_products": false,
             "unavailable_replacements": 3,
             "below_target": false,
@@ -750829,7 +750829,7 @@
             "turnover_allowance": 5,
             "absence_complete": true
           },
-          "candidate_readiness": 33,
+          "candidate_readiness": 34,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 23,
           "freshness_unknown_skus": 0,
@@ -751466,14 +751466,14 @@
             "primary": {
               "status": "complete",
               "pages": 4,
-              "raw_results": 76,
-              "unique_results": 76,
+              "raw_results": 75,
+              "unique_results": 75,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 76,
+            "accepted_candidates": 75,
             "rejections": {
               "category": 0,
               "title": 0,
@@ -751487,7 +751487,7 @@
             "observed_skus": 14,
             "missing_skus": 8,
             "lost_depot_connections": 4,
-            "ready_candidates": 57,
+            "ready_candidates": 56,
             "insufficient_observed_products": false,
             "unavailable_replacements": 2,
             "below_target": false,
@@ -751496,7 +751496,7 @@
             "turnover_allowance": 5,
             "absence_complete": true
           },
-          "candidate_readiness": 57,
+          "candidate_readiness": 56,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 20,
           "freshness_unknown_skus": 0,
@@ -751570,7 +751570,7 @@
           "label": "Türk kahvesi",
           "group": "drinks",
           "index": 97.5714,
-          "observed_skus": 21,
+          "observed_skus": 20,
           "matched_skus": 17,
           "min_skus": 7,
           "target_skus": 28,
@@ -751713,14 +751713,14 @@
             "primary": {
               "status": "complete",
               "pages": 4,
-              "raw_results": 75,
-              "unique_results": 75,
+              "raw_results": 76,
+              "unique_results": 76,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 35,
+            "accepted_candidates": 36,
             "rejections": {
               "category": 0,
               "title": 38,
@@ -751734,7 +751734,7 @@
             "observed_skus": 14,
             "missing_skus": 10,
             "lost_depot_connections": 6,
-            "ready_candidates": 16,
+            "ready_candidates": 17,
             "insufficient_observed_products": false,
             "unavailable_replacements": 1,
             "below_target": false,
@@ -751743,7 +751743,7 @@
             "turnover_allowance": 5,
             "absence_complete": true
           },
-          "candidate_readiness": 16,
+          "candidate_readiness": 17,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 16,
           "freshness_unknown_skus": 0,
@@ -751774,8 +751774,8 @@
             "primary": {
               "status": "complete",
               "pages": 5,
-              "raw_results": 110,
-              "unique_results": 110,
+              "raw_results": 112,
+              "unique_results": 112,
               "exhausted": true,
               "reason": "exhausted"
             },
@@ -751784,7 +751784,7 @@
             "accepted_candidates": 35,
             "rejections": {
               "category": 0,
-              "title": 75,
+              "title": 77,
               "quantity": 0,
               "unit_price": 0,
               "no_offers": 0
@@ -751898,14 +751898,14 @@
             "primary": {
               "status": "complete",
               "pages": 6,
-              "raw_results": 137,
-              "unique_results": 137,
+              "raw_results": 138,
+              "unique_results": 138,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 18,
+            "accepted_candidates": 19,
             "rejections": {
               "category": 0,
               "title": 119,
@@ -751939,15 +751939,15 @@
           "type_id": "mineral_water",
           "label": "Maden suyu",
           "group": "drinks",
-          "index": 97.0517,
-          "observed_skus": 18,
-          "matched_skus": 18,
+          "index": 97.8666,
+          "observed_skus": 17,
+          "matched_skus": 17,
           "min_skus": 6,
           "target_skus": 24,
-          "coverage": 1.0,
-          "common_coverage": 1.0,
+          "coverage": 0.9444,
+          "common_coverage": 0.944444,
           "previous_date": "2026-11-29",
-          "contributing_skus": 18,
+          "contributing_skus": 17,
           "headline_contributor": true,
           "reasons": [
             "lost_depot_connections",
@@ -751960,17 +751960,17 @@
             "primary": {
               "status": "complete",
               "pages": 6,
-              "raw_results": 141,
-              "unique_results": 141,
+              "raw_results": 142,
+              "unique_results": 142,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 103,
+            "accepted_candidates": 105,
             "rejections": {
               "category": 0,
-              "title": 34,
+              "title": 33,
               "quantity": 4,
               "unit_price": 0,
               "no_offers": 0
@@ -751981,7 +751981,7 @@
             "observed_skus": 17,
             "missing_skus": 7,
             "lost_depot_connections": 6,
-            "ready_candidates": 80,
+            "ready_candidates": 81,
             "insufficient_observed_products": false,
             "unavailable_replacements": 1,
             "below_target": false,
@@ -751990,9 +751990,9 @@
             "turnover_allowance": 5,
             "absence_complete": true
           },
-          "candidate_readiness": 80,
+          "candidate_readiness": 81,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 18,
+          "fresh_within_1_day_skus": 17,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -752001,15 +752001,15 @@
           "type_id": "water",
           "label": "İçme suyu",
           "group": "drinks",
-          "index": 97.3784,
-          "observed_skus": 23,
-          "matched_skus": 23,
+          "index": 97.8757,
+          "observed_skus": 22,
+          "matched_skus": 22,
           "min_skus": 6,
           "target_skus": 24,
-          "coverage": 1.0,
-          "common_coverage": 1.0,
+          "coverage": 0.9565,
+          "common_coverage": 0.956522,
           "previous_date": "2026-11-29",
-          "contributing_skus": 23,
+          "contributing_skus": 22,
           "headline_contributor": true,
           "reasons": [
             "lost_depot_connections",
@@ -752039,9 +752039,9 @@
             "panel_size": 24,
             "target_skus": 24,
             "min_skus": 6,
-            "observed_skus": 20,
-            "missing_skus": 4,
-            "lost_depot_connections": 3,
+            "observed_skus": 19,
+            "missing_skus": 5,
+            "lost_depot_connections": 4,
             "ready_candidates": 82,
             "insufficient_observed_products": false,
             "unavailable_replacements": 1,
@@ -752053,7 +752053,7 @@
           },
           "candidate_readiness": 82,
           "fresh_within_1_day_share": 1.0,
-          "fresh_within_1_day_skus": 23,
+          "fresh_within_1_day_skus": 22,
           "freshness_unknown_skus": 0,
           "source_within_3_days_share": 1.0,
           "future_source_skus": 0
@@ -752123,7 +752123,7 @@
           "type_id": "soda",
           "label": "Gazoz",
           "group": "drinks",
-          "index": 100.6861,
+          "index": 101.3165,
           "observed_skus": 20,
           "matched_skus": 20,
           "min_skus": 6,
@@ -752142,18 +752142,18 @@
           "collection": {
             "primary": {
               "status": "complete",
-              "pages": 6,
-              "raw_results": 148,
-              "unique_results": 148,
+              "pages": 7,
+              "raw_results": 151,
+              "unique_results": 151,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 65,
+            "accepted_candidates": 66,
             "rejections": {
               "category": 0,
-              "title": 83,
+              "title": 85,
               "quantity": 0,
               "unit_price": 0,
               "no_offers": 0
@@ -752506,14 +752506,14 @@
             "primary": {
               "status": "complete",
               "pages": 4,
-              "raw_results": 78,
-              "unique_results": 78,
+              "raw_results": 80,
+              "unique_results": 80,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 60,
+            "accepted_candidates": 62,
             "rejections": {
               "category": 0,
               "title": 7,
@@ -752527,7 +752527,7 @@
             "observed_skus": 19,
             "missing_skus": 5,
             "lost_depot_connections": 3,
-            "ready_candidates": 41,
+            "ready_candidates": 42,
             "insufficient_observed_products": false,
             "unavailable_replacements": 2,
             "below_target": false,
@@ -752536,7 +752536,7 @@
             "turnover_allowance": 5,
             "absence_complete": true
           },
-          "candidate_readiness": 41,
+          "candidate_readiness": 42,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 21,
           "freshness_unknown_skus": 0,
@@ -752568,8 +752568,8 @@
             "primary": {
               "status": "complete",
               "pages": 5,
-              "raw_results": 120,
-              "unique_results": 120,
+              "raw_results": 121,
+              "unique_results": 121,
               "exhausted": true,
               "reason": "exhausted"
             },
@@ -752578,7 +752578,7 @@
             "accepted_candidates": 47,
             "rejections": {
               "category": 0,
-              "title": 40,
+              "title": 41,
               "quantity": 33,
               "unit_price": 0,
               "no_offers": 0
@@ -752628,15 +752628,15 @@
           "collection": {
             "primary": {
               "status": "complete",
-              "pages": 3,
-              "raw_results": 74,
-              "unique_results": 74,
+              "pages": 4,
+              "raw_results": 76,
+              "unique_results": 76,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 73,
+            "accepted_candidates": 75,
             "rejections": {
               "category": 0,
               "title": 1,
@@ -752650,7 +752650,7 @@
             "observed_skus": 17,
             "missing_skus": 7,
             "lost_depot_connections": 3,
-            "ready_candidates": 53,
+            "ready_candidates": 55,
             "insufficient_observed_products": false,
             "unavailable_replacements": 1,
             "below_target": false,
@@ -752659,7 +752659,7 @@
             "turnover_allowance": 5,
             "absence_complete": true
           },
-          "candidate_readiness": 53,
+          "candidate_readiness": 55,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 21,
           "freshness_unknown_skus": 0,
@@ -752750,8 +752750,8 @@
             "primary": {
               "status": "complete",
               "pages": 2,
-              "raw_results": 47,
-              "unique_results": 47,
+              "raw_results": 46,
+              "unique_results": 46,
               "exhausted": true,
               "reason": "exhausted"
             },
@@ -752760,7 +752760,7 @@
             "accepted_candidates": 7,
             "rejections": {
               "category": 0,
-              "title": 40,
+              "title": 39,
               "quantity": 0,
               "unit_price": 0,
               "no_offers": 0
@@ -752911,7 +752911,7 @@
           "type_id": "soap_liquid",
           "label": "Sıvı sabun",
           "group": "personal_paper",
-          "index": 111.1803,
+          "index": 138.1113,
           "observed_skus": 21,
           "matched_skus": 16,
           "min_skus": 7,
@@ -752931,14 +752931,14 @@
             "primary": {
               "status": "complete",
               "pages": 4,
-              "raw_results": 92,
-              "unique_results": 92,
+              "raw_results": 93,
+              "unique_results": 93,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 81,
+            "accepted_candidates": 82,
             "rejections": {
               "category": 0,
               "title": 11,
@@ -752952,7 +752952,7 @@
             "observed_skus": 19,
             "missing_skus": 9,
             "lost_depot_connections": 5,
-            "ready_candidates": 59,
+            "ready_candidates": 60,
             "insufficient_observed_products": false,
             "unavailable_replacements": 2,
             "below_target": false,
@@ -752961,7 +752961,7 @@
             "turnover_allowance": 6,
             "absence_complete": true
           },
-          "candidate_readiness": 59,
+          "candidate_readiness": 60,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 16,
           "freshness_unknown_skus": 0,
@@ -752972,7 +752972,7 @@
           "type_id": "soap_bar",
           "label": "Kalıp sabun",
           "group": "personal_paper",
-          "index": 107.8787,
+          "index": 111.5749,
           "observed_skus": 24,
           "matched_skus": 24,
           "min_skus": 6,
@@ -752998,10 +752998,10 @@
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 102,
+            "accepted_candidates": 103,
             "rejections": {
               "category": 0,
-              "title": 7,
+              "title": 6,
               "quantity": 0,
               "unit_price": 0,
               "no_offers": 0
@@ -753052,14 +753052,14 @@
             "primary": {
               "status": "complete",
               "pages": 5,
-              "raw_results": 106,
-              "unique_results": 106,
+              "raw_results": 107,
+              "unique_results": 107,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 88,
+            "accepted_candidates": 89,
             "rejections": {
               "category": 0,
               "title": 14,
@@ -753073,7 +753073,7 @@
             "observed_skus": 22,
             "missing_skus": 6,
             "lost_depot_connections": 5,
-            "ready_candidates": 65,
+            "ready_candidates": 66,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
             "below_target": false,
@@ -753082,7 +753082,7 @@
             "turnover_allowance": 6,
             "absence_complete": true
           },
-          "candidate_readiness": 65,
+          "candidate_readiness": 66,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 21,
           "freshness_unknown_skus": 0,
@@ -753234,14 +753234,14 @@
             "primary": {
               "status": "complete",
               "pages": 2,
-              "raw_results": 45,
-              "unique_results": 45,
+              "raw_results": 46,
+              "unique_results": 46,
               "exhausted": true,
               "reason": "exhausted"
             },
             "aliases": [],
             "complete": true,
-            "accepted_candidates": 45,
+            "accepted_candidates": 46,
             "rejections": {
               "category": 0,
               "title": 0,
@@ -753255,7 +753255,7 @@
             "observed_skus": 20,
             "missing_skus": 11,
             "lost_depot_connections": 6,
-            "ready_candidates": 23,
+            "ready_candidates": 24,
             "insufficient_observed_products": false,
             "unavailable_replacements": 0,
             "below_target": false,
@@ -753264,7 +753264,7 @@
             "turnover_allowance": 6,
             "absence_complete": true
           },
-          "candidate_readiness": 23,
+          "candidate_readiness": 24,
           "fresh_within_1_day_share": 1.0,
           "fresh_within_1_day_skus": 21,
           "freshness_unknown_skus": 0,
@@ -753456,17 +753456,17 @@
         }
       ],
       "sources": {
-        "skus": 1430,
+        "skus": 1422,
         "retailer_count": 7,
         "depot_count": 23,
-        "single_depot_skus": 1155,
-        "single_depot_share": 0.807692,
-        "auditable_skus": 1430,
+        "single_depot_skus": 1147,
+        "single_depot_share": 0.80661,
+        "auditable_skus": 1422,
         "source_evidence_share": 1.0,
         "retailers": [
           {
             "market": "a101",
-            "skus": 79,
+            "skus": 78,
             "depots": 4
           },
           {
@@ -753476,27 +753476,27 @@
           },
           {
             "market": "carrefour",
-            "skus": 430,
+            "skus": 427,
             "depots": 5
           },
           {
             "market": "hakmar",
-            "skus": 223,
+            "skus": 222,
             "depots": 1
           },
           {
             "market": "migros",
-            "skus": 475,
+            "skus": 473,
             "depots": 5
           },
           {
             "market": "sok",
-            "skus": 236,
+            "skus": 235,
             "depots": 5
           },
           {
             "market": "tarim_kredi",
-            "skus": 68,
+            "skus": 67,
             "depots": 2
           }
         ],
@@ -753511,7 +753511,7 @@
             "source_id": "depot:a101-6815",
             "market": "a101",
             "depot_name": "Kostak Ümraniye",
-            "skus": 24
+            "skus": 23
           },
           {
             "source_id": "depot:a101-9324",
@@ -753535,7 +753535,7 @@
             "source_id": "depot:carrefour-1012",
             "market": "carrefour",
             "depot_name": "Istanbul Acıbadem Hıper",
-            "skus": 267
+            "skus": 266
           },
           {
             "source_id": "depot:carrefour-5036",
@@ -753547,7 +753547,7 @@
             "source_id": "depot:carrefour-5254",
             "market": "carrefour",
             "depot_name": "Istanbul Üsküdar Salacak Mını",
-            "skus": 148
+            "skus": 146
           },
           {
             "source_id": "depot:carrefour-5406",
@@ -753565,7 +753565,7 @@
             "source_id": "depot:hakmar-5521",
             "market": "hakmar",
             "depot_name": "Ahmediye  Üsküdar",
-            "skus": 223
+            "skus": 222
           },
           {
             "source_id": "depot:migros-1991",
@@ -753595,7 +753595,7 @@
             "source_id": "depot:migros-6679",
             "market": "migros",
             "depot_name": "Mjet Kadıköy Rasımpaşa Istanbu",
-            "skus": 11
+            "skus": 9
           },
           {
             "source_id": "depot:sok-1017",
@@ -753607,7 +753607,7 @@
             "source_id": "depot:sok-1432",
             "market": "sok",
             "depot_name": "Paşakapısı",
-            "skus": 6
+            "skus": 5
           },
           {
             "source_id": "depot:sok-4707",
@@ -753631,28 +753631,28 @@
             "source_id": "depot:tarim_kredi-5022",
             "market": "tarim_kredi",
             "depot_name": "Istanbul Kadıköy Market",
-            "skus": 17
+            "skus": 18
           },
           {
             "source_id": "depot:tarim_kredi-7488",
             "market": "tarim_kredi",
             "depot_name": "Istanbul Kadıköy Kızıltoprak",
-            "skus": 51
+            "skus": 49
           }
         ]
       },
       "collected_sources": {
-        "skus": 1610,
+        "skus": 1597,
         "retailer_count": 7,
         "depot_count": 24,
-        "single_depot_skus": 1304,
-        "single_depot_share": 0.809938,
-        "auditable_skus": 1610,
+        "single_depot_skus": 1291,
+        "single_depot_share": 0.808391,
+        "auditable_skus": 1597,
         "source_evidence_share": 1.0,
         "retailers": [
           {
             "market": "a101",
-            "skus": 90,
+            "skus": 89,
             "depots": 4
           },
           {
@@ -753662,27 +753662,27 @@
           },
           {
             "market": "carrefour",
-            "skus": 487,
+            "skus": 482,
             "depots": 5
           },
           {
             "market": "hakmar",
-            "skus": 253,
+            "skus": 249,
             "depots": 2
           },
           {
             "market": "migros",
-            "skus": 510,
+            "skus": 508,
             "depots": 5
           },
           {
             "market": "sok",
-            "skus": 260,
+            "skus": 258,
             "depots": 5
           },
           {
             "market": "tarim_kredi",
-            "skus": 81,
+            "skus": 80,
             "depots": 2
           }
         ],
@@ -753709,7 +753709,7 @@
             "source_id": "depot:a101-B317",
             "market": "a101",
             "depot_name": "Çiçekçi Üsküdar Istanbul",
-            "skus": 55
+            "skus": 54
           },
           {
             "source_id": "depot:bim-5712",
@@ -753721,7 +753721,7 @@
             "source_id": "depot:carrefour-1012",
             "market": "carrefour",
             "depot_name": "Istanbul Acıbadem Hıper",
-            "skus": 307
+            "skus": 304
           },
           {
             "source_id": "depot:carrefour-5036",
@@ -753733,7 +753733,7 @@
             "source_id": "depot:carrefour-5254",
             "market": "carrefour",
             "depot_name": "Istanbul Üsküdar Salacak Mını",
-            "skus": 164
+            "skus": 162
           },
           {
             "source_id": "depot:carrefour-5406",
@@ -753751,13 +753751,13 @@
             "source_id": "depot:hakmar-5521",
             "market": "hakmar",
             "depot_name": "Ahmediye  Üsküdar",
-            "skus": 251
+            "skus": 248
           },
           {
             "source_id": "depot:hakmar-5602",
             "market": "hakmar",
             "depot_name": "Selimpaşa  Üsküdar",
-            "skus": 2
+            "skus": 1
           },
           {
             "source_id": "depot:migros-1991",
@@ -753787,19 +753787,19 @@
             "source_id": "depot:migros-6679",
             "market": "migros",
             "depot_name": "Mjet Kadıköy Rasımpaşa Istanbu",
-            "skus": 12
+            "skus": 10
           },
           {
             "source_id": "depot:sok-1017",
             "market": "sok",
             "depot_name": "Selimiye",
-            "skus": 17
+            "skus": 16
           },
           {
             "source_id": "depot:sok-1432",
             "market": "sok",
             "depot_name": "Paşakapısı",
-            "skus": 6
+            "skus": 5
           },
           {
             "source_id": "depot:sok-4707",
@@ -753823,13 +753823,13 @@
             "source_id": "depot:tarim_kredi-5022",
             "market": "tarim_kredi",
             "depot_name": "Istanbul Kadıköy Market",
-            "skus": 18
+            "skus": 20
           },
           {
             "source_id": "depot:tarim_kredi-7488",
             "market": "tarim_kredi",
             "depot_name": "Istanbul Kadıköy Kızıltoprak",
-            "skus": 63
+            "skus": 60
           }
         ]
       },
@@ -753844,15 +753844,15 @@
         "policy_version": 1,
         "validated": false,
         "comparison": {
-          "legacy_observed_skus": 1610,
-          "proposed_observed_skus": 1523,
+          "legacy_observed_skus": 1597,
+          "proposed_observed_skus": 1514,
           "additions_today": 215,
           "replacements_today": 11,
           "status": "valid",
           "baseline_date": "2026-09-05",
           "legacy": {
-            "index": 104.2835,
-            "daily_change_pct": 0.0,
+            "index": 104.5484,
+            "daily_change_pct": 0.25401909218620844,
             "weighted_coverage": 0.89,
             "weighted_comparison_overlap": 0.74,
             "publishable_categories": [
@@ -753895,7 +753895,7 @@
                 "comparison_overlap": 0.8
               },
               "fruit": {
-                "index": 81.8687,
+                "index": 82.6423,
                 "available_coverage": 0.6923,
                 "comparison_overlap": 0.6923076923076923
               },
@@ -753905,7 +753905,7 @@
                 "comparison_overlap": 0.5294117647058824
               },
               "sugar_snacks": {
-                "index": 103.1995,
+                "index": 103.2253,
                 "available_coverage": 1.0,
                 "comparison_overlap": 1.0
               },
@@ -753915,7 +753915,7 @@
                 "comparison_overlap": 0.9
               },
               "drinks": {
-                "index": 102.2253,
+                "index": 102.4273,
                 "available_coverage": 0.9091,
                 "comparison_overlap": 0.9090909090909091
               },
@@ -753925,7 +753925,7 @@
                 "comparison_overlap": 0.8
               },
               "personal_paper": {
-                "index": 104.1776,
+                "index": 106.7962,
                 "available_coverage": 1.0,
                 "comparison_overlap": 1.0
               }
@@ -754007,8 +754007,8 @@
                 "publishable": false
               },
               "chicken_thigh": {
-                "coverage": 0.4,
-                "matched_slots": 2,
+                "coverage": 0.2,
+                "matched_slots": 1,
                 "publishable": false
               },
               "whole_chicken": {
@@ -754062,8 +754062,8 @@
                 "publishable": true
               },
               "frozen_fish": {
-                "coverage": 1.0,
-                "matched_slots": 10,
+                "coverage": 0.9,
+                "matched_slots": 9,
                 "publishable": true
               },
               "fish_fingers": {
@@ -754077,8 +754077,8 @@
                 "publishable": true
               },
               "milk_lactosefree": {
-                "coverage": 1.0,
-                "matched_slots": 11,
+                "coverage": 0.9091,
+                "matched_slots": 10,
                 "publishable": true
               },
               "yogurt": {
@@ -754087,13 +754087,13 @@
                 "publishable": true
               },
               "strained_yogurt": {
-                "coverage": 1.0,
-                "matched_slots": 9,
+                "coverage": 0.8889,
+                "matched_slots": 8,
                 "publishable": true
               },
               "ayran": {
-                "coverage": 1.0,
-                "matched_slots": 21,
+                "coverage": 0.9524,
+                "matched_slots": 20,
                 "publishable": true
               },
               "kefir": {
@@ -754122,8 +754122,8 @@
                 "publishable": true
               },
               "mozzarella": {
-                "coverage": 0.6,
-                "matched_slots": 3,
+                "coverage": 0.4,
+                "matched_slots": 2,
                 "publishable": false
               },
               "eggs": {
@@ -754142,8 +754142,8 @@
                 "publishable": true
               },
               "olive_oil": {
-                "coverage": 1.0,
-                "matched_slots": 20,
+                "coverage": 0.95,
+                "matched_slots": 19,
                 "publishable": true
               },
               "butter": {
@@ -754227,8 +754227,8 @@
                 "publishable": true
               },
               "tomato": {
-                "coverage": 1.0,
-                "matched_slots": 7,
+                "coverage": 0.8571,
+                "matched_slots": 6,
                 "publishable": true
               },
               "cherry_tomato": {
@@ -754267,8 +754267,8 @@
                 "publishable": true
               },
               "zucchini": {
-                "coverage": 1.0,
-                "matched_slots": 3,
+                "coverage": 0.6667,
+                "matched_slots": 2,
                 "publishable": true
               },
               "carrot": {
@@ -754317,8 +754317,8 @@
                 "publishable": true
               },
               "honey": {
-                "coverage": 1.0,
-                "matched_slots": 12,
+                "coverage": 0.9167,
+                "matched_slots": 11,
                 "publishable": true
               },
               "jam": {
@@ -754457,13 +754457,13 @@
                 "publishable": true
               },
               "mineral_water": {
-                "coverage": 1.0,
-                "matched_slots": 18,
+                "coverage": 0.9444,
+                "matched_slots": 17,
                 "publishable": true
               },
               "water": {
-                "coverage": 1.0,
-                "matched_slots": 23,
+                "coverage": 0.9565,
+                "matched_slots": 22,
                 "publishable": true
               },
               "energy_drink": {
@@ -754584,8 +754584,8 @@
             }
           },
           "proposed": {
-            "index": 105.0255,
-            "daily_change_pct": 0.7547093788493386,
+            "index": 105.1743,
+            "daily_change_pct": 0.897458527918582,
             "weighted_coverage": 0.62,
             "weighted_comparison_overlap": 0.62,
             "publishable_categories": [
@@ -754615,12 +754615,12 @@
                 "comparison_overlap": 0.5
               },
               "dairy_eggs": {
-                "index": 104.9973,
+                "index": 104.8782,
                 "available_coverage": 0.9231,
                 "comparison_overlap": 0.9230769230769231
               },
               "oils_fats": {
-                "index": 102.6817,
+                "index": 102.5605,
                 "available_coverage": 0.8,
                 "comparison_overlap": 0.8
               },
@@ -754635,17 +754635,17 @@
                 "comparison_overlap": 0.47058823529411764
               },
               "sugar_snacks": {
-                "index": 103.1354,
+                "index": 103.2037,
                 "available_coverage": 0.9167,
                 "comparison_overlap": 0.9166666666666666
               },
               "other_food": {
-                "index": 98.2128,
+                "index": 98.3133,
                 "available_coverage": 0.9,
                 "comparison_overlap": 0.9
               },
               "drinks": {
-                "index": 100.9433,
+                "index": 101.3104,
                 "available_coverage": 0.8182,
                 "comparison_overlap": 0.8181818181818182
               },
@@ -754655,7 +754655,7 @@
                 "comparison_overlap": 0.8
               },
               "personal_paper": {
-                "index": 104.688,
+                "index": 106.8595,
                 "available_coverage": 1.0,
                 "comparison_overlap": 1.0
               }
@@ -754737,8 +754737,8 @@
                 "publishable": false
               },
               "chicken_thigh": {
-                "coverage": 0.6,
-                "matched_slots": 3,
+                "coverage": 0.2,
+                "matched_slots": 1,
                 "publishable": false
               },
               "whole_chicken": {
@@ -754792,8 +754792,8 @@
                 "publishable": true
               },
               "frozen_fish": {
-                "coverage": 0.8,
-                "matched_slots": 8,
+                "coverage": 0.7,
+                "matched_slots": 7,
                 "publishable": true
               },
               "fish_fingers": {
@@ -754817,13 +754817,13 @@
                 "publishable": true
               },
               "strained_yogurt": {
-                "coverage": 0.7778,
-                "matched_slots": 7,
+                "coverage": 0.6667,
+                "matched_slots": 6,
                 "publishable": true
               },
               "ayran": {
-                "coverage": 0.619,
-                "matched_slots": 13,
+                "coverage": 0.5714,
+                "matched_slots": 12,
                 "publishable": true
               },
               "kefir": {
@@ -754852,8 +754852,8 @@
                 "publishable": true
               },
               "mozzarella": {
-                "coverage": 0.6,
-                "matched_slots": 3,
+                "coverage": 0.4,
+                "matched_slots": 2,
                 "publishable": false
               },
               "eggs": {
@@ -754867,13 +754867,13 @@
                 "publishable": true
               },
               "sunflower_oil": {
-                "coverage": 0.8571,
-                "matched_slots": 18,
+                "coverage": 0.9048,
+                "matched_slots": 19,
                 "publishable": true
               },
               "olive_oil": {
-                "coverage": 0.8,
-                "matched_slots": 16,
+                "coverage": 0.75,
+                "matched_slots": 15,
                 "publishable": true
               },
               "butter": {
@@ -754907,8 +754907,8 @@
                 "publishable": false
               },
               "mandarin": {
-                "coverage": 0.5,
-                "matched_slots": 1,
+                "coverage": 0.0,
+                "matched_slots": 0,
                 "publishable": false
               },
               "lemon": {
@@ -754997,8 +754997,8 @@
                 "publishable": true
               },
               "zucchini": {
-                "coverage": 0.3333,
-                "matched_slots": 1,
+                "coverage": 0.0,
+                "matched_slots": 0,
                 "publishable": false
               },
               "carrot": {
@@ -755047,8 +755047,8 @@
                 "publishable": true
               },
               "honey": {
-                "coverage": 0.75,
-                "matched_slots": 9,
+                "coverage": 0.6667,
+                "matched_slots": 8,
                 "publishable": true
               },
               "jam": {
@@ -755192,8 +755192,8 @@
                 "publishable": true
               },
               "water": {
-                "coverage": 0.8696,
-                "matched_slots": 20,
+                "coverage": 0.8261,
+                "matched_slots": 19,
                 "publishable": true
               },
               "energy_drink": {
@@ -755313,15 +755313,15 @@
               }
             }
           },
-          "index_difference_points": 0.7419999999999902,
+          "index_difference_points": 0.6259000000000015,
           "weighted_coverage_difference": -0.27
         }
       },
-      "daily_change_pct": 0.0,
-      "change_7d_pct": 0.424005,
-      "change_30d_pct": 1.334267,
+      "daily_change_pct": 0.254019,
+      "change_7d_pct": 0.679101,
+      "change_30d_pct": 1.591676,
       "fresh_within_1_day_share": 1.0,
-      "fresh_within_1_day_skus": 1430,
+      "fresh_within_1_day_skus": 1422,
       "freshness_unknown_skus": 0,
       "source_within_3_days_share": 1.0,
       "future_source_skus": 0
@@ -755329,13 +755329,13 @@
   ],
   "latest": {
     "date": "2026-11-30",
-    "index": 104.2835,
+    "index": 104.5484,
     "coverage": 0.89,
     "common_coverage": 0.74,
     "previous_date": "2026-11-29",
     "headline_types": 88,
-    "headline_skus": 1430,
-    "collected_skus": 1610,
+    "headline_skus": 1422,
+    "collected_skus": 1597,
     "available_types": 104,
     "configured_types": 130,
     "missing_categories": [
@@ -755399,11 +755399,11 @@
         "available_types": 4,
         "contributing_types": 4,
         "configured_types": 6,
-        "contributing_skus": 32,
+        "contributing_skus": 31,
         "previous_date": "2026-11-29",
         "headline_contributor": true,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 32,
+        "fresh_within_1_day_skus": 31,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -755418,11 +755418,11 @@
         "available_types": 12,
         "contributing_types": 12,
         "configured_types": 13,
-        "contributing_skus": 216,
+        "contributing_skus": 213,
         "previous_date": "2026-11-29",
         "headline_contributor": true,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 216,
+        "fresh_within_1_day_skus": 213,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -755437,11 +755437,11 @@
         "available_types": 4,
         "contributing_types": 4,
         "configured_types": 5,
-        "contributing_skus": 82,
+        "contributing_skus": 81,
         "previous_date": "2026-11-29",
         "headline_contributor": true,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 82,
+        "fresh_within_1_day_skus": 81,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -755449,7 +755449,7 @@
       {
         "group_id": "fruit",
         "label": "Meyve",
-        "index": 81.8687,
+        "index": 82.6423,
         "weight": 0.08,
         "coverage": 0.692308,
         "common_coverage": 0.692308,
@@ -755487,18 +755487,18 @@
       {
         "group_id": "sugar_snacks",
         "label": "Şeker, tatlı ve atıştırmalık",
-        "index": 103.1995,
+        "index": 103.2253,
         "weight": 0.08,
         "coverage": 1.0,
         "common_coverage": 1.0,
         "available_types": 12,
         "contributing_types": 12,
         "configured_types": 12,
-        "contributing_skus": 217,
+        "contributing_skus": 216,
         "previous_date": "2026-11-29",
         "headline_contributor": true,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 217,
+        "fresh_within_1_day_skus": 216,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -755525,18 +755525,18 @@
       {
         "group_id": "drinks",
         "label": "Alkolsüz içecekler",
-        "index": 102.2253,
+        "index": 102.4273,
         "weight": 0.05,
         "coverage": 0.909091,
         "common_coverage": 0.909091,
         "available_types": 10,
         "contributing_types": 10,
         "configured_types": 11,
-        "contributing_skus": 178,
+        "contributing_skus": 176,
         "previous_date": "2026-11-29",
         "headline_contributor": true,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 178,
+        "fresh_within_1_day_skus": 176,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -755563,7 +755563,7 @@
       {
         "group_id": "personal_paper",
         "label": "Kişisel bakım ve kağıt ürünleri",
-        "index": 104.1776,
+        "index": 106.7962,
         "weight": 0.04,
         "coverage": 1.0,
         "common_coverage": 1.0,
@@ -755607,8 +755607,8 @@
           "primary": {
             "status": "complete",
             "pages": 3,
-            "raw_results": 55,
-            "unique_results": 55,
+            "raw_results": 54,
+            "unique_results": 54,
             "exhausted": true,
             "reason": "exhausted"
           },
@@ -755636,7 +755636,7 @@
           "accepted_candidates": 2,
           "rejections": {
             "category": 0,
-            "title": 48,
+            "title": 47,
             "quantity": 5,
             "unit_price": 0,
             "no_offers": 0
@@ -755868,14 +755868,14 @@
           "primary": {
             "status": "complete",
             "pages": 5,
-            "raw_results": 103,
-            "unique_results": 103,
+            "raw_results": 104,
+            "unique_results": 104,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 103,
+          "accepted_candidates": 104,
           "rejections": {
             "category": 0,
             "title": 0,
@@ -755889,7 +755889,7 @@
           "observed_skus": 17,
           "missing_skus": 13,
           "lost_depot_connections": 6,
-          "ready_candidates": 85,
+          "ready_candidates": 86,
           "insufficient_observed_products": false,
           "unavailable_replacements": 4,
           "below_target": false,
@@ -755898,7 +755898,7 @@
           "turnover_allowance": 6,
           "absence_complete": true
         },
-        "candidate_readiness": 85,
+        "candidate_readiness": 86,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 19,
         "freshness_unknown_skus": 0,
@@ -756356,8 +756356,8 @@
           "primary": {
             "status": "complete",
             "pages": 1,
-            "raw_results": 14,
-            "unique_results": 14,
+            "raw_results": 12,
+            "unique_results": 12,
             "exhausted": true,
             "reason": "exhausted"
           },
@@ -756365,18 +756365,18 @@
             {
               "status": "complete",
               "pages": 1,
-              "raw_results": 14,
-              "unique_results": 14,
+              "raw_results": 12,
+              "unique_results": 12,
               "exhausted": true,
               "reason": "exhausted",
               "query": "kıyma"
             }
           ],
           "complete": true,
-          "accepted_candidates": 9,
+          "accepted_candidates": 8,
           "rejections": {
             "category": 0,
-            "title": 5,
+            "title": 4,
             "quantity": 0,
             "unit_price": 0,
             "no_offers": 0
@@ -756386,7 +756386,7 @@
           "min_skus": 5,
           "observed_skus": 7,
           "missing_skus": 5,
-          "lost_depot_connections": 2,
+          "lost_depot_connections": 1,
           "ready_candidates": 2,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
@@ -756408,7 +756408,7 @@
         "label": "Dana kuşbaşı / sote",
         "group": "meat",
         "index": 102.3755,
-        "observed_skus": 6,
+        "observed_skus": 5,
         "matched_skus": 5,
         "min_skus": 5,
         "target_skus": 20,
@@ -756463,9 +756463,9 @@
           "panel_size": 13,
           "target_skus": 20,
           "min_skus": 5,
-          "observed_skus": 8,
-          "missing_skus": 5,
-          "lost_depot_connections": 2,
+          "observed_skus": 6,
+          "missing_skus": 7,
+          "lost_depot_connections": 4,
           "ready_candidates": 3,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
@@ -756497,7 +756497,6 @@
         "contributing_skus": 0,
         "headline_contributor": false,
         "reasons": [
-          "lost_depot_connections",
           "unavailable_replacements",
           "rejected_title",
           "insufficient_observed_skus",
@@ -756507,8 +756506,8 @@
           "primary": {
             "status": "complete",
             "pages": 1,
-            "raw_results": 20,
-            "unique_results": 20,
+            "raw_results": 19,
+            "unique_results": 19,
             "exhausted": true,
             "reason": "exhausted"
           },
@@ -756516,8 +756515,8 @@
             {
               "status": "complete",
               "pages": 1,
-              "raw_results": 20,
-              "unique_results": 20,
+              "raw_results": 19,
+              "unique_results": 19,
               "exhausted": true,
               "reason": "exhausted",
               "query": "göğüs"
@@ -756525,15 +756524,15 @@
             {
               "status": "complete",
               "pages": 1,
-              "raw_results": 20,
-              "unique_results": 20,
+              "raw_results": 19,
+              "unique_results": 19,
               "exhausted": true,
               "reason": "exhausted",
               "query": "tavuk"
             }
           ],
           "complete": true,
-          "accepted_candidates": 1,
+          "accepted_candidates": 0,
           "rejections": {
             "category": 0,
             "title": 19,
@@ -756546,7 +756545,7 @@
           "min_skus": 5,
           "observed_skus": 0,
           "missing_skus": 1,
-          "lost_depot_connections": 1,
+          "lost_depot_connections": 0,
           "ready_candidates": 0,
           "insufficient_observed_products": true,
           "unavailable_replacements": 1,
@@ -756568,16 +756567,17 @@
         "label": "Tavuk but / baget",
         "group": "meat",
         "index": null,
-        "observed_skus": 2,
-        "matched_skus": 2,
+        "observed_skus": 1,
+        "matched_skus": 1,
         "min_skus": 5,
         "target_skus": 20,
-        "coverage": 0.4,
-        "common_coverage": 0.4,
+        "coverage": 0.2,
+        "common_coverage": 0.2,
         "previous_date": "2026-10-05",
         "contributing_skus": 0,
         "headline_contributor": false,
         "reasons": [
+          "lost_depot_connections",
           "rejected_title",
           "insufficient_observed_skus",
           "below_target"
@@ -756623,9 +756623,9 @@
           "panel_size": 5,
           "target_skus": 20,
           "min_skus": 5,
-          "observed_skus": 3,
-          "missing_skus": 2,
-          "lost_depot_connections": 0,
+          "observed_skus": 1,
+          "missing_skus": 4,
+          "lost_depot_connections": 2,
           "ready_candidates": 0,
           "insufficient_observed_products": true,
           "unavailable_replacements": 0,
@@ -756665,8 +756665,8 @@
           "primary": {
             "status": "complete",
             "pages": 1,
-            "raw_results": 20,
-            "unique_results": 20,
+            "raw_results": 21,
+            "unique_results": 21,
             "exhausted": true,
             "reason": "exhausted"
           },
@@ -756674,8 +756674,8 @@
             {
               "status": "complete",
               "pages": 1,
-              "raw_results": 20,
-              "unique_results": 20,
+              "raw_results": 21,
+              "unique_results": 21,
               "exhausted": true,
               "reason": "exhausted",
               "query": "piliç"
@@ -756691,7 +756691,7 @@
             }
           ],
           "complete": true,
-          "accepted_candidates": 15,
+          "accepted_candidates": 16,
           "rejections": {
             "category": 0,
             "title": 5,
@@ -756702,8 +756702,8 @@
           "panel_size": 16,
           "target_skus": 16,
           "min_skus": 4,
-          "observed_skus": 12,
-          "missing_skus": 4,
+          "observed_skus": 13,
+          "missing_skus": 3,
           "lost_depot_connections": 0,
           "ready_candidates": 4,
           "insufficient_observed_products": false,
@@ -756825,14 +756825,14 @@
           "primary": {
             "status": "complete",
             "pages": 6,
-            "raw_results": 138,
-            "unique_results": 138,
+            "raw_results": 137,
+            "unique_results": 137,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 137,
+          "accepted_candidates": 136,
           "rejections": {
             "category": 0,
             "title": 1,
@@ -756846,7 +756846,7 @@
           "observed_skus": 18,
           "missing_skus": 10,
           "lost_depot_connections": 3,
-          "ready_candidates": 119,
+          "ready_candidates": 118,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
           "below_target": false,
@@ -756855,7 +756855,7 @@
           "turnover_allowance": 6,
           "absence_complete": true
         },
-        "candidate_readiness": 119,
+        "candidate_readiness": 118,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 21,
         "freshness_unknown_skus": 0,
@@ -756883,14 +756883,14 @@
           "primary": {
             "status": "complete",
             "pages": 4,
-            "raw_results": 92,
-            "unique_results": 92,
+            "raw_results": 90,
+            "unique_results": 90,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 92,
+          "accepted_candidates": 90,
           "rejections": {
             "category": 0,
             "title": 0,
@@ -756904,7 +756904,7 @@
           "observed_skus": 24,
           "missing_skus": 0,
           "lost_depot_connections": 0,
-          "ready_candidates": 68,
+          "ready_candidates": 66,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
           "below_target": false,
@@ -756913,7 +756913,7 @@
           "turnover_allowance": 5,
           "absence_complete": true
         },
-        "candidate_readiness": 68,
+        "candidate_readiness": 66,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 24,
         "freshness_unknown_skus": 0,
@@ -757014,18 +757014,18 @@
             {
               "status": "complete",
               "pages": 3,
-              "raw_results": 72,
-              "unique_results": 72,
+              "raw_results": 74,
+              "unique_results": 74,
               "exhausted": true,
               "reason": "exhausted",
               "query": "köfte"
             }
           ],
           "complete": true,
-          "accepted_candidates": 53,
+          "accepted_candidates": 54,
           "rejections": {
             "category": 0,
-            "title": 19,
+            "title": 20,
             "quantity": 0,
             "unit_price": 0,
             "no_offers": 0
@@ -757036,7 +757036,7 @@
           "observed_skus": 10,
           "missing_skus": 7,
           "lost_depot_connections": 5,
-          "ready_candidates": 42,
+          "ready_candidates": 43,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
           "below_target": true,
@@ -757045,7 +757045,7 @@
           "turnover_allowance": 4,
           "absence_complete": true
         },
-        "candidate_readiness": 42,
+        "candidate_readiness": 43,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 6,
         "freshness_unknown_skus": 0,
@@ -757294,14 +757294,14 @@
         "label": "Dondurulmuş balık",
         "group": "fish",
         "index": 97.0146,
-        "observed_skus": 10,
-        "matched_skus": 10,
+        "observed_skus": 9,
+        "matched_skus": 9,
         "min_skus": 3,
         "target_skus": 12,
-        "coverage": 1.0,
-        "common_coverage": 1.0,
+        "coverage": 0.9,
+        "common_coverage": 0.9,
         "previous_date": "2026-11-29",
-        "contributing_skus": 10,
+        "contributing_skus": 9,
         "headline_contributor": true,
         "reasons": [
           "lost_depot_connections",
@@ -757313,14 +757313,14 @@
           "primary": {
             "status": "complete",
             "pages": 1,
-            "raw_results": 24,
-            "unique_results": 24,
+            "raw_results": 23,
+            "unique_results": 23,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 13,
+          "accepted_candidates": 12,
           "rejections": {
             "category": 0,
             "title": 11,
@@ -757331,8 +757331,8 @@
           "panel_size": 12,
           "target_skus": 12,
           "min_skus": 3,
-          "observed_skus": 10,
-          "missing_skus": 3,
+          "observed_skus": 9,
+          "missing_skus": 4,
           "lost_depot_connections": 1,
           "ready_candidates": 4,
           "insufficient_observed_products": false,
@@ -757345,7 +757345,7 @@
         },
         "candidate_readiness": 4,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 10,
+        "fresh_within_1_day_skus": 9,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -757436,10 +757436,10 @@
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 113,
+          "accepted_candidates": 112,
           "rejections": {
             "category": 0,
-            "title": 87,
+            "title": 88,
             "quantity": 0,
             "unit_price": 0,
             "no_offers": 0
@@ -757450,7 +757450,7 @@
           "observed_skus": 24,
           "missing_skus": 6,
           "lost_depot_connections": 3,
-          "ready_candidates": 92,
+          "ready_candidates": 91,
           "insufficient_observed_products": false,
           "unavailable_replacements": 1,
           "below_target": false,
@@ -757459,7 +757459,7 @@
           "turnover_allowance": 6,
           "absence_complete": false
         },
-        "candidate_readiness": 92,
+        "candidate_readiness": 91,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 24,
         "freshness_unknown_skus": 0,
@@ -757471,14 +757471,14 @@
         "label": "Laktozsuz süt",
         "group": "dairy_eggs",
         "index": 98.9572,
-        "observed_skus": 11,
-        "matched_skus": 11,
+        "observed_skus": 10,
+        "matched_skus": 10,
         "min_skus": 5,
         "target_skus": 20,
-        "coverage": 1.0,
-        "common_coverage": 1.0,
+        "coverage": 0.9091,
+        "common_coverage": 0.909091,
         "previous_date": "2026-11-29",
-        "contributing_skus": 11,
+        "contributing_skus": 10,
         "headline_contributor": true,
         "reasons": [
           "lost_depot_connections",
@@ -757490,14 +757490,14 @@
           "primary": {
             "status": "complete",
             "pages": 1,
-            "raw_results": 17,
-            "unique_results": 17,
+            "raw_results": 18,
+            "unique_results": 18,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 15,
+          "accepted_candidates": 16,
           "rejections": {
             "category": 0,
             "title": 2,
@@ -757510,7 +757510,7 @@
           "min_skus": 5,
           "observed_skus": 11,
           "missing_skus": 6,
-          "lost_depot_connections": 4,
+          "lost_depot_connections": 5,
           "ready_candidates": 1,
           "insufficient_observed_products": false,
           "unavailable_replacements": 3,
@@ -757522,7 +757522,7 @@
         },
         "candidate_readiness": 1,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 11,
+        "fresh_within_1_day_skus": 10,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -757559,10 +757559,10 @@
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 160,
+          "accepted_candidates": 161,
           "rejections": {
             "category": 0,
-            "title": 39,
+            "title": 38,
             "quantity": 1,
             "unit_price": 0,
             "no_offers": 0
@@ -757571,9 +757571,9 @@
           "target_skus": 30,
           "min_skus": 8,
           "observed_skus": 23,
-          "missing_skus": 8,
+          "missing_skus": 7,
           "lost_depot_connections": 4,
-          "ready_candidates": 139,
+          "ready_candidates": 140,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
           "below_target": false,
@@ -757582,7 +757582,7 @@
           "turnover_allowance": 6,
           "absence_complete": false
         },
-        "candidate_readiness": 139,
+        "candidate_readiness": 140,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 20,
         "freshness_unknown_skus": 0,
@@ -757594,14 +757594,14 @@
         "label": "Süzme yoğurt",
         "group": "dairy_eggs",
         "index": 102.0013,
-        "observed_skus": 9,
-        "matched_skus": 9,
+        "observed_skus": 8,
+        "matched_skus": 8,
         "min_skus": 6,
         "target_skus": 22,
-        "coverage": 1.0,
-        "common_coverage": 1.0,
+        "coverage": 0.8889,
+        "common_coverage": 0.888889,
         "previous_date": "2026-11-29",
-        "contributing_skus": 9,
+        "contributing_skus": 8,
         "headline_contributor": true,
         "reasons": [
           "lost_depot_connections",
@@ -757631,9 +757631,9 @@
           "panel_size": 13,
           "target_skus": 22,
           "min_skus": 6,
-          "observed_skus": 10,
-          "missing_skus": 3,
-          "lost_depot_connections": 3,
+          "observed_skus": 9,
+          "missing_skus": 4,
+          "lost_depot_connections": 4,
           "ready_candidates": 2,
           "insufficient_observed_products": false,
           "unavailable_replacements": 2,
@@ -757645,7 +757645,7 @@
         },
         "candidate_readiness": 2,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 9,
+        "fresh_within_1_day_skus": 8,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -757655,14 +757655,14 @@
         "label": "Ayran",
         "group": "dairy_eggs",
         "index": 104.2506,
-        "observed_skus": 21,
-        "matched_skus": 21,
+        "observed_skus": 20,
+        "matched_skus": 20,
         "min_skus": 6,
         "target_skus": 24,
-        "coverage": 1.0,
-        "common_coverage": 1.0,
+        "coverage": 0.9524,
+        "common_coverage": 0.952381,
         "previous_date": "2026-11-29",
-        "contributing_skus": 21,
+        "contributing_skus": 20,
         "headline_contributor": true,
         "reasons": [
           "lost_depot_connections",
@@ -757691,9 +757691,9 @@
           "panel_size": 24,
           "target_skus": 24,
           "min_skus": 6,
-          "observed_skus": 14,
-          "missing_skus": 10,
-          "lost_depot_connections": 9,
+          "observed_skus": 13,
+          "missing_skus": 11,
+          "lost_depot_connections": 10,
           "ready_candidates": 35,
           "insufficient_observed_products": false,
           "unavailable_replacements": 1,
@@ -757705,7 +757705,7 @@
         },
         "candidate_readiness": 35,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 21,
+        "fresh_within_1_day_skus": 20,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -757803,10 +757803,10 @@
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 108,
+          "accepted_candidates": 109,
           "rejections": {
             "category": 0,
-            "title": 90,
+            "title": 89,
             "quantity": 0,
             "unit_price": 0,
             "no_offers": 0
@@ -757817,7 +757817,7 @@
           "observed_skus": 20,
           "missing_skus": 10,
           "lost_depot_connections": 7,
-          "ready_candidates": 86,
+          "ready_candidates": 87,
           "insufficient_observed_products": false,
           "unavailable_replacements": 5,
           "below_target": false,
@@ -757826,7 +757826,7 @@
           "turnover_allowance": 6,
           "absence_complete": true
         },
-        "candidate_readiness": 86,
+        "candidate_readiness": 87,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 19,
         "freshness_unknown_skus": 0,
@@ -758019,12 +758019,12 @@
         "label": "Mozzarella",
         "group": "dairy_eggs",
         "index": null,
-        "observed_skus": 4,
-        "matched_skus": 3,
+        "observed_skus": 3,
+        "matched_skus": 2,
         "min_skus": 5,
         "target_skus": 18,
-        "coverage": 0.6,
-        "common_coverage": 0.6,
+        "coverage": 0.4,
+        "common_coverage": 0.4,
         "previous_date": "2026-11-04",
         "contributing_skus": 0,
         "headline_contributor": false,
@@ -758038,14 +758038,14 @@
           "primary": {
             "status": "complete",
             "pages": 1,
-            "raw_results": 6,
-            "unique_results": 6,
+            "raw_results": 5,
+            "unique_results": 5,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 6,
+          "accepted_candidates": 5,
           "rejections": {
             "category": 0,
             "title": 0,
@@ -758056,8 +758056,8 @@
           "panel_size": 7,
           "target_skus": 18,
           "min_skus": 5,
-          "observed_skus": 4,
-          "missing_skus": 3,
+          "observed_skus": 3,
+          "missing_skus": 4,
           "lost_depot_connections": 2,
           "ready_candidates": 1,
           "insufficient_observed_products": true,
@@ -758201,7 +758201,7 @@
         "label": "Ayçiçek yağı",
         "group": "oils_fats",
         "index": 99.627,
-        "observed_skus": 21,
+        "observed_skus": 22,
         "matched_skus": 21,
         "min_skus": 8,
         "target_skus": 30,
@@ -758220,14 +758220,14 @@
           "primary": {
             "status": "complete",
             "pages": 3,
-            "raw_results": 51,
-            "unique_results": 51,
+            "raw_results": 52,
+            "unique_results": 52,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 50,
+          "accepted_candidates": 51,
           "rejections": {
             "category": 0,
             "title": 1,
@@ -758238,9 +758238,9 @@
           "panel_size": 30,
           "target_skus": 30,
           "min_skus": 8,
-          "observed_skus": 24,
-          "missing_skus": 8,
-          "lost_depot_connections": 5,
+          "observed_skus": 26,
+          "missing_skus": 6,
+          "lost_depot_connections": 4,
           "ready_candidates": 26,
           "insufficient_observed_products": false,
           "unavailable_replacements": 1,
@@ -758262,14 +758262,14 @@
         "label": "Zeytinyağı",
         "group": "oils_fats",
         "index": 93.8772,
-        "observed_skus": 20,
-        "matched_skus": 20,
+        "observed_skus": 19,
+        "matched_skus": 19,
         "min_skus": 8,
         "target_skus": 30,
-        "coverage": 1.0,
-        "common_coverage": 1.0,
+        "coverage": 0.95,
+        "common_coverage": 0.95,
         "previous_date": "2026-11-29",
-        "contributing_skus": 20,
+        "contributing_skus": 19,
         "headline_contributor": true,
         "reasons": [
           "lost_depot_connections",
@@ -758298,10 +758298,10 @@
           "panel_size": 30,
           "target_skus": 30,
           "min_skus": 8,
-          "observed_skus": 23,
-          "missing_skus": 7,
+          "observed_skus": 22,
+          "missing_skus": 8,
           "lost_depot_connections": 4,
-          "ready_candidates": 56,
+          "ready_candidates": 57,
           "insufficient_observed_products": false,
           "unavailable_replacements": 1,
           "below_target": false,
@@ -758310,9 +758310,9 @@
           "turnover_allowance": 6,
           "absence_complete": true
         },
-        "candidate_readiness": 56,
+        "candidate_readiness": 57,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 20,
+        "fresh_within_1_day_skus": 19,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -758590,8 +758590,8 @@
           "primary": {
             "status": "complete",
             "pages": 1,
-            "raw_results": 9,
-            "unique_results": 9,
+            "raw_results": 8,
+            "unique_results": 8,
             "exhausted": true,
             "reason": "exhausted"
           },
@@ -758599,15 +758599,15 @@
             {
               "status": "complete",
               "pages": 1,
-              "raw_results": 9,
-              "unique_results": 9,
+              "raw_results": 8,
+              "unique_results": 8,
               "exhausted": true,
               "reason": "exhausted",
               "query": "elma"
             }
           ],
           "complete": true,
-          "accepted_candidates": 9,
+          "accepted_candidates": 8,
           "rejections": {
             "category": 0,
             "title": 0,
@@ -758621,7 +758621,7 @@
           "observed_skus": 7,
           "missing_skus": 1,
           "lost_depot_connections": 1,
-          "ready_candidates": 4,
+          "ready_candidates": 3,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
           "below_target": true,
@@ -758630,7 +758630,7 @@
           "turnover_allowance": 3,
           "absence_complete": true
         },
-        "candidate_readiness": 4,
+        "candidate_readiness": 3,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 4,
         "freshness_unknown_skus": 0,
@@ -758710,7 +758710,7 @@
         "type_id": "mandarin",
         "label": "Mandalina",
         "group": "fruit",
-        "index": 124.959,
+        "index": 135.5865,
         "observed_skus": 2,
         "matched_skus": 2,
         "min_skus": 2,
@@ -758722,6 +758722,7 @@
         "headline_contributor": true,
         "reasons": [
           "lost_depot_connections",
+          "unavailable_replacements",
           "below_target"
         ],
         "collection": {
@@ -758756,12 +758757,12 @@
           "panel_size": 3,
           "target_skus": 8,
           "min_skus": 2,
-          "observed_skus": 2,
-          "missing_skus": 1,
-          "lost_depot_connections": 1,
+          "observed_skus": 1,
+          "missing_skus": 2,
+          "lost_depot_connections": 2,
           "ready_candidates": 1,
-          "insufficient_observed_products": false,
-          "unavailable_replacements": 0,
+          "insufficient_observed_products": true,
+          "unavailable_replacements": 1,
           "below_target": true,
           "additions_today": 1,
           "replacements_today": 0,
@@ -758796,8 +758797,8 @@
           "primary": {
             "status": "complete",
             "pages": 1,
-            "raw_results": 5,
-            "unique_results": 5,
+            "raw_results": 4,
+            "unique_results": 4,
             "exhausted": true,
             "reason": "exhausted"
           },
@@ -758805,15 +758806,15 @@
             {
               "status": "complete",
               "pages": 1,
-              "raw_results": 5,
-              "unique_results": 5,
+              "raw_results": 4,
+              "unique_results": 4,
               "exhausted": true,
               "reason": "exhausted",
               "query": "limon"
             }
           ],
           "complete": true,
-          "accepted_candidates": 5,
+          "accepted_candidates": 4,
           "rejections": {
             "category": 0,
             "title": 0,
@@ -758827,7 +758828,7 @@
           "observed_skus": 4,
           "missing_skus": 1,
           "lost_depot_connections": 0,
-          "ready_candidates": 3,
+          "ready_candidates": 2,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
           "below_target": true,
@@ -758836,7 +758837,7 @@
           "turnover_allowance": 2,
           "absence_complete": true
         },
-        "candidate_readiness": 3,
+        "candidate_readiness": 2,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 3,
         "freshness_unknown_skus": 0,
@@ -759389,17 +759390,16 @@
         "label": "Domates",
         "group": "vegetables",
         "index": 140.6306,
-        "observed_skus": 7,
-        "matched_skus": 7,
+        "observed_skus": 6,
+        "matched_skus": 6,
         "min_skus": 3,
         "target_skus": 12,
-        "coverage": 1.0,
-        "common_coverage": 1.0,
+        "coverage": 0.8571,
+        "common_coverage": 0.857143,
         "previous_date": "2026-11-29",
         "contributing_skus": 0,
         "headline_contributor": false,
         "reasons": [
-          "lost_depot_connections",
           "rejected_title",
           "below_target",
           "outside_headline_link"
@@ -759436,9 +759436,9 @@
           "panel_size": 12,
           "target_skus": 12,
           "min_skus": 3,
-          "observed_skus": 7,
-          "missing_skus": 6,
-          "lost_depot_connections": 1,
+          "observed_skus": 8,
+          "missing_skus": 5,
+          "lost_depot_connections": 0,
           "ready_candidates": 1,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
@@ -759450,7 +759450,7 @@
         },
         "candidate_readiness": 1,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 7,
+        "fresh_within_1_day_skus": 6,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -759942,12 +759942,12 @@
         "label": "Kabak",
         "group": "vegetables",
         "index": 131.4599,
-        "observed_skus": 3,
-        "matched_skus": 3,
+        "observed_skus": 2,
+        "matched_skus": 2,
         "min_skus": 2,
         "target_skus": 8,
-        "coverage": 1.0,
-        "common_coverage": 1.0,
+        "coverage": 0.6667,
+        "common_coverage": 0.666667,
         "previous_date": "2026-11-29",
         "contributing_skus": 0,
         "headline_contributor": false,
@@ -759960,8 +759960,8 @@
           "primary": {
             "status": "complete",
             "pages": 1,
-            "raw_results": 4,
-            "unique_results": 4,
+            "raw_results": 3,
+            "unique_results": 3,
             "exhausted": true,
             "reason": "exhausted"
           },
@@ -759969,15 +759969,15 @@
             {
               "status": "complete",
               "pages": 1,
-              "raw_results": 4,
-              "unique_results": 4,
+              "raw_results": 3,
+              "unique_results": 3,
               "exhausted": true,
               "reason": "exhausted",
               "query": "kabak"
             }
           ],
           "complete": true,
-          "accepted_candidates": 4,
+          "accepted_candidates": 3,
           "rejections": {
             "category": 0,
             "title": 0,
@@ -759988,11 +759988,11 @@
           "panel_size": 4,
           "target_skus": 8,
           "min_skus": 2,
-          "observed_skus": 2,
-          "missing_skus": 2,
+          "observed_skus": 1,
+          "missing_skus": 3,
           "lost_depot_connections": 2,
           "ready_candidates": 1,
-          "insufficient_observed_products": false,
+          "insufficient_observed_products": true,
           "unavailable_replacements": 0,
           "below_target": true,
           "additions_today": 1,
@@ -760002,7 +760002,7 @@
         },
         "candidate_readiness": 1,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 3,
+        "fresh_within_1_day_skus": 2,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -760579,14 +760579,14 @@
         "label": "Bal",
         "group": "sugar_snacks",
         "index": 101.0507,
-        "observed_skus": 12,
-        "matched_skus": 12,
+        "observed_skus": 11,
+        "matched_skus": 11,
         "min_skus": 7,
         "target_skus": 28,
-        "coverage": 1.0,
-        "common_coverage": 1.0,
+        "coverage": 0.9167,
+        "common_coverage": 0.916667,
         "previous_date": "2026-11-29",
-        "contributing_skus": 12,
+        "contributing_skus": 11,
         "headline_contributor": true,
         "reasons": [
           "lost_depot_connections",
@@ -760597,17 +760597,17 @@
           "primary": {
             "status": "complete",
             "pages": 7,
-            "raw_results": 162,
-            "unique_results": 162,
+            "raw_results": 160,
+            "unique_results": 160,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 64,
+          "accepted_candidates": 63,
           "rejections": {
             "category": 0,
-            "title": 98,
+            "title": 97,
             "quantity": 0,
             "unit_price": 0,
             "no_offers": 0
@@ -760615,8 +760615,8 @@
           "panel_size": 20,
           "target_skus": 28,
           "min_skus": 7,
-          "observed_skus": 15,
-          "missing_skus": 5,
+          "observed_skus": 14,
+          "missing_skus": 6,
           "lost_depot_connections": 4,
           "ready_candidates": 51,
           "insufficient_observed_products": false,
@@ -760629,7 +760629,7 @@
         },
         "candidate_readiness": 51,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 12,
+        "fresh_within_1_day_skus": 11,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -760658,17 +760658,17 @@
           "primary": {
             "status": "complete",
             "pages": 7,
-            "raw_results": 162,
-            "unique_results": 162,
+            "raw_results": 160,
+            "unique_results": 160,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 89,
+          "accepted_candidates": 88,
           "rejections": {
             "category": 0,
-            "title": 73,
+            "title": 72,
             "quantity": 0,
             "unit_price": 0,
             "no_offers": 0
@@ -760679,7 +760679,7 @@
           "observed_skus": 22,
           "missing_skus": 6,
           "lost_depot_connections": 5,
-          "ready_candidates": 66,
+          "ready_candidates": 65,
           "insufficient_observed_products": false,
           "unavailable_replacements": 2,
           "below_target": false,
@@ -760688,7 +760688,7 @@
           "turnover_allowance": 6,
           "absence_complete": true
         },
-        "candidate_readiness": 66,
+        "candidate_readiness": 65,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 20,
         "freshness_unknown_skus": 0,
@@ -760718,14 +760718,14 @@
           "primary": {
             "status": "complete",
             "pages": 4,
-            "raw_results": 82,
-            "unique_results": 82,
+            "raw_results": 87,
+            "unique_results": 87,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 82,
+          "accepted_candidates": 87,
           "rejections": {
             "category": 0,
             "title": 0,
@@ -760738,8 +760738,8 @@
           "min_skus": 8,
           "observed_skus": 24,
           "missing_skus": 6,
-          "lost_depot_connections": 3,
-          "ready_candidates": 60,
+          "lost_depot_connections": 4,
+          "ready_candidates": 63,
           "insufficient_observed_products": false,
           "unavailable_replacements": 1,
           "below_target": false,
@@ -760748,7 +760748,7 @@
           "turnover_allowance": 6,
           "absence_complete": true
         },
-        "candidate_readiness": 60,
+        "candidate_readiness": 63,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 24,
         "freshness_unknown_skus": 0,
@@ -760821,7 +760821,7 @@
         "type_id": "wafer",
         "label": "Gofret",
         "group": "sugar_snacks",
-        "index": 108.8607,
+        "index": 109.1876,
         "observed_skus": 19,
         "matched_skus": 19,
         "min_skus": 7,
@@ -760903,14 +760903,14 @@
           "primary": {
             "status": "complete",
             "pages": 3,
-            "raw_results": 73,
-            "unique_results": 73,
+            "raw_results": 74,
+            "unique_results": 74,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 50,
+          "accepted_candidates": 51,
           "rejections": {
             "category": 0,
             "title": 23,
@@ -761145,14 +761145,14 @@
           "primary": {
             "status": "complete",
             "pages": 3,
-            "raw_results": 52,
-            "unique_results": 52,
+            "raw_results": 53,
+            "unique_results": 53,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 52,
+          "accepted_candidates": 53,
           "rejections": {
             "category": 0,
             "title": 0,
@@ -761166,7 +761166,7 @@
           "observed_skus": 17,
           "missing_skus": 7,
           "lost_depot_connections": 3,
-          "ready_candidates": 33,
+          "ready_candidates": 34,
           "insufficient_observed_products": false,
           "unavailable_replacements": 3,
           "below_target": false,
@@ -761175,7 +761175,7 @@
           "turnover_allowance": 5,
           "absence_complete": true
         },
-        "candidate_readiness": 33,
+        "candidate_readiness": 34,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 23,
         "freshness_unknown_skus": 0,
@@ -761812,14 +761812,14 @@
           "primary": {
             "status": "complete",
             "pages": 4,
-            "raw_results": 76,
-            "unique_results": 76,
+            "raw_results": 75,
+            "unique_results": 75,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 76,
+          "accepted_candidates": 75,
           "rejections": {
             "category": 0,
             "title": 0,
@@ -761833,7 +761833,7 @@
           "observed_skus": 14,
           "missing_skus": 8,
           "lost_depot_connections": 4,
-          "ready_candidates": 57,
+          "ready_candidates": 56,
           "insufficient_observed_products": false,
           "unavailable_replacements": 2,
           "below_target": false,
@@ -761842,7 +761842,7 @@
           "turnover_allowance": 5,
           "absence_complete": true
         },
-        "candidate_readiness": 57,
+        "candidate_readiness": 56,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 20,
         "freshness_unknown_skus": 0,
@@ -761916,7 +761916,7 @@
         "label": "Türk kahvesi",
         "group": "drinks",
         "index": 97.5714,
-        "observed_skus": 21,
+        "observed_skus": 20,
         "matched_skus": 17,
         "min_skus": 7,
         "target_skus": 28,
@@ -762059,14 +762059,14 @@
           "primary": {
             "status": "complete",
             "pages": 4,
-            "raw_results": 75,
-            "unique_results": 75,
+            "raw_results": 76,
+            "unique_results": 76,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 35,
+          "accepted_candidates": 36,
           "rejections": {
             "category": 0,
             "title": 38,
@@ -762080,7 +762080,7 @@
           "observed_skus": 14,
           "missing_skus": 10,
           "lost_depot_connections": 6,
-          "ready_candidates": 16,
+          "ready_candidates": 17,
           "insufficient_observed_products": false,
           "unavailable_replacements": 1,
           "below_target": false,
@@ -762089,7 +762089,7 @@
           "turnover_allowance": 5,
           "absence_complete": true
         },
-        "candidate_readiness": 16,
+        "candidate_readiness": 17,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 16,
         "freshness_unknown_skus": 0,
@@ -762120,8 +762120,8 @@
           "primary": {
             "status": "complete",
             "pages": 5,
-            "raw_results": 110,
-            "unique_results": 110,
+            "raw_results": 112,
+            "unique_results": 112,
             "exhausted": true,
             "reason": "exhausted"
           },
@@ -762130,7 +762130,7 @@
           "accepted_candidates": 35,
           "rejections": {
             "category": 0,
-            "title": 75,
+            "title": 77,
             "quantity": 0,
             "unit_price": 0,
             "no_offers": 0
@@ -762244,14 +762244,14 @@
           "primary": {
             "status": "complete",
             "pages": 6,
-            "raw_results": 137,
-            "unique_results": 137,
+            "raw_results": 138,
+            "unique_results": 138,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 18,
+          "accepted_candidates": 19,
           "rejections": {
             "category": 0,
             "title": 119,
@@ -762285,15 +762285,15 @@
         "type_id": "mineral_water",
         "label": "Maden suyu",
         "group": "drinks",
-        "index": 97.0517,
-        "observed_skus": 18,
-        "matched_skus": 18,
+        "index": 97.8666,
+        "observed_skus": 17,
+        "matched_skus": 17,
         "min_skus": 6,
         "target_skus": 24,
-        "coverage": 1.0,
-        "common_coverage": 1.0,
+        "coverage": 0.9444,
+        "common_coverage": 0.944444,
         "previous_date": "2026-11-29",
-        "contributing_skus": 18,
+        "contributing_skus": 17,
         "headline_contributor": true,
         "reasons": [
           "lost_depot_connections",
@@ -762306,17 +762306,17 @@
           "primary": {
             "status": "complete",
             "pages": 6,
-            "raw_results": 141,
-            "unique_results": 141,
+            "raw_results": 142,
+            "unique_results": 142,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 103,
+          "accepted_candidates": 105,
           "rejections": {
             "category": 0,
-            "title": 34,
+            "title": 33,
             "quantity": 4,
             "unit_price": 0,
             "no_offers": 0
@@ -762327,7 +762327,7 @@
           "observed_skus": 17,
           "missing_skus": 7,
           "lost_depot_connections": 6,
-          "ready_candidates": 80,
+          "ready_candidates": 81,
           "insufficient_observed_products": false,
           "unavailable_replacements": 1,
           "below_target": false,
@@ -762336,9 +762336,9 @@
           "turnover_allowance": 5,
           "absence_complete": true
         },
-        "candidate_readiness": 80,
+        "candidate_readiness": 81,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 18,
+        "fresh_within_1_day_skus": 17,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -762347,15 +762347,15 @@
         "type_id": "water",
         "label": "İçme suyu",
         "group": "drinks",
-        "index": 97.3784,
-        "observed_skus": 23,
-        "matched_skus": 23,
+        "index": 97.8757,
+        "observed_skus": 22,
+        "matched_skus": 22,
         "min_skus": 6,
         "target_skus": 24,
-        "coverage": 1.0,
-        "common_coverage": 1.0,
+        "coverage": 0.9565,
+        "common_coverage": 0.956522,
         "previous_date": "2026-11-29",
-        "contributing_skus": 23,
+        "contributing_skus": 22,
         "headline_contributor": true,
         "reasons": [
           "lost_depot_connections",
@@ -762385,9 +762385,9 @@
           "panel_size": 24,
           "target_skus": 24,
           "min_skus": 6,
-          "observed_skus": 20,
-          "missing_skus": 4,
-          "lost_depot_connections": 3,
+          "observed_skus": 19,
+          "missing_skus": 5,
+          "lost_depot_connections": 4,
           "ready_candidates": 82,
           "insufficient_observed_products": false,
           "unavailable_replacements": 1,
@@ -762399,7 +762399,7 @@
         },
         "candidate_readiness": 82,
         "fresh_within_1_day_share": 1.0,
-        "fresh_within_1_day_skus": 23,
+        "fresh_within_1_day_skus": 22,
         "freshness_unknown_skus": 0,
         "source_within_3_days_share": 1.0,
         "future_source_skus": 0
@@ -762469,7 +762469,7 @@
         "type_id": "soda",
         "label": "Gazoz",
         "group": "drinks",
-        "index": 100.6861,
+        "index": 101.3165,
         "observed_skus": 20,
         "matched_skus": 20,
         "min_skus": 6,
@@ -762488,18 +762488,18 @@
         "collection": {
           "primary": {
             "status": "complete",
-            "pages": 6,
-            "raw_results": 148,
-            "unique_results": 148,
+            "pages": 7,
+            "raw_results": 151,
+            "unique_results": 151,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 65,
+          "accepted_candidates": 66,
           "rejections": {
             "category": 0,
-            "title": 83,
+            "title": 85,
             "quantity": 0,
             "unit_price": 0,
             "no_offers": 0
@@ -762852,14 +762852,14 @@
           "primary": {
             "status": "complete",
             "pages": 4,
-            "raw_results": 78,
-            "unique_results": 78,
+            "raw_results": 80,
+            "unique_results": 80,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 60,
+          "accepted_candidates": 62,
           "rejections": {
             "category": 0,
             "title": 7,
@@ -762873,7 +762873,7 @@
           "observed_skus": 19,
           "missing_skus": 5,
           "lost_depot_connections": 3,
-          "ready_candidates": 41,
+          "ready_candidates": 42,
           "insufficient_observed_products": false,
           "unavailable_replacements": 2,
           "below_target": false,
@@ -762882,7 +762882,7 @@
           "turnover_allowance": 5,
           "absence_complete": true
         },
-        "candidate_readiness": 41,
+        "candidate_readiness": 42,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 21,
         "freshness_unknown_skus": 0,
@@ -762914,8 +762914,8 @@
           "primary": {
             "status": "complete",
             "pages": 5,
-            "raw_results": 120,
-            "unique_results": 120,
+            "raw_results": 121,
+            "unique_results": 121,
             "exhausted": true,
             "reason": "exhausted"
           },
@@ -762924,7 +762924,7 @@
           "accepted_candidates": 47,
           "rejections": {
             "category": 0,
-            "title": 40,
+            "title": 41,
             "quantity": 33,
             "unit_price": 0,
             "no_offers": 0
@@ -762974,15 +762974,15 @@
         "collection": {
           "primary": {
             "status": "complete",
-            "pages": 3,
-            "raw_results": 74,
-            "unique_results": 74,
+            "pages": 4,
+            "raw_results": 76,
+            "unique_results": 76,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 73,
+          "accepted_candidates": 75,
           "rejections": {
             "category": 0,
             "title": 1,
@@ -762996,7 +762996,7 @@
           "observed_skus": 17,
           "missing_skus": 7,
           "lost_depot_connections": 3,
-          "ready_candidates": 53,
+          "ready_candidates": 55,
           "insufficient_observed_products": false,
           "unavailable_replacements": 1,
           "below_target": false,
@@ -763005,7 +763005,7 @@
           "turnover_allowance": 5,
           "absence_complete": true
         },
-        "candidate_readiness": 53,
+        "candidate_readiness": 55,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 21,
         "freshness_unknown_skus": 0,
@@ -763096,8 +763096,8 @@
           "primary": {
             "status": "complete",
             "pages": 2,
-            "raw_results": 47,
-            "unique_results": 47,
+            "raw_results": 46,
+            "unique_results": 46,
             "exhausted": true,
             "reason": "exhausted"
           },
@@ -763106,7 +763106,7 @@
           "accepted_candidates": 7,
           "rejections": {
             "category": 0,
-            "title": 40,
+            "title": 39,
             "quantity": 0,
             "unit_price": 0,
             "no_offers": 0
@@ -763257,7 +763257,7 @@
         "type_id": "soap_liquid",
         "label": "Sıvı sabun",
         "group": "personal_paper",
-        "index": 111.1803,
+        "index": 138.1113,
         "observed_skus": 21,
         "matched_skus": 16,
         "min_skus": 7,
@@ -763277,14 +763277,14 @@
           "primary": {
             "status": "complete",
             "pages": 4,
-            "raw_results": 92,
-            "unique_results": 92,
+            "raw_results": 93,
+            "unique_results": 93,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 81,
+          "accepted_candidates": 82,
           "rejections": {
             "category": 0,
             "title": 11,
@@ -763298,7 +763298,7 @@
           "observed_skus": 19,
           "missing_skus": 9,
           "lost_depot_connections": 5,
-          "ready_candidates": 59,
+          "ready_candidates": 60,
           "insufficient_observed_products": false,
           "unavailable_replacements": 2,
           "below_target": false,
@@ -763307,7 +763307,7 @@
           "turnover_allowance": 6,
           "absence_complete": true
         },
-        "candidate_readiness": 59,
+        "candidate_readiness": 60,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 16,
         "freshness_unknown_skus": 0,
@@ -763318,7 +763318,7 @@
         "type_id": "soap_bar",
         "label": "Kalıp sabun",
         "group": "personal_paper",
-        "index": 107.8787,
+        "index": 111.5749,
         "observed_skus": 24,
         "matched_skus": 24,
         "min_skus": 6,
@@ -763344,10 +763344,10 @@
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 102,
+          "accepted_candidates": 103,
           "rejections": {
             "category": 0,
-            "title": 7,
+            "title": 6,
             "quantity": 0,
             "unit_price": 0,
             "no_offers": 0
@@ -763398,14 +763398,14 @@
           "primary": {
             "status": "complete",
             "pages": 5,
-            "raw_results": 106,
-            "unique_results": 106,
+            "raw_results": 107,
+            "unique_results": 107,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 88,
+          "accepted_candidates": 89,
           "rejections": {
             "category": 0,
             "title": 14,
@@ -763419,7 +763419,7 @@
           "observed_skus": 22,
           "missing_skus": 6,
           "lost_depot_connections": 5,
-          "ready_candidates": 65,
+          "ready_candidates": 66,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
           "below_target": false,
@@ -763428,7 +763428,7 @@
           "turnover_allowance": 6,
           "absence_complete": true
         },
-        "candidate_readiness": 65,
+        "candidate_readiness": 66,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 21,
         "freshness_unknown_skus": 0,
@@ -763580,14 +763580,14 @@
           "primary": {
             "status": "complete",
             "pages": 2,
-            "raw_results": 45,
-            "unique_results": 45,
+            "raw_results": 46,
+            "unique_results": 46,
             "exhausted": true,
             "reason": "exhausted"
           },
           "aliases": [],
           "complete": true,
-          "accepted_candidates": 45,
+          "accepted_candidates": 46,
           "rejections": {
             "category": 0,
             "title": 0,
@@ -763601,7 +763601,7 @@
           "observed_skus": 20,
           "missing_skus": 11,
           "lost_depot_connections": 6,
-          "ready_candidates": 23,
+          "ready_candidates": 24,
           "insufficient_observed_products": false,
           "unavailable_replacements": 0,
           "below_target": false,
@@ -763610,7 +763610,7 @@
           "turnover_allowance": 6,
           "absence_complete": true
         },
-        "candidate_readiness": 23,
+        "candidate_readiness": 24,
         "fresh_within_1_day_share": 1.0,
         "fresh_within_1_day_skus": 21,
         "freshness_unknown_skus": 0,
@@ -763802,17 +763802,17 @@
       }
     ],
     "sources": {
-      "skus": 1430,
+      "skus": 1422,
       "retailer_count": 7,
       "depot_count": 23,
-      "single_depot_skus": 1155,
-      "single_depot_share": 0.807692,
-      "auditable_skus": 1430,
+      "single_depot_skus": 1147,
+      "single_depot_share": 0.80661,
+      "auditable_skus": 1422,
       "source_evidence_share": 1.0,
       "retailers": [
         {
           "market": "a101",
-          "skus": 79,
+          "skus": 78,
           "depots": 4
         },
         {
@@ -763822,27 +763822,27 @@
         },
         {
           "market": "carrefour",
-          "skus": 430,
+          "skus": 427,
           "depots": 5
         },
         {
           "market": "hakmar",
-          "skus": 223,
+          "skus": 222,
           "depots": 1
         },
         {
           "market": "migros",
-          "skus": 475,
+          "skus": 473,
           "depots": 5
         },
         {
           "market": "sok",
-          "skus": 236,
+          "skus": 235,
           "depots": 5
         },
         {
           "market": "tarim_kredi",
-          "skus": 68,
+          "skus": 67,
           "depots": 2
         }
       ],
@@ -763857,7 +763857,7 @@
           "source_id": "depot:a101-6815",
           "market": "a101",
           "depot_name": "Kostak Ümraniye",
-          "skus": 24
+          "skus": 23
         },
         {
           "source_id": "depot:a101-9324",
@@ -763881,7 +763881,7 @@
           "source_id": "depot:carrefour-1012",
           "market": "carrefour",
           "depot_name": "Istanbul Acıbadem Hıper",
-          "skus": 267
+          "skus": 266
         },
         {
           "source_id": "depot:carrefour-5036",
@@ -763893,7 +763893,7 @@
           "source_id": "depot:carrefour-5254",
           "market": "carrefour",
           "depot_name": "Istanbul Üsküdar Salacak Mını",
-          "skus": 148
+          "skus": 146
         },
         {
           "source_id": "depot:carrefour-5406",
@@ -763911,7 +763911,7 @@
           "source_id": "depot:hakmar-5521",
           "market": "hakmar",
           "depot_name": "Ahmediye  Üsküdar",
-          "skus": 223
+          "skus": 222
         },
         {
           "source_id": "depot:migros-1991",
@@ -763941,7 +763941,7 @@
           "source_id": "depot:migros-6679",
           "market": "migros",
           "depot_name": "Mjet Kadıköy Rasımpaşa Istanbu",
-          "skus": 11
+          "skus": 9
         },
         {
           "source_id": "depot:sok-1017",
@@ -763953,7 +763953,7 @@
           "source_id": "depot:sok-1432",
           "market": "sok",
           "depot_name": "Paşakapısı",
-          "skus": 6
+          "skus": 5
         },
         {
           "source_id": "depot:sok-4707",
@@ -763977,28 +763977,28 @@
           "source_id": "depot:tarim_kredi-5022",
           "market": "tarim_kredi",
           "depot_name": "Istanbul Kadıköy Market",
-          "skus": 17
+          "skus": 18
         },
         {
           "source_id": "depot:tarim_kredi-7488",
           "market": "tarim_kredi",
           "depot_name": "Istanbul Kadıköy Kızıltoprak",
-          "skus": 51
+          "skus": 49
         }
       ]
     },
     "collected_sources": {
-      "skus": 1610,
+      "skus": 1597,
       "retailer_count": 7,
       "depot_count": 24,
-      "single_depot_skus": 1304,
-      "single_depot_share": 0.809938,
-      "auditable_skus": 1610,
+      "single_depot_skus": 1291,
+      "single_depot_share": 0.808391,
+      "auditable_skus": 1597,
       "source_evidence_share": 1.0,
       "retailers": [
         {
           "market": "a101",
-          "skus": 90,
+          "skus": 89,
           "depots": 4
         },
         {
@@ -764008,27 +764008,27 @@
         },
         {
           "market": "carrefour",
-          "skus": 487,
+          "skus": 482,
           "depots": 5
         },
         {
           "market": "hakmar",
-          "skus": 253,
+          "skus": 249,
           "depots": 2
         },
         {
           "market": "migros",
-          "skus": 510,
+          "skus": 508,
           "depots": 5
         },
         {
           "market": "sok",
-          "skus": 260,
+          "skus": 258,
           "depots": 5
         },
         {
           "market": "tarim_kredi",
-          "skus": 81,
+          "skus": 80,
           "depots": 2
         }
       ],
@@ -764055,7 +764055,7 @@
           "source_id": "depot:a101-B317",
           "market": "a101",
           "depot_name": "Çiçekçi Üsküdar Istanbul",
-          "skus": 55
+          "skus": 54
         },
         {
           "source_id": "depot:bim-5712",
@@ -764067,7 +764067,7 @@
           "source_id": "depot:carrefour-1012",
           "market": "carrefour",
           "depot_name": "Istanbul Acıbadem Hıper",
-          "skus": 307
+          "skus": 304
         },
         {
           "source_id": "depot:carrefour-5036",
@@ -764079,7 +764079,7 @@
           "source_id": "depot:carrefour-5254",
           "market": "carrefour",
           "depot_name": "Istanbul Üsküdar Salacak Mını",
-          "skus": 164
+          "skus": 162
         },
         {
           "source_id": "depot:carrefour-5406",
@@ -764097,13 +764097,13 @@
           "source_id": "depot:hakmar-5521",
           "market": "hakmar",
           "depot_name": "Ahmediye  Üsküdar",
-          "skus": 251
+          "skus": 248
         },
         {
           "source_id": "depot:hakmar-5602",
           "market": "hakmar",
           "depot_name": "Selimpaşa  Üsküdar",
-          "skus": 2
+          "skus": 1
         },
         {
           "source_id": "depot:migros-1991",
@@ -764133,19 +764133,19 @@
           "source_id": "depot:migros-6679",
           "market": "migros",
           "depot_name": "Mjet Kadıköy Rasımpaşa Istanbu",
-          "skus": 12
+          "skus": 10
         },
         {
           "source_id": "depot:sok-1017",
           "market": "sok",
           "depot_name": "Selimiye",
-          "skus": 17
+          "skus": 16
         },
         {
           "source_id": "depot:sok-1432",
           "market": "sok",
           "depot_name": "Paşakapısı",
-          "skus": 6
+          "skus": 5
         },
         {
           "source_id": "depot:sok-4707",
@@ -764169,13 +764169,13 @@
           "source_id": "depot:tarim_kredi-5022",
           "market": "tarim_kredi",
           "depot_name": "Istanbul Kadıköy Market",
-          "skus": 18
+          "skus": 20
         },
         {
           "source_id": "depot:tarim_kredi-7488",
           "market": "tarim_kredi",
           "depot_name": "Istanbul Kadıköy Kızıltoprak",
-          "skus": 63
+          "skus": 60
         }
       ]
     },
@@ -764190,15 +764190,15 @@
       "policy_version": 1,
       "validated": false,
       "comparison": {
-        "legacy_observed_skus": 1610,
-        "proposed_observed_skus": 1523,
+        "legacy_observed_skus": 1597,
+        "proposed_observed_skus": 1514,
         "additions_today": 215,
         "replacements_today": 11,
         "status": "valid",
         "baseline_date": "2026-09-05",
         "legacy": {
-          "index": 104.2835,
-          "daily_change_pct": 0.0,
+          "index": 104.5484,
+          "daily_change_pct": 0.25401909218620844,
           "weighted_coverage": 0.89,
           "weighted_comparison_overlap": 0.74,
           "publishable_categories": [
@@ -764241,7 +764241,7 @@
               "comparison_overlap": 0.8
             },
             "fruit": {
-              "index": 81.8687,
+              "index": 82.6423,
               "available_coverage": 0.6923,
               "comparison_overlap": 0.6923076923076923
             },
@@ -764251,7 +764251,7 @@
               "comparison_overlap": 0.5294117647058824
             },
             "sugar_snacks": {
-              "index": 103.1995,
+              "index": 103.2253,
               "available_coverage": 1.0,
               "comparison_overlap": 1.0
             },
@@ -764261,7 +764261,7 @@
               "comparison_overlap": 0.9
             },
             "drinks": {
-              "index": 102.2253,
+              "index": 102.4273,
               "available_coverage": 0.9091,
               "comparison_overlap": 0.9090909090909091
             },
@@ -764271,7 +764271,7 @@
               "comparison_overlap": 0.8
             },
             "personal_paper": {
-              "index": 104.1776,
+              "index": 106.7962,
               "available_coverage": 1.0,
               "comparison_overlap": 1.0
             }
@@ -764353,8 +764353,8 @@
               "publishable": false
             },
             "chicken_thigh": {
-              "coverage": 0.4,
-              "matched_slots": 2,
+              "coverage": 0.2,
+              "matched_slots": 1,
               "publishable": false
             },
             "whole_chicken": {
@@ -764408,8 +764408,8 @@
               "publishable": true
             },
             "frozen_fish": {
-              "coverage": 1.0,
-              "matched_slots": 10,
+              "coverage": 0.9,
+              "matched_slots": 9,
               "publishable": true
             },
             "fish_fingers": {
@@ -764423,8 +764423,8 @@
               "publishable": true
             },
             "milk_lactosefree": {
-              "coverage": 1.0,
-              "matched_slots": 11,
+              "coverage": 0.9091,
+              "matched_slots": 10,
               "publishable": true
             },
             "yogurt": {
@@ -764433,13 +764433,13 @@
               "publishable": true
             },
             "strained_yogurt": {
-              "coverage": 1.0,
-              "matched_slots": 9,
+              "coverage": 0.8889,
+              "matched_slots": 8,
               "publishable": true
             },
             "ayran": {
-              "coverage": 1.0,
-              "matched_slots": 21,
+              "coverage": 0.9524,
+              "matched_slots": 20,
               "publishable": true
             },
             "kefir": {
@@ -764468,8 +764468,8 @@
               "publishable": true
             },
             "mozzarella": {
-              "coverage": 0.6,
-              "matched_slots": 3,
+              "coverage": 0.4,
+              "matched_slots": 2,
               "publishable": false
             },
             "eggs": {
@@ -764488,8 +764488,8 @@
               "publishable": true
             },
             "olive_oil": {
-              "coverage": 1.0,
-              "matched_slots": 20,
+              "coverage": 0.95,
+              "matched_slots": 19,
               "publishable": true
             },
             "butter": {
@@ -764573,8 +764573,8 @@
               "publishable": true
             },
             "tomato": {
-              "coverage": 1.0,
-              "matched_slots": 7,
+              "coverage": 0.8571,
+              "matched_slots": 6,
               "publishable": true
             },
             "cherry_tomato": {
@@ -764613,8 +764613,8 @@
               "publishable": true
             },
             "zucchini": {
-              "coverage": 1.0,
-              "matched_slots": 3,
+              "coverage": 0.6667,
+              "matched_slots": 2,
               "publishable": true
             },
             "carrot": {
@@ -764663,8 +764663,8 @@
               "publishable": true
             },
             "honey": {
-              "coverage": 1.0,
-              "matched_slots": 12,
+              "coverage": 0.9167,
+              "matched_slots": 11,
               "publishable": true
             },
             "jam": {
@@ -764803,13 +764803,13 @@
               "publishable": true
             },
             "mineral_water": {
-              "coverage": 1.0,
-              "matched_slots": 18,
+              "coverage": 0.9444,
+              "matched_slots": 17,
               "publishable": true
             },
             "water": {
-              "coverage": 1.0,
-              "matched_slots": 23,
+              "coverage": 0.9565,
+              "matched_slots": 22,
               "publishable": true
             },
             "energy_drink": {
@@ -764930,8 +764930,8 @@
           }
         },
         "proposed": {
-          "index": 105.0255,
-          "daily_change_pct": 0.7547093788493386,
+          "index": 105.1743,
+          "daily_change_pct": 0.897458527918582,
           "weighted_coverage": 0.62,
           "weighted_comparison_overlap": 0.62,
           "publishable_categories": [
@@ -764961,12 +764961,12 @@
               "comparison_overlap": 0.5
             },
             "dairy_eggs": {
-              "index": 104.9973,
+              "index": 104.8782,
               "available_coverage": 0.9231,
               "comparison_overlap": 0.9230769230769231
             },
             "oils_fats": {
-              "index": 102.6817,
+              "index": 102.5605,
               "available_coverage": 0.8,
               "comparison_overlap": 0.8
             },
@@ -764981,17 +764981,17 @@
               "comparison_overlap": 0.47058823529411764
             },
             "sugar_snacks": {
-              "index": 103.1354,
+              "index": 103.2037,
               "available_coverage": 0.9167,
               "comparison_overlap": 0.9166666666666666
             },
             "other_food": {
-              "index": 98.2128,
+              "index": 98.3133,
               "available_coverage": 0.9,
               "comparison_overlap": 0.9
             },
             "drinks": {
-              "index": 100.9433,
+              "index": 101.3104,
               "available_coverage": 0.8182,
               "comparison_overlap": 0.8181818181818182
             },
@@ -765001,7 +765001,7 @@
               "comparison_overlap": 0.8
             },
             "personal_paper": {
-              "index": 104.688,
+              "index": 106.8595,
               "available_coverage": 1.0,
               "comparison_overlap": 1.0
             }
@@ -765083,8 +765083,8 @@
               "publishable": false
             },
             "chicken_thigh": {
-              "coverage": 0.6,
-              "matched_slots": 3,
+              "coverage": 0.2,
+              "matched_slots": 1,
               "publishable": false
             },
             "whole_chicken": {
@@ -765138,8 +765138,8 @@
               "publishable": true
             },
             "frozen_fish": {
-              "coverage": 0.8,
-              "matched_slots": 8,
+              "coverage": 0.7,
+              "matched_slots": 7,
               "publishable": true
             },
             "fish_fingers": {
@@ -765163,13 +765163,13 @@
               "publishable": true
             },
             "strained_yogurt": {
-              "coverage": 0.7778,
-              "matched_slots": 7,
+              "coverage": 0.6667,
+              "matched_slots": 6,
               "publishable": true
             },
             "ayran": {
-              "coverage": 0.619,
-              "matched_slots": 13,
+              "coverage": 0.5714,
+              "matched_slots": 12,
               "publishable": true
             },
             "kefir": {
@@ -765198,8 +765198,8 @@
               "publishable": true
             },
             "mozzarella": {
-              "coverage": 0.6,
-              "matched_slots": 3,
+              "coverage": 0.4,
+              "matched_slots": 2,
               "publishable": false
             },
             "eggs": {
@@ -765213,13 +765213,13 @@
               "publishable": true
             },
             "sunflower_oil": {
-              "coverage": 0.8571,
-              "matched_slots": 18,
+              "coverage": 0.9048,
+              "matched_slots": 19,
               "publishable": true
             },
             "olive_oil": {
-              "coverage": 0.8,
-              "matched_slots": 16,
+              "coverage": 0.75,
+              "matched_slots": 15,
               "publishable": true
             },
             "butter": {
@@ -765253,8 +765253,8 @@
               "publishable": false
             },
             "mandarin": {
-              "coverage": 0.5,
-              "matched_slots": 1,
+              "coverage": 0.0,
+              "matched_slots": 0,
               "publishable": false
             },
             "lemon": {
@@ -765343,8 +765343,8 @@
               "publishable": true
             },
             "zucchini": {
-              "coverage": 0.3333,
-              "matched_slots": 1,
+              "coverage": 0.0,
+              "matched_slots": 0,
               "publishable": false
             },
             "carrot": {
@@ -765393,8 +765393,8 @@
               "publishable": true
             },
             "honey": {
-              "coverage": 0.75,
-              "matched_slots": 9,
+              "coverage": 0.6667,
+              "matched_slots": 8,
               "publishable": true
             },
             "jam": {
@@ -765538,8 +765538,8 @@
               "publishable": true
             },
             "water": {
-              "coverage": 0.8696,
-              "matched_slots": 20,
+              "coverage": 0.8261,
+              "matched_slots": 19,
               "publishable": true
             },
             "energy_drink": {
@@ -765659,15 +765659,15 @@
             }
           }
         },
-        "index_difference_points": 0.7419999999999902,
+        "index_difference_points": 0.6259000000000015,
         "weighted_coverage_difference": -0.27
       }
     },
-    "daily_change_pct": 0.0,
-    "change_7d_pct": 0.424005,
-    "change_30d_pct": 1.334267,
+    "daily_change_pct": 0.254019,
+    "change_7d_pct": 0.679101,
+    "change_30d_pct": 1.591676,
     "fresh_within_1_day_share": 1.0,
-    "fresh_within_1_day_skus": 1430,
+    "fresh_within_1_day_skus": 1422,
     "freshness_unknown_skus": 0,
     "source_within_3_days_share": 1.0,
     "future_source_skus": 0
@@ -765721,11 +765721,11 @@
       "available_types": 4,
       "contributing_types": 4,
       "configured_types": 6,
-      "contributing_skus": 32,
+      "contributing_skus": 31,
       "previous_date": "2026-11-29",
       "headline_contributor": true,
       "fresh_within_1_day_share": 1.0,
-      "fresh_within_1_day_skus": 32,
+      "fresh_within_1_day_skus": 31,
       "freshness_unknown_skus": 0,
       "source_within_3_days_share": 1.0,
       "future_source_skus": 0
@@ -765740,11 +765740,11 @@
       "available_types": 12,
       "contributing_types": 12,
       "configured_types": 13,
-      "contributing_skus": 216,
+      "contributing_skus": 213,
       "previous_date": "2026-11-29",
       "headline_contributor": true,
       "fresh_within_1_day_share": 1.0,
-      "fresh_within_1_day_skus": 216,
+      "fresh_within_1_day_skus": 213,
       "freshness_unknown_skus": 0,
       "source_within_3_days_share": 1.0,
       "future_source_skus": 0
@@ -765759,11 +765759,11 @@
       "available_types": 4,
       "contributing_types": 4,
       "configured_types": 5,
-      "contributing_skus": 82,
+      "contributing_skus": 81,
       "previous_date": "2026-11-29",
       "headline_contributor": true,
       "fresh_within_1_day_share": 1.0,
-      "fresh_within_1_day_skus": 82,
+      "fresh_within_1_day_skus": 81,
       "freshness_unknown_skus": 0,
       "source_within_3_days_share": 1.0,
       "future_source_skus": 0
@@ -765771,7 +765771,7 @@
     {
       "group_id": "fruit",
       "label": "Meyve",
-      "index": 81.8687,
+      "index": 82.6423,
       "weight": 0.08,
       "coverage": 0.692308,
       "common_coverage": 0.692308,
@@ -765809,18 +765809,18 @@
     {
       "group_id": "sugar_snacks",
       "label": "Şeker, tatlı ve atıştırmalık",
-      "index": 103.1995,
+      "index": 103.2253,
       "weight": 0.08,
       "coverage": 1.0,
       "common_coverage": 1.0,
       "available_types": 12,
       "contributing_types": 12,
       "configured_types": 12,
-      "contributing_skus": 217,
+      "contributing_skus": 216,
       "previous_date": "2026-11-29",
       "headline_contributor": true,
       "fresh_within_1_day_share": 1.0,
-      "fresh_within_1_day_skus": 217,
+      "fresh_within_1_day_skus": 216,
       "freshness_unknown_skus": 0,
       "source_within_3_days_share": 1.0,
       "future_source_skus": 0
@@ -765847,18 +765847,18 @@
     {
       "group_id": "drinks",
       "label": "Alkolsüz içecekler",
-      "index": 102.2253,
+      "index": 102.4273,
       "weight": 0.05,
       "coverage": 0.909091,
       "common_coverage": 0.909091,
       "available_types": 10,
       "contributing_types": 10,
       "configured_types": 11,
-      "contributing_skus": 178,
+      "contributing_skus": 176,
       "previous_date": "2026-11-29",
       "headline_contributor": true,
       "fresh_within_1_day_share": 1.0,
-      "fresh_within_1_day_skus": 178,
+      "fresh_within_1_day_skus": 176,
       "freshness_unknown_skus": 0,
       "source_within_3_days_share": 1.0,
       "future_source_skus": 0
@@ -765885,7 +765885,7 @@
     {
       "group_id": "personal_paper",
       "label": "Kişisel bakım ve kağıt ürünleri",
-      "index": 104.1776,
+      "index": 106.7962,
       "weight": 0.04,
       "coverage": 1.0,
       "common_coverage": 1.0,
@@ -765903,17 +765903,17 @@
     }
   ],
   "sources": {
-    "skus": 1430,
+    "skus": 1422,
     "retailer_count": 7,
     "depot_count": 23,
-    "single_depot_skus": 1155,
-    "single_depot_share": 0.807692,
-    "auditable_skus": 1430,
+    "single_depot_skus": 1147,
+    "single_depot_share": 0.80661,
+    "auditable_skus": 1422,
     "source_evidence_share": 1.0,
     "retailers": [
       {
         "market": "a101",
-        "skus": 79,
+        "skus": 78,
         "depots": 4
       },
       {
@@ -765923,27 +765923,27 @@
       },
       {
         "market": "carrefour",
-        "skus": 430,
+        "skus": 427,
         "depots": 5
       },
       {
         "market": "hakmar",
-        "skus": 223,
+        "skus": 222,
         "depots": 1
       },
       {
         "market": "migros",
-        "skus": 475,
+        "skus": 473,
         "depots": 5
       },
       {
         "market": "sok",
-        "skus": 236,
+        "skus": 235,
         "depots": 5
       },
       {
         "market": "tarim_kredi",
-        "skus": 68,
+        "skus": 67,
         "depots": 2
       }
     ],
@@ -765958,7 +765958,7 @@
         "source_id": "depot:a101-6815",
         "market": "a101",
         "depot_name": "Kostak Ümraniye",
-        "skus": 24
+        "skus": 23
       },
       {
         "source_id": "depot:a101-9324",
@@ -765982,7 +765982,7 @@
         "source_id": "depot:carrefour-1012",
         "market": "carrefour",
         "depot_name": "Istanbul Acıbadem Hıper",
-        "skus": 267
+        "skus": 266
       },
       {
         "source_id": "depot:carrefour-5036",
@@ -765994,7 +765994,7 @@
         "source_id": "depot:carrefour-5254",
         "market": "carrefour",
         "depot_name": "Istanbul Üsküdar Salacak Mını",
-        "skus": 148
+        "skus": 146
       },
       {
         "source_id": "depot:carrefour-5406",
@@ -766012,7 +766012,7 @@
         "source_id": "depot:hakmar-5521",
         "market": "hakmar",
         "depot_name": "Ahmediye  Üsküdar",
-        "skus": 223
+        "skus": 222
       },
       {
         "source_id": "depot:migros-1991",
@@ -766042,7 +766042,7 @@
         "source_id": "depot:migros-6679",
         "market": "migros",
         "depot_name": "Mjet Kadıköy Rasımpaşa Istanbu",
-        "skus": 11
+        "skus": 9
       },
       {
         "source_id": "depot:sok-1017",
@@ -766054,7 +766054,7 @@
         "source_id": "depot:sok-1432",
         "market": "sok",
         "depot_name": "Paşakapısı",
-        "skus": 6
+        "skus": 5
       },
       {
         "source_id": "depot:sok-4707",
@@ -766078,23 +766078,23 @@
         "source_id": "depot:tarim_kredi-5022",
         "market": "tarim_kredi",
         "depot_name": "Istanbul Kadıköy Market",
-        "skus": 17
+        "skus": 18
       },
       {
         "source_id": "depot:tarim_kredi-7488",
         "market": "tarim_kredi",
         "depot_name": "Istanbul Kadıköy Kızıltoprak",
-        "skus": 51
+        "skus": 49
       }
     ]
   },
   "latest_attempt": {
     "date": "2026-11-30",
-    "checked_at": "2026-11-30T05:53:43.127230+03:00",
+    "checked_at": "2026-11-30T20:09:15.888935+03:00",
     "status": "published",
     "errors": [],
-    "source_updated_today": 0,
-    "observed_skus": 1610,
+    "source_updated_today": 1597,
+    "observed_skus": 1597,
     "recovered_types": [],
     "recovery": [],
     "observed_by_type": {
@@ -766111,9 +766111,9 @@
       "breakfast_cereal": 22,
       "semolina": 7,
       "beef_mince": 6,
-      "beef_cubes": 6,
+      "beef_cubes": 5,
       "chicken_breast": 0,
-      "chicken_thigh": 2,
+      "chicken_thigh": 1,
       "whole_chicken": 15,
       "turkey": 1,
       "sucuk": 21,
@@ -766124,23 +766124,23 @@
       "sardine": 1,
       "smoked_salmon": 2,
       "salmon": 3,
-      "frozen_fish": 10,
+      "frozen_fish": 9,
       "fish_fingers": 0,
       "milk": 24,
-      "milk_lactosefree": 11,
+      "milk_lactosefree": 10,
       "yogurt": 20,
-      "strained_yogurt": 9,
-      "ayran": 21,
+      "strained_yogurt": 8,
+      "ayran": 20,
       "kefir": 18,
       "white_cheese": 19,
       "kasar": 22,
       "labneh": 22,
       "cream_cheese": 11,
-      "mozzarella": 4,
+      "mozzarella": 3,
       "eggs": 22,
       "cream": 17,
-      "sunflower_oil": 21,
-      "olive_oil": 20,
+      "sunflower_oil": 22,
+      "olive_oil": 19,
       "butter": 24,
       "margarine": 21,
       "corn_oil": 0,
@@ -766157,7 +766157,7 @@
       "strawberry": 0,
       "kiwi": 0,
       "avocado": 2,
-      "tomato": 7,
+      "tomato": 6,
       "cherry_tomato": 0,
       "cucumber": 2,
       "pepper": 8,
@@ -766165,7 +766165,7 @@
       "onion": 5,
       "garlic": 2,
       "eggplant": 2,
-      "zucchini": 3,
+      "zucchini": 2,
       "carrot": 1,
       "lettuce": 1,
       "spinach": 1,
@@ -766175,7 +766175,7 @@
       "mushroom": 5,
       "green_beans": 0,
       "sugar": 20,
-      "honey": 12,
+      "honey": 11,
       "jam": 20,
       "chocolate": 24,
       "biscuits": 21,
@@ -766197,14 +766197,14 @@
       "salt": 14,
       "vinegar": 20,
       "black_tea": 22,
-      "turkish_coffee": 21,
+      "turkish_coffee": 20,
       "instant_coffee": 7,
       "filter_coffee": 16,
       "cola": 23,
       "fruit_juice": 0,
       "iced_tea": 14,
-      "mineral_water": 18,
-      "water": 23,
+      "mineral_water": 17,
+      "water": 22,
       "energy_drink": 18,
       "soda": 20,
       "dish_liquid": 15,
@@ -766228,6 +766228,8 @@
       "paper_towel": 20,
       "wet_wipes": 9,
       "tissues": 11
-    }
+    },
+    "retained_same_day_types": [],
+    "published_skus": 1597
   }
 }

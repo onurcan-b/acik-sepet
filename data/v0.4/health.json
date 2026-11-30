@@ -12557,27 +12557,76 @@
   },
   {
     "date": "2026-11-30",
-    "rows": 1610,
-    "source_updated_today": 0,
-    "source_within_3_days": 1610,
+    "rows": 1597,
+    "source_updated_today": 1597,
+    "source_within_3_days": 1597,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 2014,
-    "depot_source_updated_today": 0,
+    "depot_observations": 1999,
+    "depot_source_updated_today": 1999,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1304,
-    "auditable_skus": 1610,
+    "single_source_skus": 1291,
+    "auditable_skus": 1597,
     "source_age_days": {
-      "1": 1610
+      "0": 1597
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-11-29",
-    "matched_slots": 1595,
-    "missing_slots": 1,
+    "matched_slots": 1582,
+    "missing_slots": 14,
     "new_slots": 15,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "large_price_moves": [
+      {
+        "slot_id": "id:03LZ",
+        "title": "Le Petit Marseillais Şeftali Sıvı Sabun 500 Ml",
+        "change_pct": 99.99
+      },
+      {
+        "slot_id": "id:0UDI",
+        "title": "Protex Cream Sıvı Sabun 300 Ml",
+        "change_pct": 99.99
+      },
+      {
+        "slot_id": "id:1ZAG",
+        "title": "Duru Sıvı Sabun Kiraz Çiçeği 500 Ml",
+        "change_pct": 99.99
+      },
+      {
+        "slot_id": "id:1ZG8",
+        "title": "Dalan D'Olive Zeytinyağlı Besleyici Sıvı Sabun 400 Ml",
+        "change_pct": 42.13
+      },
+      {
+        "slot_id": "id:039I",
+        "title": "Duru Okyanus Tazeliği Sıvı Sabun 1.5 Lt",
+        "change_pct": 41.42
+      },
+      {
+        "slot_id": "id:04MF",
+        "title": "Dove Nemlendirici Sıvı Sabun 450 Ml",
+        "change_pct": 41.42
+      },
+      {
+        "slot_id": "id:1KWR",
+        "title": "Activex Hassas Sıvı Sabun 500 Ml",
+        "change_pct": 41.42
+      },
+      {
+        "slot_id": "id:1MLC",
+        "title": "Dove Pink Cream Bar Sabun 90 Gr",
+        "change_pct": 41.41
+      },
+      {
+        "slot_id": "id:0TCX",
+        "title": "Dove Fresh Touch Cream Bar Sabun 90 Gr",
+        "change_pct": 25.99
+      },
+      {
+        "slot_id": "id:1Z23",
+        "title": "Dove Original Cream Bar Sabun 90 Gr",
+        "change_pct": 25.99
+      }
+    ],
+    "warnings": []
   }
 ]
