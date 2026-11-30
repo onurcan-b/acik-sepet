@@ -5,19 +5,19 @@
 <!-- ECB_RESEARCH_START -->
 ## ECB-style supermarket repricing research — provisional
 
-**Last observation:** 2026-11-29 · **1,603 comparable store–SKU quotes**. This experiment uses the existing main-branch snapshots, without additional scraping.
+**Last observation:** 2026-11-30 · **1,597 comparable store–SKU quotes**. This experiment uses the existing main-branch snapshots, without additional scraping.
 
 | Metric | Result |
 |:--|--:|
-| Food-only increasing quotations | **24.95%** |
-| Food-only decreasing quotations | **21.57%** |
-| All-basket increasing quotations | 24.73% |
-| All-basket decreasing quotations | 21.07% |
-| All-basket unchanged quotations | 54.20% |
+| Food-only increasing quotations | **25.13%** |
+| Food-only decreasing quotations | **20.83%** |
+| All-basket increasing quotations | 24.98% |
+| All-basket decreasing quotations | 20.30% |
+| All-basket unchanged quotations | 54.72% |
 | Food repricing breadth (≥10% increases in category) | 100.00% |
 | Research-category weight represented | 100.00% |
 
-**Like-for-like calendar comparison (all-basket increase frequency):** -3.69 percentage points versus 2026-10-29
+**Like-for-like calendar comparison (all-basket increase frequency):** -3.97 percentage points versus 2026-10-30
 
 ### Repricing frequency (monthly baseline, daily updates)
 
@@ -29,7 +29,7 @@
 
 ### Important quality warning
 
-**278 of 1609 raw matched store-SKU prices (17.3%) moved ≥20%** between previous month-end and latest observation; 3 approximately doubled. Promotion reversals are plausible but not confirmed. Price-change magnitudes are **not validated as structural repricing**.
+**272 of 1603 raw matched store-SKU prices (17.0%) moved ≥20%** between previous month-end and latest observation; 3 approximately doubled. Promotion reversals are plausible but not confirmed. Price-change magnitudes are **not validated as structural repricing**.
 
 Category-weight coverage means represented categories passed the minimum
 of five matched quotes; it **does not** mean a representative full basket.

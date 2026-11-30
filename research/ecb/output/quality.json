@@ -1,42 +1,42 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "denominator_note": "Unfiltered matched current versus prior month-end store × actual SKU quotes; different from sale-cleaned headline.",
   "previous_month_end_candidate_quotes": 2326,
-  "current_fresh_quotes": 2014,
-  "matched_quotes_before_outlier_exclusion": 1621,
-  "matched_within_reasonableness_bounds": 1609,
+  "current_fresh_quotes": 2020,
+  "matched_quotes_before_outlier_exclusion": 1615,
+  "matched_within_reasonableness_bounds": 1603,
   "outliers_excluded_by_bounds": 12,
-  "large_moves_20pct_count": 278,
-  "large_moves_20pct_share": 17.278,
+  "large_moves_20pct_count": 272,
+  "large_moves_20pct_share": 16.968,
   "near_exact_2x_count": 3,
   "near_exact_5to3_count": 4,
   "by_retailer": {
     "a101": {
       "matched": 27,
-      "large_moves": 2
+      "large_moves": 3
     },
     "bim": {
       "matched": 310,
       "large_moves": 42
     },
     "carrefour": {
-      "matched": 371,
-      "large_moves": 93
+      "matched": 367,
+      "large_moves": 87
     },
     "hakmar": {
-      "matched": 234,
+      "matched": 235,
       "large_moves": 11
     },
     "migros": {
-      "matched": 390,
-      "large_moves": 104
+      "matched": 388,
+      "large_moves": 103
     },
     "sok": {
-      "matched": 219,
+      "matched": 214,
       "large_moves": 16
     },
     "tarim_kredi": {
-      "matched": 58,
+      "matched": 62,
       "large_moves": 10
     }
   },
