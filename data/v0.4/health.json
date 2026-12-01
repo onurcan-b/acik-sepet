@@ -12628,5 +12628,389 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-01",
+    "rows": 1345,
+    "source_updated_today": 1345,
+    "source_within_3_days": 1345,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 1666,
+    "depot_source_updated_today": 1666,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1087,
+    "auditable_skus": 1345,
+    "source_age_days": {
+      "0": 1345
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-11-30",
+    "matched_slots": 1309,
+    "missing_slots": 288,
+    "new_slots": 36,
+    "large_price_moves": [
+      {
+        "slot_id": "id:1V23",
+        "title": "Peros Bakım Renkliler Sıvı Çamaşır Deterjanı 3 Lt",
+        "change_pct": 100.03
+      },
+      {
+        "slot_id": "id:00FM",
+        "title": "Domestos Çam Ferahlığı Yüzey Temizleyici 1.5 Lt",
+        "change_pct": 75.04
+      },
+      {
+        "slot_id": "id:1611",
+        "title": "Master Potato Soğanlı Ekşi Kremalı Cips 160 Gr",
+        "change_pct": 70.24
+      },
+      {
+        "slot_id": "id:1MKI",
+        "title": "Pınar Aç Bitir Hindi Salam Büyük Dilim 60 Gr",
+        "change_pct": 61.2
+      },
+      {
+        "slot_id": "id:214J",
+        "title": "Ace Klasik Çamaşır Suyu 5 Lt",
+        "change_pct": 57.91
+      },
+      {
+        "slot_id": "id:20BV",
+        "title": "Kahve Dünyası Tambol Fındıklı Sütlü Çikolata 77 Gr",
+        "change_pct": 57.76
+      },
+      {
+        "slot_id": "id:1BCK",
+        "title": "Parex Natura Büzgülü Çöp Torbası Büyük Boy 10 Adet",
+        "change_pct": 54.6
+      },
+      {
+        "slot_id": "id:0JGT",
+        "title": "Parex Ekstra Dayanıklı Çöp Torbası Battal 7 Adet",
+        "change_pct": 53.88
+      },
+      {
+        "slot_id": "id:1V68",
+        "title": "Nustil Organik Glutensiz Yulaf Ezmesi 250 Gr",
+        "change_pct": 53.42
+      },
+      {
+        "slot_id": "id:1ZGN",
+        "title": "Parex Klasik Yeşil Düz Sünger 5 Adet",
+        "change_pct": 50.13
+      },
+      {
+        "slot_id": "id:0WEF",
+        "title": "Frosch Greyfurt Özlü Mutfak Yüzey Temizleyici 500 Ml",
+        "change_pct": 47.63
+      },
+      {
+        "slot_id": "id:1ZID",
+        "title": "Pınar Aç Bitir Kokteyl Sosis 180 Gr",
+        "change_pct": 46.7
+      },
+      {
+        "slot_id": "id:0SL7",
+        "title": "Frosch Aloe Vera Sıvı Çamaşır Deterjanı 1.5 Lt",
+        "change_pct": 45.48
+      },
+      {
+        "slot_id": "id:1Z93",
+        "title": "Ekici Krem Peynir 400 Gr",
+        "change_pct": 45.01
+      },
+      {
+        "slot_id": "id:00WE",
+        "title": "Tarım Kredi Sade Çikolatalı Mısır Ve Buğday Gevreği 450 Gr",
+        "change_pct": 42.93
+      },
+      {
+        "slot_id": "id:03NK",
+        "title": "Kiri Labne Tam Yağlı Taze Peynir 150 Gr",
+        "change_pct": 42.89
+      },
+      {
+        "slot_id": "id:1WRY",
+        "title": "Tukaş Domates Salçası 830 Gr",
+        "change_pct": -42.88
+      },
+      {
+        "slot_id": "id:1YNX",
+        "title": "Peros Siyahlar İçin Sıvı Çamaşır Deterjanı Bakım 3 Lt",
+        "change_pct": 41.43
+      },
+      {
+        "slot_id": "id:0YEI",
+        "title": "Dixi Çam Yüzey Temizleyici 2.5 Lt",
+        "change_pct": 40.64
+      },
+      {
+        "slot_id": "id:05C5",
+        "title": "Balparmak Yayla Ve Ova Çiçek Balı 850 Gr",
+        "change_pct": 40.08
+      },
+      {
+        "slot_id": "id:1RBK",
+        "title": "Le Petit Marseillais Şeftali ve Nektarin Duş Jeli 400 Ml",
+        "change_pct": -40.01
+      },
+      {
+        "slot_id": "id:1S1Q",
+        "title": "Le Petit Marseillais Akdeniz Çileği Duş Jeli 400 Ml",
+        "change_pct": -40.01
+      },
+      {
+        "slot_id": "id:1ZHR",
+        "title": "Tat Domates Salçası 1.5 Kg",
+        "change_pct": -36.41
+      },
+      {
+        "slot_id": "id:2564",
+        "title": "Tarım Kredi Türk Kahvesi 200 Gr",
+        "change_pct": 36.26
+      },
+      {
+        "slot_id": "id:025Q",
+        "title": "Uzman Kasap Poşetli Bütün Piliç 1 Kg",
+        "change_pct": 35.02
+      },
+      {
+        "slot_id": "id:0CWM",
+        "title": "Erşan Vakumlu Kangal Sucuk 200 Gr",
+        "change_pct": 34.55
+      },
+      {
+        "slot_id": "id:1YGY",
+        "title": "Tarım Kredi Un 5 Kg",
+        "change_pct": 33.56
+      },
+      {
+        "slot_id": "id:0OYB",
+        "title": "Piyale İşkembe Çorbası 65 Gr",
+        "change_pct": -33.43
+      },
+      {
+        "slot_id": "id:0X6K",
+        "title": "Piyale Tarhana Çorbası 65 Gr",
+        "change_pct": -33.43
+      },
+      {
+        "slot_id": "id:0YLX",
+        "title": "Piyale Kremalı Tavuk Çorbası 62 Gr",
+        "change_pct": -33.43
+      },
+      {
+        "slot_id": "id:0ZYR",
+        "title": "Piyale Yayla Çorbası 80 Gr",
+        "change_pct": -33.43
+      },
+      {
+        "slot_id": "id:10QL",
+        "title": "Piyale Kremalı Mantar Çorbası 65 Gr",
+        "change_pct": -33.43
+      },
+      {
+        "slot_id": "id:1QJA",
+        "title": "Tamek Haşlanmış Nohut 800 Gr",
+        "change_pct": 33.34
+      },
+      {
+        "slot_id": "id:20TK",
+        "title": "Bee'o Yayla Çiçek Balı Ham Bal 300 Gr",
+        "change_pct": 33.33
+      },
+      {
+        "slot_id": "id:160O",
+        "title": "Master Potato Soğanlı Ekşi Kremalı Cips 60 Gr",
+        "change_pct": -33.28
+      },
+      {
+        "slot_id": "id:19HL",
+        "title": "Nustil Organik Glutensiz Gevrekler Karışımı 250 Gr",
+        "change_pct": -32.41
+      },
+      {
+        "slot_id": "id:0YXX",
+        "title": "Domestos Yüzey Temizleyici Okyanus 1.5 Lt",
+        "change_pct": 32.3
+      },
+      {
+        "slot_id": "id:217T",
+        "title": "Domestos Bahar Çiçekleri Yüzey Temizleyici 1.5 Lt",
+        "change_pct": 32.3
+      },
+      {
+        "slot_id": "id:0CNK",
+        "title": "SuperFresh Zeytinyağlı Ton Balığı 3x75 Gr",
+        "change_pct": 32.29
+      },
+      {
+        "slot_id": "id:1SOX",
+        "title": "Polonez Fıstıklı Salam 90 Gr",
+        "change_pct": 32.01
+      },
+      {
+        "slot_id": "id:0CQ0",
+        "title": "Tarım Kredi Un 2 Kg",
+        "change_pct": -30.43
+      },
+      {
+        "slot_id": "id:0FNZ",
+        "title": "Hacı Şakir Kalıp Sabun Leylak 4x150 Gr",
+        "change_pct": -30.0
+      },
+      {
+        "slot_id": "id:0UDI",
+        "title": "Protex Cream Sıvı Sabun 300 Ml",
+        "change_pct": -30.0
+      },
+      {
+        "slot_id": "id:1RYB",
+        "title": "Hacı Şakir Elegan Güzellik Sabunu 4x70 Gr",
+        "change_pct": -30.0
+      },
+      {
+        "slot_id": "id:1YQL",
+        "title": "Hacı Şakir Doğal Kalıp Sabun 4x150 Gr",
+        "change_pct": -30.0
+      },
+      {
+        "slot_id": "id:3X5D",
+        "title": "Kahve Dünyası Tam Bol Fındık Dolgulu Sütlü Çikolata 100 Gr",
+        "change_pct": 29.89
+      },
+      {
+        "slot_id": "id:3X2H",
+        "title": "Fiskobirlik Nuga Kakaolu Fındık Kreması 700 Gr",
+        "change_pct": 29.74
+      },
+      {
+        "slot_id": "id:10BC",
+        "title": "Saka Su 500 Ml",
+        "change_pct": -29.2
+      },
+      {
+        "slot_id": "id:075V",
+        "title": "Parex Trend Klasik Oluklu Sünger 5 Adet",
+        "change_pct": 29.17
+      },
+      {
+        "slot_id": "id:1ZTZ",
+        "title": "Macromax Extra Güçlü Çöp Torbası Orta Boy 15 Adet",
+        "change_pct": 29.13
+      },
+      {
+        "slot_id": "id:0EHN",
+        "title": "Tchibo Gold Selection Filtre Kahve 250 Gr",
+        "change_pct": -27.57
+      },
+      {
+        "slot_id": "id:073M",
+        "title": "Güres Bıldırcın Yumurta 12 Adet",
+        "change_pct": -27.46
+      },
+      {
+        "slot_id": "id:2167",
+        "title": "Humm Organik Tam Tahıllı Ballı Kahvaltılık Gevrek 80 Gr",
+        "change_pct": 26.33
+      },
+      {
+        "slot_id": "id:1MRO",
+        "title": "Sensodyne Ferah Nefes Diş Macunu 100 Ml",
+        "change_pct": 25.14
+      },
+      {
+        "slot_id": "id:1PMO",
+        "title": "Sensodyne-F Diş Macunu 100 Ml",
+        "change_pct": 25.14
+      },
+      {
+        "slot_id": "id:20PV",
+        "title": "Fibril Sedir Ağacı Islak Mendil 90 Adet",
+        "change_pct": 25.03
+      },
+      {
+        "slot_id": "id:1WE3",
+        "title": "Carrefour Çift Katlı Tuvalet Kağıdı 32 Adet",
+        "change_pct": 25.01
+      },
+      {
+        "slot_id": "id:0R2O",
+        "title": "Aytaç Şipşak Piliç Salam Dilimli 60 Gr",
+        "change_pct": -25.0
+      },
+      {
+        "slot_id": "id:0PTY",
+        "title": "Amigo Karışık Kuruyemiş 150 Gr",
+        "change_pct": -24.22
+      },
+      {
+        "slot_id": "id:3W82",
+        "title": "Keskinoğlu Yumurta L Boy 15 Adet",
+        "change_pct": 23.9
+      },
+      {
+        "slot_id": "id:1LZF",
+        "title": "Keskinoğlu Yumurta M Boy 30 Adet",
+        "change_pct": 23.45
+      },
+      {
+        "slot_id": "id:1T73",
+        "title": "Le Petit Marseillais Duş Jeli Beyaz Şeftali & Nektarin 650 Ml",
+        "change_pct": -23.06
+      },
+      {
+        "slot_id": "id:1LKP",
+        "title": "Muratbey Tam Yağlı Taze Kaşar Peyniri 500 Gr",
+        "change_pct": 23.0
+      },
+      {
+        "slot_id": "id:0X7M",
+        "title": "Bizim Vatan Domates Salçası 830 Gr",
+        "change_pct": 22.95
+      },
+      {
+        "slot_id": "id:0NK4",
+        "title": "Domestos Kar Beyazı Çamaşır Suyu 1.85 Lt",
+        "change_pct": 22.77
+      },
+      {
+        "slot_id": "id:1FYF",
+        "title": "Domestos Ultra Beyaz Çamaşır Suyu 1.85 Lt",
+        "change_pct": 22.77
+      },
+      {
+        "slot_id": "id:1WHK",
+        "title": "Saka Doğal Mineralli Su 5 Lt",
+        "change_pct": -22.61
+      },
+      {
+        "slot_id": "id:11PX",
+        "title": "Kuzey Balık Dondurulmuş Alabalık Fileto 500 Gr",
+        "change_pct": 22.3
+      },
+      {
+        "slot_id": "id:1P6M",
+        "title": "Saka Su 10 Lt",
+        "change_pct": -21.57
+      },
+      {
+        "slot_id": "id:0ZTF",
+        "title": "Duru Hydro Pure Sabun 4x135 Gr",
+        "change_pct": -21.03
+      },
+      {
+        "slot_id": "id:1K49",
+        "title": "Kızılay Sade Maden Suyu 6x200 Ml",
+        "change_pct": 20.22
+      },
+      {
+        "slot_id": "id:1P4Y",
+        "title": "Ace Klasik Çamaşır Suyu 1 Lt",
+        "change_pct": 20.01
+      }
+    ],
+    "warnings": []
   }
 ]
