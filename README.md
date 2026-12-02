@@ -5,19 +5,19 @@
 <!-- ECB_RESEARCH_START -->
 ## ECB-style supermarket repricing research — provisional
 
-**Last observation:** 2026-11-30 · **1,597 comparable store–SKU quotes**. This experiment uses the existing main-branch snapshots, without additional scraping.
+**Last observation:** 2026-12-01 · **1,609 comparable store–SKU quotes**. This experiment uses the existing main-branch snapshots, without additional scraping.
 
 | Metric | Result |
 |:--|--:|
-| Food-only increasing quotations | **25.13%** |
-| Food-only decreasing quotations | **20.83%** |
-| All-basket increasing quotations | 24.98% |
-| All-basket decreasing quotations | 20.30% |
-| All-basket unchanged quotations | 54.72% |
-| Food repricing breadth (≥10% increases in category) | 100.00% |
+| Food-only increasing quotations | **5.40%** |
+| Food-only decreasing quotations | **4.27%** |
+| All-basket increasing quotations | 5.78% |
+| All-basket decreasing quotations | 4.23% |
+| All-basket unchanged quotations | 89.99% |
+| Food repricing breadth (≥10% increases in category) | 29.21% |
 | Research-category weight represented | 100.00% |
 
-**Like-for-like calendar comparison (all-basket increase frequency):** -3.97 percentage points versus 2026-10-30
+**Like-for-like calendar comparison (all-basket increase frequency):** +5.10 percentage points versus 2026-11-01
 
 ### Repricing frequency (monthly baseline, daily updates)
 
@@ -29,7 +29,7 @@
 
 ### Important quality warning
 
-**272 of 1603 raw matched store-SKU prices (17.0%) moved ≥20%** between previous month-end and latest observation; 3 approximately doubled. Promotion reversals are plausible but not confirmed. Price-change magnitudes are **not validated as structural repricing**.
+**99 of 1624 raw matched store-SKU prices (6.1%) moved ≥20%** between previous month-end and latest observation; 0 approximately doubled. Promotion reversals are plausible but not confirmed. Price-change magnitudes are **not validated as structural repricing**.
 
 Category-weight coverage means represented categories passed the minimum
 of five matched quotes; it **does not** mean a representative full basket.
