@@ -13012,5 +13012,74 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-02",
+    "rows": 1577,
+    "source_updated_today": 1577,
+    "source_within_3_days": 1577,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 1964,
+    "depot_source_updated_today": 1964,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1283,
+    "auditable_skus": 1577,
+    "source_age_days": {
+      "0": 1577
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-01",
+    "matched_slots": 1316,
+    "missing_slots": 29,
+    "new_slots": 261,
+    "large_price_moves": [
+      {
+        "slot_id": "id:1PEG",
+        "title": "İpek Yağ Hazinesi Şampuan 480 Ml",
+        "change_pct": 33.56
+      },
+      {
+        "slot_id": "id:0G6N",
+        "title": "Maydanoz 1 Adet",
+        "change_pct": 33.44
+      },
+      {
+        "slot_id": "id:1K8K",
+        "title": "Ülker Caramio Sütlü Çikolata 32 Gr",
+        "change_pct": 27.91
+      },
+      {
+        "slot_id": "id:1Y3H",
+        "title": "Ülker Çıtır Kadayıflı Antep Fıstıklı Sütlü Çikolata 35 Gr",
+        "change_pct": 25.16
+      },
+      {
+        "slot_id": "id:17ZE",
+        "title": "Torku Ayran 1 Lt",
+        "change_pct": -24.37
+      },
+      {
+        "slot_id": "id:1NWB",
+        "title": "Duru Türk Hamamı Klasik Kalıp Sabun 800 Gr",
+        "change_pct": -23.46
+      },
+      {
+        "slot_id": "id:1I0Y",
+        "title": "Eko Domates 1 Kg",
+        "change_pct": -22.23
+      },
+      {
+        "slot_id": "id:0VX2",
+        "title": "Sana Klasik Margarin 250 Gr",
+        "change_pct": 21.54
+      },
+      {
+        "slot_id": "id:1Z23",
+        "title": "Dove Original Cream Bar Sabun 90 Gr",
+        "change_pct": 20.78
+      }
+    ],
+    "warnings": []
   }
 ]
