@@ -13560,5 +13560,129 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-04",
+    "rows": 1585,
+    "source_updated_today": 1585,
+    "source_within_3_days": 1585,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 1975,
+    "depot_source_updated_today": 1975,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1281,
+    "auditable_skus": 1585,
+    "source_age_days": {
+      "0": 1585
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-03",
+    "matched_slots": 1523,
+    "missing_slots": 34,
+    "new_slots": 62,
+    "large_price_moves": [
+      {
+        "slot_id": "id:20SM",
+        "title": "Scotch-Brite Renkli Bez 3 Adet",
+        "change_pct": 237.0
+      },
+      {
+        "slot_id": "id:0LKE",
+        "title": "Jacobs Monarch Filtre Kahve 500 Gr",
+        "change_pct": 98.99
+      },
+      {
+        "slot_id": "id:0QLG",
+        "title": "Colgate 360 Gelişmiş Diş Fırçası 1 Adet",
+        "change_pct": -50.0
+      },
+      {
+        "slot_id": "id:11QI",
+        "title": "Colgate Extra Clean Orta Diş Fırçası 2 Adet",
+        "change_pct": -50.0
+      },
+      {
+        "slot_id": "id:1Y7O",
+        "title": "Colgate Mikro İnce Siyah Diş Fırçası 2 Adet",
+        "change_pct": -50.0
+      },
+      {
+        "slot_id": "id:1ZNM",
+        "title": "Colgate Üçlü Etki Diş Macunu 250 Ml",
+        "change_pct": -50.0
+      },
+      {
+        "slot_id": "id:00FM",
+        "title": "Domestos Çam Ferahlığı Yüzey Temizleyici 1.5 Lt",
+        "change_pct": -42.87
+      },
+      {
+        "slot_id": "id:1R0T",
+        "title": "Reis Gönen Baldo Pirinç 1 Kg",
+        "change_pct": 37.47
+      },
+      {
+        "slot_id": "id:1TX6",
+        "title": "Colgate Zigzag Aktif Kömür Diş Fırçası 2 Adet",
+        "change_pct": -29.29
+      },
+      {
+        "slot_id": "id:1DG3",
+        "title": "Hindi Sosis 130 Gr",
+        "change_pct": -27.78
+      },
+      {
+        "slot_id": "id:20I3",
+        "title": "Torku Sütlü Çikolata 60 Gr",
+        "change_pct": 27.41
+      },
+      {
+        "slot_id": "id:1IYP",
+        "title": "Master Potato Original Patates Cipsi 160 Gr",
+        "change_pct": -27.06
+      },
+      {
+        "slot_id": "id:1078",
+        "title": "Colgate Total Nane Temizliği Diş Macunu 75 Ml",
+        "change_pct": -25.84
+      },
+      {
+        "slot_id": "id:1L60",
+        "title": "Elidor Şampuan Çeşitleri 400 Ml",
+        "change_pct": -25.11
+      },
+      {
+        "slot_id": "id:0D47",
+        "title": "Nuh'un Ankara Vitaminli Arpa Şehriye 500 Gr",
+        "change_pct": -24.68
+      },
+      {
+        "slot_id": "id:0YXX",
+        "title": "Domestos Yüzey Temizleyici Okyanus 1.5 Lt",
+        "change_pct": -24.42
+      },
+      {
+        "slot_id": "id:217T",
+        "title": "Domestos Bahar Çiçekleri Yüzey Temizleyici 1.5 Lt",
+        "change_pct": -24.42
+      },
+      {
+        "slot_id": "id:1J33",
+        "title": "Şölen Ozmo Fun Figürlü Sütlü Çikolata 23 Gr",
+        "change_pct": -23.73
+      },
+      {
+        "slot_id": "id:134Z",
+        "title": "Yeşil Biber 1 Kg",
+        "change_pct": -20.2
+      },
+      {
+        "slot_id": "id:1TB2",
+        "title": "Duru Lux Perfumes Orkide Özleri Duş Jeli 450 Ml",
+        "change_pct": 20.01
+      }
+    ],
+    "warnings": []
   }
 ]
