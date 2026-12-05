@@ -1091,15 +1091,15 @@ date,group_id,label,scope,weight,index,coverage,types,baseline_types
 2026-12-04,drinks,Alkolsüz içecekler,food,0.05,103.2345,0.9091,10,11
 2026-12-04,household_cleaning,Ev temizlik sarf malzemeleri,nonfood,0.07,102.4401,0.8,8,10
 2026-12-04,personal_paper,Kişisel bakım ve kağıt ürünleri,nonfood,0.04,103.9674,0.9091,10,11
-2026-12-05,bread_cereals,"Ekmek, tahıllar ve makarna",food,0.14,114.194,0.75,9,12
-2026-12-05,meat,Et ve et ürünleri,food,0.15,102.1947,0.7,7,10
-2026-12-05,fish,Balık ve deniz ürünleri,food,0.04,111.5535,0.6667,4,6
-2026-12-05,dairy_eggs,Süt ürünleri ve yumurta,food,0.14,103.5285,0.9231,12,13
-2026-12-05,oils_fats,Yağlar,food,0.06,100.6658,0.8,4,5
-2026-12-05,fruit,Meyve,food,0.08,80.2826,0.7692,10,13
+2026-12-05,bread_cereals,"Ekmek, tahıllar ve makarna",food,0.14,114.5409,0.75,9,12
+2026-12-05,meat,Et ve et ürünleri,food,0.15,100.819,0.7,7,10
+2026-12-05,fish,Balık ve deniz ürünleri,food,0.04,,0.5,3,6
+2026-12-05,dairy_eggs,Süt ürünleri ve yumurta,food,0.14,103.2137,0.9231,12,13
+2026-12-05,oils_fats,Yağlar,food,0.06,100.0556,0.8,4,5
+2026-12-05,fruit,Meyve,food,0.08,81.8588,0.7692,10,13
 2026-12-05,vegetables,Sebze,food,0.11,,0.4706,8,17
-2026-12-05,sugar_snacks,"Şeker, tatlı ve atıştırmalık",food,0.08,104.6644,1.0,12,12
-2026-12-05,other_food,Diğer gıda,food,0.04,96.8075,0.9,9,10
-2026-12-05,drinks,Alkolsüz içecekler,food,0.05,103.2345,0.9091,10,11
-2026-12-05,household_cleaning,Ev temizlik sarf malzemeleri,nonfood,0.07,102.4401,0.8,8,10
-2026-12-05,personal_paper,Kişisel bakım ve kağıt ürünleri,nonfood,0.04,103.9674,0.9091,10,11
+2026-12-05,sugar_snacks,"Şeker, tatlı ve atıştırmalık",food,0.08,102.5329,1.0,12,12
+2026-12-05,other_food,Diğer gıda,food,0.04,96.8585,0.9,9,10
+2026-12-05,drinks,Alkolsüz içecekler,food,0.05,102.1077,0.9091,10,11
+2026-12-05,household_cleaning,Ev temizlik sarf malzemeleri,nonfood,0.07,102.4327,0.8,8,10
+2026-12-05,personal_paper,Kişisel bakım ve kağıt ürünleri,nonfood,0.04,104.1199,0.9091,10,11
