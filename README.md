@@ -16,9 +16,9 @@ Turuncu boş noktalar kısmi kapsamı; çizgideki boşluklar yayımlanamayan gü
 <!-- STATS_START -->
 | Endeks | Günlük | 7 gün | 30 gün | Bazdan beri |
 |---:|---:|---:|---:|---:|
-| **104.78** | +0.12% | +0.48% | +0.74% | +4.78% |
+| **104.78** | +0.11% | +0.48% | +0.74% | +4.78% |
 
-**%85** kategori ağırlığı · **91 tip / 1449 SKU** başlığa katkı · **1557 SKU** toplandı.
+**%85** kategori ağırlığı · **91 tip / 1435 SKU** başlığa katkı · **1555 SKU** toplandı.
 <!-- STATS_END -->
 
 ### Kategorilerde son yedi gün
