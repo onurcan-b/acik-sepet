@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-05",
-  "checked_at": "2026-12-05T17:35:33.178357+03:00",
-  "status": "published_with_retained_types",
+  "date": "2026-12-06",
+  "checked_at": "2026-12-06T05:32:27.934942+03:00",
+  "status": "published",
   "errors": [],
-  "source_updated_today": 1544,
-  "observed_skus": 1555,
+  "source_updated_today": 0,
+  "observed_skus": 1557,
   "recovered_types": [],
   "recovery": [],
   "observed_by_type": {
     "bread_white": 2,
-    "bread_toast": 6,
+    "bread_toast": 7,
     "bread_wholewheat": 5,
     "flour_wheat": 19,
     "rice": 24,
@@ -32,7 +32,7 @@
     "meatballs": 7,
     "tuna": 18,
     "sardine": 1,
-    "smoked_salmon": 2,
+    "smoked_salmon": 3,
     "salmon": 5,
     "frozen_fish": 6,
     "fish_fingers": 0,
@@ -138,42 +138,5 @@
     "paper_towel": 21,
     "wet_wipes": 6,
     "tissues": 8
-  },
-  "retained_same_day_types": [
-    {
-      "type_id": "beef_cubes",
-      "label": "Dana kuşbaşı / sote",
-      "reason": "Same-day coverage regression for beef_cubes: 8 -> 5",
-      "new_observed_skus": 5,
-      "retained_skus": 8,
-      "collected_at": [
-        "2026-12-05T00:31:32.258857+03:00",
-        "2026-12-05T00:31:32.258865+03:00",
-        "2026-12-05T00:31:32.258868+03:00",
-        "2026-12-05T00:31:32.258871+03:00",
-        "2026-12-05T00:31:32.258873+03:00",
-        "2026-12-05T00:31:32.258875+03:00",
-        "2026-12-05T00:31:32.258877+03:00",
-        "2026-12-05T00:31:32.258879+03:00"
-      ]
-    },
-    {
-      "type_id": "frozen_fish",
-      "label": "Dondurulmuş balık",
-      "reason": "Same-day coverage regression for frozen_fish: 8 -> 6",
-      "new_observed_skus": 6,
-      "retained_skus": 8,
-      "collected_at": [
-        "2026-12-05T00:32:03.524925+03:00",
-        "2026-12-05T00:32:03.524933+03:00",
-        "2026-12-05T00:32:03.524936+03:00",
-        "2026-12-05T00:32:03.524938+03:00",
-        "2026-12-05T00:32:03.524941+03:00",
-        "2026-12-05T00:32:03.524943+03:00",
-        "2026-12-05T00:32:03.524945+03:00",
-        "2026-12-05T00:32:03.524947+03:00"
-      ]
-    }
-  ],
-  "published_skus": 1560
+  }
 }
