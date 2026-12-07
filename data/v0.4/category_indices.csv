@@ -1115,3 +1115,15 @@ date,group_id,label,scope,weight,index,coverage,types,baseline_types
 2026-12-06,drinks,Alkolsüz içecekler,food,0.05,102.1906,0.9091,10,11
 2026-12-06,household_cleaning,Ev temizlik sarf malzemeleri,nonfood,0.07,102.4327,0.8,8,10
 2026-12-06,personal_paper,Kişisel bakım ve kağıt ürünleri,nonfood,0.04,104.1199,0.9091,10,11
+2026-12-07,bread_cereals,"Ekmek, tahıllar ve makarna",food,0.14,114.636,0.75,9,12
+2026-12-07,meat,Et ve et ürünleri,food,0.15,101.3648,0.7,7,10
+2026-12-07,fish,Balık ve deniz ürünleri,food,0.04,,0.5,3,6
+2026-12-07,dairy_eggs,Süt ürünleri ve yumurta,food,0.14,103.2137,0.9231,12,13
+2026-12-07,oils_fats,Yağlar,food,0.06,100.0556,0.8,4,5
+2026-12-07,fruit,Meyve,food,0.08,81.8588,0.7692,10,13
+2026-12-07,vegetables,Sebze,food,0.11,,0.4706,8,17
+2026-12-07,sugar_snacks,"Şeker, tatlı ve atıştırmalık",food,0.08,102.5329,1.0,12,12
+2026-12-07,other_food,Diğer gıda,food,0.04,96.8585,0.9,9,10
+2026-12-07,drinks,Alkolsüz içecekler,food,0.05,102.1906,0.9091,10,11
+2026-12-07,household_cleaning,Ev temizlik sarf malzemeleri,nonfood,0.07,102.4327,0.8,8,10
+2026-12-07,personal_paper,Kişisel bakım ve kağıt ürünleri,nonfood,0.04,104.1199,0.9091,10,11
