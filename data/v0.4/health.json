@@ -13871,27 +13871,102 @@
   },
   {
     "date": "2026-12-07",
-    "rows": 1582,
-    "source_updated_today": 0,
-    "source_within_3_days": 1582,
+    "rows": 1569,
+    "source_updated_today": 1563,
+    "source_within_3_days": 1569,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 1981,
-    "depot_source_updated_today": 0,
+    "depot_observations": 1968,
+    "depot_source_updated_today": 1962,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1275,
-    "auditable_skus": 1582,
+    "single_source_skus": 1263,
+    "auditable_skus": 1569,
     "source_age_days": {
-      "1": 1582
+      "0": 1563,
+      "1": 6
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-06",
-    "matched_slots": 1555,
-    "missing_slots": 0,
-    "new_slots": 27,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "matched_slots": 1527,
+    "missing_slots": 28,
+    "new_slots": 42,
+    "large_price_moves": [
+      {
+        "slot_id": "id:0MJW",
+        "title": "Pol's Gurme Şeker İlavesiz Vişne Reçeli 285 Gr",
+        "change_pct": 66.67
+      },
+      {
+        "slot_id": "id:0VL9",
+        "title": "Servet Şekerleme Kakaolu Tahin Helvası 200 Gr",
+        "change_pct": 66.67
+      },
+      {
+        "slot_id": "id:1HJF",
+        "title": "Pol's Gurme Serisi Yerli Susam Tahin Helvası 300 Gr",
+        "change_pct": 66.67
+      },
+      {
+        "slot_id": "id:1PPI",
+        "title": "Servet Şekerleme Sade Tahin Helvası 200 Gr",
+        "change_pct": 66.67
+      },
+      {
+        "slot_id": "id:1RSY",
+        "title": "Yenigün Şeker İlavesiz Çilek Reçeli 290 Gr",
+        "change_pct": 66.67
+      },
+      {
+        "slot_id": "id:1STV",
+        "title": "Tat Geleneksel Vişne Reçeli 380 Gr",
+        "change_pct": 66.67
+      },
+      {
+        "slot_id": "id:1IBI",
+        "title": "Yayla Kırmızı Mercimek 1 Kg",
+        "change_pct": 60.04
+      },
+      {
+        "slot_id": "id:1SGZ",
+        "title": "Jacobs Monarch Filtre Kahve 250 Gr",
+        "change_pct": 42.86
+      },
+      {
+        "slot_id": "id:1XXU",
+        "title": "Jacobs Origins Fusion Uganda & Kenya Filtre Kahve 200 Gr",
+        "change_pct": 42.86
+      },
+      {
+        "slot_id": "id:201M",
+        "title": "Kahve Dünyası Filtre Kahve 250 Gr",
+        "change_pct": 42.86
+      },
+      {
+        "slot_id": "id:1OHO",
+        "title": "Yenigün Şeker İlavesiz Dört Meyve Reçeli 290 Gr",
+        "change_pct": 29.1
+      },
+      {
+        "slot_id": "id:1P29",
+        "title": "Sırma Doğal Maden Suyu 6x200 Ml",
+        "change_pct": 28.52
+      },
+      {
+        "slot_id": "id:05AX",
+        "title": "Portakal 1 Kg",
+        "change_pct": 25.32
+      },
+      {
+        "slot_id": "id:1WO5",
+        "title": "İçim Süzme Yoğurt 500 Gr",
+        "change_pct": 23.01
+      },
+      {
+        "slot_id": "id:0I2G",
+        "title": "Tariş Organik Naturel Sızma Zeytinyağı 500 Ml",
+        "change_pct": -22.58
+      }
+    ],
+    "warnings": []
   }
 ]
