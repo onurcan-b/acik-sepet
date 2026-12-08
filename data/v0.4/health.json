@@ -13968,5 +13968,104 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-08",
+    "rows": 1328,
+    "source_updated_today": 1328,
+    "source_within_3_days": 1328,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 1661,
+    "depot_source_updated_today": 1661,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1068,
+    "auditable_skus": 1328,
+    "source_age_days": {
+      "0": 1328
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-07",
+    "matched_slots": 1316,
+    "missing_slots": 253,
+    "new_slots": 12,
+    "large_price_moves": [
+      {
+        "slot_id": "id:20SM",
+        "title": "Scotch-Brite Renkli Bez 3 Adet",
+        "change_pct": -70.33
+      },
+      {
+        "slot_id": "id:0GJW",
+        "title": "Parex Güçlü Çöp Torbası Battal 10 Adet",
+        "change_pct": 59.96
+      },
+      {
+        "slot_id": "id:0LKE",
+        "title": "Jacobs Monarch Filtre Kahve 500 Gr",
+        "change_pct": -49.75
+      },
+      {
+        "slot_id": "id:1DG3",
+        "title": "Hindi Sosis 130 Gr",
+        "change_pct": 38.46
+      },
+      {
+        "slot_id": "id:1839",
+        "title": "Gedik Bütün Piliç 1 Kg",
+        "change_pct": 36.36
+      },
+      {
+        "slot_id": "id:1YZV",
+        "title": "Keskinoğlu Bütün Piliç 1 Kg",
+        "change_pct": 36.36
+      },
+      {
+        "slot_id": "id:1GJZ",
+        "title": "Binvezir Şişe Ayran 1.5 Lt",
+        "change_pct": 31.82
+      },
+      {
+        "slot_id": "id:134Z",
+        "title": "Yeşil Biber 1 Kg",
+        "change_pct": 25.32
+      },
+      {
+        "slot_id": "id:056A",
+        "title": "Taze Bütün Poşet Piliç 1 Kg",
+        "change_pct": 23.85
+      },
+      {
+        "slot_id": "id:00DR",
+        "title": "Dost Günlük Pastörize Süt 1 Lt",
+        "change_pct": 23.81
+      },
+      {
+        "slot_id": "id:1NFI",
+        "title": "Maden Suyu 6x200 Ml",
+        "change_pct": 22.22
+      },
+      {
+        "slot_id": "id:1P7S",
+        "title": "Maden Suyu 6x250 Ml",
+        "change_pct": 22.22
+      },
+      {
+        "slot_id": "id:0EVV",
+        "title": "Mandalina 1 Kg",
+        "change_pct": 20.69
+      },
+      {
+        "slot_id": "id:182O",
+        "title": "Kahverengi Yumurta 10 Adet",
+        "change_pct": 20.25
+      },
+      {
+        "slot_id": "id:0K3T",
+        "title": "Bili Bili Yumurta 53-62 Gr 30 Adet",
+        "change_pct": 20.13
+      }
+    ],
+    "warnings": []
   }
 ]
