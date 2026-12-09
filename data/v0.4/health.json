@@ -14067,5 +14067,36 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-09",
+    "rows": 1333,
+    "source_updated_today": 0,
+    "source_within_3_days": 1333,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 1667,
+    "depot_source_updated_today": 0,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1072,
+    "auditable_skus": 1333,
+    "source_age_days": {
+      "1": 1333
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-08",
+    "matched_slots": 1327,
+    "missing_slots": 1,
+    "new_slots": 6,
+    "large_price_moves": [
+      {
+        "slot_id": "id:0D1T",
+        "title": "Tarsüt Krem Peynir 300 Gr",
+        "change_pct": 35.19
+      }
+    ],
+    "warnings": [
+      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
+    ]
   }
 ]
