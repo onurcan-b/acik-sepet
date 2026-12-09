@@ -14070,33 +14070,96 @@
   },
   {
     "date": "2026-12-09",
-    "rows": 1333,
-    "source_updated_today": 0,
-    "source_within_3_days": 1333,
+    "rows": 1341,
+    "source_updated_today": 1341,
+    "source_within_3_days": 1341,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 1667,
-    "depot_source_updated_today": 0,
+    "depot_observations": 1682,
+    "depot_source_updated_today": 1682,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1072,
-    "auditable_skus": 1333,
+    "single_source_skus": 1077,
+    "auditable_skus": 1341,
     "source_age_days": {
-      "1": 1333
+      "0": 1341
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-08",
-    "matched_slots": 1327,
-    "missing_slots": 1,
-    "new_slots": 6,
+    "matched_slots": 1305,
+    "missing_slots": 23,
+    "new_slots": 36,
     "large_price_moves": [
+      {
+        "slot_id": "id:19HL",
+        "title": "Nustil Organik Glutensiz Gevrekler Karışımı 250 Gr",
+        "change_pct": 144.95
+      },
+      {
+        "slot_id": "id:1OJK",
+        "title": "Nivea Men Deodorant Fresh Active 75 Ml",
+        "change_pct": -50.0
+      },
+      {
+        "slot_id": "id:1OTR",
+        "title": "Nivea Deodorant Fresh Natural Kadın 75 Ml",
+        "change_pct": -50.0
+      },
+      {
+        "slot_id": "id:1Q9E",
+        "title": "Nivea Double Effect Kadın Deodorant 150 Ml",
+        "change_pct": -50.0
+      },
+      {
+        "slot_id": "id:1YHN",
+        "title": "Axe Dark Temptation Deodorant 150 Ml",
+        "change_pct": -40.75
+      },
       {
         "slot_id": "id:0D1T",
         "title": "Tarsüt Krem Peynir 300 Gr",
         "change_pct": 35.19
+      },
+      {
+        "slot_id": "id:1MKI",
+        "title": "Pınar Aç Bitir Hindi Salam Büyük Dilim 60 Gr",
+        "change_pct": -32.79
+      },
+      {
+        "slot_id": "id:1DG3",
+        "title": "Hindi Sosis 130 Gr",
+        "change_pct": -27.78
+      },
+      {
+        "slot_id": "id:0JGL",
+        "title": "Pınar Doyum Salam 700 Gr",
+        "change_pct": -26.37
+      },
+      {
+        "slot_id": "id:1ZID",
+        "title": "Pınar Aç Bitir Kokteyl Sosis 180 Gr",
+        "change_pct": -24.56
+      },
+      {
+        "slot_id": "id:1GJZ",
+        "title": "Binvezir Şişe Ayran 1.5 Lt",
+        "change_pct": -24.14
+      },
+      {
+        "slot_id": "id:198H",
+        "title": "Rexona Shower Fresh Kadın Deodorant Yasemin 150 Ml",
+        "change_pct": -23.53
+      },
+      {
+        "slot_id": "id:12R2",
+        "title": "Axe Deodorant Men Black 150 Ml",
+        "change_pct": -23.03
+      },
+      {
+        "slot_id": "id:1ZJJ",
+        "title": "Axe Apollo Deodorant 150 Ml",
+        "change_pct": -23.03
       }
     ],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "warnings": []
   }
 ]
