@@ -14161,5 +14161,129 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-10",
+    "rows": 1397,
+    "source_updated_today": 1397,
+    "source_within_3_days": 1397,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 1765,
+    "depot_source_updated_today": 1765,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1121,
+    "auditable_skus": 1397,
+    "source_age_days": {
+      "0": 1397
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-09",
+    "matched_slots": 1328,
+    "missing_slots": 13,
+    "new_slots": 69,
+    "large_price_moves": [
+      {
+        "slot_id": "id:1DG3",
+        "title": "Hindi Sosis 130 Gr",
+        "change_pct": 38.46
+      },
+      {
+        "slot_id": "id:073M",
+        "title": "Güres Bıldırcın Yumurta 12 Adet",
+        "change_pct": 37.86
+      },
+      {
+        "slot_id": "id:214J",
+        "title": "Ace Klasik Çamaşır Suyu 5 Lt",
+        "change_pct": -36.67
+      },
+      {
+        "slot_id": "id:0NK4",
+        "title": "Domestos Kar Beyazı Çamaşır Suyu 1.85 Lt",
+        "change_pct": -33.66
+      },
+      {
+        "slot_id": "id:1FYF",
+        "title": "Domestos Ultra Beyaz Çamaşır Suyu 1.85 Lt",
+        "change_pct": -33.66
+      },
+      {
+        "slot_id": "id:0631",
+        "title": "Yeşil Mandalina 1 Kg",
+        "change_pct": 33.39
+      },
+      {
+        "slot_id": "id:1GJZ",
+        "title": "Binvezir Şişe Ayran 1.5 Lt",
+        "change_pct": 31.82
+      },
+      {
+        "slot_id": "id:0QZ6",
+        "title": "Söke Un 5 Kg",
+        "change_pct": -25.93
+      },
+      {
+        "slot_id": "id:056A",
+        "title": "Taze Bütün Poşet Piliç 1 Kg",
+        "change_pct": 23.85
+      },
+      {
+        "slot_id": "id:00DR",
+        "title": "Dost Günlük Pastörize Süt 1 Lt",
+        "change_pct": 23.81
+      },
+      {
+        "slot_id": "id:1P29",
+        "title": "Sırma Doğal Maden Suyu 6x200 Ml",
+        "change_pct": -22.23
+      },
+      {
+        "slot_id": "id:1NFI",
+        "title": "Maden Suyu 6x200 Ml",
+        "change_pct": 22.22
+      },
+      {
+        "slot_id": "id:1P7S",
+        "title": "Maden Suyu 6x250 Ml",
+        "change_pct": 22.22
+      },
+      {
+        "slot_id": "id:1KKA",
+        "title": "Bahçıvan Dilimli Beyaz Peynir 420 Gr",
+        "change_pct": 22.01
+      },
+      {
+        "slot_id": "id:0EVV",
+        "title": "Mandalina 1 Kg",
+        "change_pct": 20.69
+      },
+      {
+        "slot_id": "id:1V23",
+        "title": "Peros Bakım Renkliler Sıvı Çamaşır Deterjanı 3 Lt",
+        "change_pct": -20.63
+      },
+      {
+        "slot_id": "id:1YNX",
+        "title": "Peros Siyahlar İçin Sıvı Çamaşır Deterjanı Bakım 3 Lt",
+        "change_pct": -20.63
+      },
+      {
+        "slot_id": "id:182O",
+        "title": "Kahverengi Yumurta 10 Adet",
+        "change_pct": 20.25
+      },
+      {
+        "slot_id": "id:0K3T",
+        "title": "Bili Bili Yumurta 53-62 Gr 30 Adet",
+        "change_pct": 20.13
+      },
+      {
+        "slot_id": "id:20PV",
+        "title": "Fibril Sedir Ağacı Islak Mendil 90 Adet",
+        "change_pct": -20.02
+      }
+    ],
+    "warnings": []
   }
 ]
