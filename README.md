@@ -5,19 +5,19 @@
 <!-- ECB_RESEARCH_START -->
 ## ECB-style supermarket repricing research — provisional
 
-**Last observation:** 2026-12-09 · **1,523 comparable store–SKU quotes**. This experiment uses the existing main-branch snapshots, without additional scraping.
+**Last observation:** 2026-12-10 · **1,507 comparable store–SKU quotes**. This experiment uses the existing main-branch snapshots, without additional scraping.
 
 | Metric | Result |
 |:--|--:|
-| Food-only increasing quotations | **17.44%** |
-| Food-only decreasing quotations | **13.64%** |
-| All-basket increasing quotations | 17.57% |
-| All-basket decreasing quotations | 13.25% |
-| All-basket unchanged quotations | 69.18% |
+| Food-only increasing quotations | **19.20%** |
+| Food-only decreasing quotations | **8.85%** |
+| All-basket increasing quotations | 18.81% |
+| All-basket decreasing quotations | 8.97% |
+| All-basket unchanged quotations | 72.23% |
 | Food repricing breadth (≥10% increases in category) | 65.17% |
 | Research-category weight represented | 100.00% |
 
-**Like-for-like calendar comparison (all-basket increase frequency):** +7.14 percentage points versus 2026-11-09
+**Like-for-like calendar comparison (all-basket increase frequency):** +6.05 percentage points versus 2026-11-10
 
 ### Repricing frequency (monthly baseline, daily updates)
 
@@ -29,7 +29,7 @@
 
 ### Important quality warning
 
-**220 of 1524 raw matched store-SKU prices (14.4%) moved ≥20%** between previous month-end and latest observation; 0 approximately doubled. Promotion reversals are plausible but not confirmed. Price-change magnitudes are **not validated as structural repricing**.
+**219 of 1506 raw matched store-SKU prices (14.5%) moved ≥20%** between previous month-end and latest observation; 0 approximately doubled. Promotion reversals are plausible but not confirmed. Price-change magnitudes are **not validated as structural repricing**.
 
 Category-weight coverage means represented categories passed the minimum
 of five matched quotes; it **does not** mean a representative full basket.
