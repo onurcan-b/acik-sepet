@@ -14285,5 +14285,189 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-11",
+    "rows": 1402,
+    "source_updated_today": 1402,
+    "source_within_3_days": 1402,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 1762,
+    "depot_source_updated_today": 1762,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1128,
+    "auditable_skus": 1402,
+    "source_age_days": {
+      "0": 1402
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-10",
+    "matched_slots": 1369,
+    "missing_slots": 28,
+    "new_slots": 33,
+    "large_price_moves": [
+      {
+        "slot_id": "id:0QLG",
+        "title": "Colgate 360 Gelişmiş Diş Fırçası 1 Adet",
+        "change_pct": 99.99
+      },
+      {
+        "slot_id": "id:1Y7O",
+        "title": "Colgate Mikro İnce Siyah Diş Fırçası 2 Adet",
+        "change_pct": 99.99
+      },
+      {
+        "slot_id": "id:1UHP",
+        "title": "Rexona Kadın Deodorant 150 Ml",
+        "change_pct": -50.17
+      },
+      {
+        "slot_id": "id:12HG",
+        "title": "Su 5 Lt",
+        "change_pct": -50.0
+      },
+      {
+        "slot_id": "id:1NF1",
+        "title": "Nivea Kadın Deodorant Çeşitleri 150 Ml",
+        "change_pct": -50.0
+      },
+      {
+        "slot_id": "id:1ISZ",
+        "title": "Emotion Ocean Fresh Deodorant 150 Ml",
+        "change_pct": -49.39
+      },
+      {
+        "slot_id": "id:1SVD",
+        "title": "Blade Green Dream Deodorant 150 Ml",
+        "change_pct": -49.39
+      },
+      {
+        "slot_id": "id:1078",
+        "title": "Colgate Total Nane Temizliği Diş Macunu 75 Ml",
+        "change_pct": 41.42
+      },
+      {
+        "slot_id": "id:1TX6",
+        "title": "Colgate Zigzag Aktif Kömür Diş Fırçası 2 Adet",
+        "change_pct": 41.42
+      },
+      {
+        "slot_id": "id:0H73",
+        "title": "Activex Aktif Antibakteriyel Sıvı Sabun 500 Ml",
+        "change_pct": -40.43
+      },
+      {
+        "slot_id": "id:1VC6",
+        "title": "Balmy Kabak Lifli Sabun Amber Wood & White Musk 125 Gr",
+        "change_pct": -40.3
+      },
+      {
+        "slot_id": "id:0620",
+        "title": "Mom's Glutensiz Yulaf Ezmesi 300 Gr",
+        "change_pct": -40.02
+      },
+      {
+        "slot_id": "id:06QE",
+        "title": "Pereja Cashmere Sıvı Sabun 500 Ml",
+        "change_pct": -40.01
+      },
+      {
+        "slot_id": "id:1EE6",
+        "title": "Sensodyne Tam Koruma Diş Macunu 75 Ml",
+        "change_pct": -40.0
+      },
+      {
+        "slot_id": "id:0ARX",
+        "title": "Balmy Çilek Limon Esanslı Katı Sabun 110 Gr",
+        "change_pct": -33.34
+      },
+      {
+        "slot_id": "id:1MLB",
+        "title": "Duru Duş Katı Sabun 4x150 Gr",
+        "change_pct": -30.77
+      },
+      {
+        "slot_id": "id:1WT5",
+        "title": "Vernel Gülün Büyüsü Çamaşır Yumuşatıcısı 3 Lt",
+        "change_pct": -29.22
+      },
+      {
+        "slot_id": "id:20AJ",
+        "title": "Ülker Caramio Karamel Dolgulu Sütlü Çikolata 32 Gr",
+        "change_pct": -26.85
+      },
+      {
+        "slot_id": "id:0D5Y",
+        "title": "Dove Avokado Yağı Ve Kalendula Özü Sıvı Sabun 450 Ml",
+        "change_pct": -26.81
+      },
+      {
+        "slot_id": "id:1V49",
+        "title": "Dove Hindistan Cevizi Yağı Ve Badem Sütü Özlü Sıvı Sabun 450 Ml",
+        "change_pct": -26.81
+      },
+      {
+        "slot_id": "id:1O1J",
+        "title": "Yumoş Extra Çamaşır Yumuşatıcısı 1.44 Lt",
+        "change_pct": -26.76
+      },
+      {
+        "slot_id": "id:0VIU",
+        "title": "Sebamed Clear Face Kompakt Sabun 100 Gr",
+        "change_pct": -26.61
+      },
+      {
+        "slot_id": "id:1N5T",
+        "title": "Dove Original Cream Bar Katı Sabun 4x90 Gr",
+        "change_pct": -26.29
+      },
+      {
+        "slot_id": "id:1C15",
+        "title": "Pantene Şampuan 400 Ml",
+        "change_pct": -25.13
+      },
+      {
+        "slot_id": "id:1J2Q",
+        "title": "Dondurulmuş Piliç Kasap Köfte 1 Kg",
+        "change_pct": -23.92
+      },
+      {
+        "slot_id": "id:0AIR",
+        "title": "Kapya Biber 1 Kg",
+        "change_pct": -23.26
+      },
+      {
+        "slot_id": "id:1A5P",
+        "title": "Peripella Kakaolu Fındık Kreması 630 Gr",
+        "change_pct": 23.26
+      },
+      {
+        "slot_id": "id:21DO",
+        "title": "Axe Erkek Deodorant 150 Ml",
+        "change_pct": -23.03
+      },
+      {
+        "slot_id": "id:1KWR",
+        "title": "Activex Hassas Sıvı Sabun 500 Ml",
+        "change_pct": -22.82
+      },
+      {
+        "slot_id": "id:0ZEB",
+        "title": "Le Petit Marseillais Pamuk Sütü Sıvı Sabun 500 Ml",
+        "change_pct": -22.35
+      },
+      {
+        "slot_id": "id:20JV",
+        "title": "Colgate Total Black Whitening Restore Diş Fırçası 2'li",
+        "change_pct": 21.55
+      },
+      {
+        "slot_id": "id:1H8T",
+        "title": "Omo Sıvı Çamaşır Deterjanı 1.5 Lt",
+        "change_pct": -20.08
+      }
+    ],
+    "warnings": []
   }
 ]
