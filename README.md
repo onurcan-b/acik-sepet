@@ -3,9 +3,9 @@
 Türkiye'de market ürünlerinin günlük fiyat hareketini izleyen açık, deneysel gösterge.
 
 <!-- STATUS_START -->
-> **Veri durumu: Eksik kapsam.** Son seri noktası: **2026-12-11**. Kategori ağırlığı kapsaması: **%85**. Güncel kaynak (≤1 gün): **%100.0**.
+> **Veri durumu: Eksik kapsam.** Son seri noktası: **2026-12-12**. Kategori ağırlığı kapsaması: **%89**. Güncel kaynak (≤1 gün): **%100.0**.
 > **Kalite uyarısı: kapsama.** [Ayrıntı](data/v0.4/quality.json).
-> Yayımlanamayan kategoriler: Balık ve deniz ürünleri; Sebze.
+> Yayımlanamayan kategoriler: Sebze.
 > Baz: **2026-09-05 = 100**.
 <!-- STATUS_END -->
 
@@ -16,9 +16,9 @@ Turuncu boş noktalar kısmi kapsamı; çizgideki boşluklar yayımlanamayan gü
 <!-- STATS_START -->
 | Endeks | Günlük | 7 gün | 30 gün | Bazdan beri |
 |---:|---:|---:|---:|---:|
-| **105.92** | -0.86% | +0.85% | +1.02% | +5.92% |
+| **105.52** | -0.37% | +0.82% | +0.70% | +5.52% |
 
-**%85** kategori ağırlığı · **92 tip / 1259 SKU** başlığa katkı · **1402 SKU** toplandı.
+**%89** kategori ağırlığı · **91 tip / 1275 SKU** başlığa katkı · **1425 SKU** toplandı.
 <!-- STATS_END -->
 
 ### Kategorilerde son yedi gün

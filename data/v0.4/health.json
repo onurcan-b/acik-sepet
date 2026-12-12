@@ -14469,5 +14469,64 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-12",
+    "rows": 1425,
+    "source_updated_today": 1425,
+    "source_within_3_days": 1425,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 1793,
+    "depot_source_updated_today": 1793,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1152,
+    "auditable_skus": 1425,
+    "source_age_days": {
+      "0": 1425
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-11",
+    "matched_slots": 1391,
+    "missing_slots": 11,
+    "new_slots": 34,
+    "large_price_moves": [
+      {
+        "slot_id": "id:1ODU",
+        "title": "Head & Shoulders Şampuan 330 Ml",
+        "change_pct": -50.2
+      },
+      {
+        "slot_id": "id:204V",
+        "title": "Uni Baby Aktif Sıvı Çamaşır Deterjanı 1.5 Lt",
+        "change_pct": -33.34
+      },
+      {
+        "slot_id": "id:1L60",
+        "title": "Elidor Şampuan Çeşitleri 400 Ml",
+        "change_pct": -29.45
+      },
+      {
+        "slot_id": "id:1O4A",
+        "title": "Clear Şampuan 350 Ml",
+        "change_pct": -29.43
+      },
+      {
+        "slot_id": "id:0D1T",
+        "title": "Tarsüt Krem Peynir 300 Gr",
+        "change_pct": -26.03
+      },
+      {
+        "slot_id": "id:13F4",
+        "title": "Dove Güzellik Katı Sabun 90 Gr",
+        "change_pct": -25.16
+      },
+      {
+        "slot_id": "id:0YWG",
+        "title": "Saban Yerli Kırmızı Mercimek 1 Kg",
+        "change_pct": 20.13
+      }
+    ],
+    "warnings": []
   }
 ]
