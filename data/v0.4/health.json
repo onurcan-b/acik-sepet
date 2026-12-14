@@ -14558,5 +14558,69 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-14",
+    "rows": 1581,
+    "source_updated_today": 1581,
+    "source_within_3_days": 1581,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 2156,
+    "depot_source_updated_today": 2156,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1186,
+    "auditable_skus": 1581,
+    "source_age_days": {
+      "0": 1581
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-13",
+    "matched_slots": 1419,
+    "missing_slots": 23,
+    "new_slots": 162,
+    "large_price_moves": [
+      {
+        "slot_id": "id:081J",
+        "title": "Gülsan Kakaolu Tahin Helvası Dilimli 1 Kg",
+        "change_pct": 66.69
+      },
+      {
+        "slot_id": "id:1Z5K",
+        "title": "Gülsan Sade Tahin Helvası Dilimli 1 Kg",
+        "change_pct": 66.69
+      },
+      {
+        "slot_id": "id:1J07",
+        "title": "Gülsan Kakaolu Tahin Helvası 500 Gr",
+        "change_pct": 53.78
+      },
+      {
+        "slot_id": "id:1Z3S",
+        "title": "Gülsan Sade Tahin Helvası 500 Gr",
+        "change_pct": 47.18
+      },
+      {
+        "slot_id": "id:03LZ",
+        "title": "Le Petit Marseillais Şeftali Sıvı Sabun 500 Ml",
+        "change_pct": -30.0
+      },
+      {
+        "slot_id": "id:20SL",
+        "title": "Dalan Antik Zeytinyağlı Argan Yağlı Banyo Sabunu 600 Gr",
+        "change_pct": -30.0
+      },
+      {
+        "slot_id": "id:02UC",
+        "title": "Palmolive Body Butter Böğürtlen Duş Jeli 500 Ml",
+        "change_pct": -29.29
+      },
+      {
+        "slot_id": "id:0X8O",
+        "title": "Palmolive Soft Essence Badem Duş Jeli 500 Ml",
+        "change_pct": -29.29
+      }
+    ],
+    "warnings": []
   }
 ]
