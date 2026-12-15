@@ -14622,5 +14622,184 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-15",
+    "rows": 1471,
+    "source_updated_today": 1471,
+    "source_within_3_days": 1471,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 1969,
+    "depot_source_updated_today": 1969,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1099,
+    "auditable_skus": 1471,
+    "source_age_days": {
+      "0": 1471
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-14",
+    "matched_slots": 1410,
+    "missing_slots": 171,
+    "new_slots": 61,
+    "large_price_moves": [
+      {
+        "slot_id": "id:0QD4",
+        "title": "Starbucks White Mocha Kahve Karışımı 24 Gr",
+        "change_pct": 122.56
+      },
+      {
+        "slot_id": "id:1ODU",
+        "title": "Head & Shoulders Şampuan 330 Ml",
+        "change_pct": 100.81
+      },
+      {
+        "slot_id": "id:1UHP",
+        "title": "Rexona Kadın Deodorant 150 Ml",
+        "change_pct": 100.69
+      },
+      {
+        "slot_id": "id:1NF1",
+        "title": "Nivea Kadın Deodorant Çeşitleri 150 Ml",
+        "change_pct": 100.0
+      },
+      {
+        "slot_id": "id:1ISZ",
+        "title": "Emotion Ocean Fresh Deodorant 150 Ml",
+        "change_pct": 97.58
+      },
+      {
+        "slot_id": "id:1SVD",
+        "title": "Blade Green Dream Deodorant 150 Ml",
+        "change_pct": 97.58
+      },
+      {
+        "slot_id": "id:1ZIV",
+        "title": "Beşler Piliç Kokteyl Sosis 220 Gr",
+        "change_pct": 60.06
+      },
+      {
+        "slot_id": "id:1ZOJ",
+        "title": "Erikli Su 330 Ml",
+        "change_pct": 53.82
+      },
+      {
+        "slot_id": "id:1MLB",
+        "title": "Duru Duş Katı Sabun 4x150 Gr",
+        "change_pct": 44.44
+      },
+      {
+        "slot_id": "id:1L60",
+        "title": "Elidor Şampuan Çeşitleri 400 Ml",
+        "change_pct": 41.75
+      },
+      {
+        "slot_id": "id:1O4A",
+        "title": "Clear Şampuan 350 Ml",
+        "change_pct": 41.71
+      },
+      {
+        "slot_id": "id:1QS8",
+        "title": "Le Petit Marseillais Men Mineraller ve Sedir Ağacı Duş Jeli 400 Ml",
+        "change_pct": 41.43
+      },
+      {
+        "slot_id": "id:1NAZ",
+        "title": "Blendax Şampuan 500 Ml",
+        "change_pct": 41.42
+      },
+      {
+        "slot_id": "id:0JGL",
+        "title": "Pınar Doyum Salam 700 Gr",
+        "change_pct": 35.81
+      },
+      {
+        "slot_id": "id:0QZ6",
+        "title": "Söke Un 5 Kg",
+        "change_pct": 35.01
+      },
+      {
+        "slot_id": "id:13F4",
+        "title": "Dove Güzellik Katı Sabun 90 Gr",
+        "change_pct": 33.61
+      },
+      {
+        "slot_id": "id:0G6D",
+        "title": "Lezita Taze Poşetli Bütün Piliç 1 Kg",
+        "change_pct": -32.15
+      },
+      {
+        "slot_id": "id:1J2Q",
+        "title": "Dondurulmuş Piliç Kasap Köfte 1 Kg",
+        "change_pct": 31.45
+      },
+      {
+        "slot_id": "id:0AIR",
+        "title": "Kapya Biber 1 Kg",
+        "change_pct": 30.3
+      },
+      {
+        "slot_id": "id:21DO",
+        "title": "Axe Erkek Deodorant 150 Ml",
+        "change_pct": 29.92
+      },
+      {
+        "slot_id": "id:07O0",
+        "title": "Limon File 1 Kg",
+        "change_pct": -27.23
+      },
+      {
+        "slot_id": "id:134Z",
+        "title": "Yeşil Biber 1 Kg",
+        "change_pct": 27.06
+      },
+      {
+        "slot_id": "id:0W2G",
+        "title": "Uludağ Efsane Gazoz 1 Lt",
+        "change_pct": -26.49
+      },
+      {
+        "slot_id": "id:1U5E",
+        "title": "Havuç 1 Kg",
+        "change_pct": 25.64
+      },
+      {
+        "slot_id": "id:1NCL",
+        "title": "Patates 1 Kg",
+        "change_pct": 25.02
+      },
+      {
+        "slot_id": "id:056A",
+        "title": "Taze Bütün Poşet Piliç 1 Kg",
+        "change_pct": 23.85
+      },
+      {
+        "slot_id": "id:033E",
+        "title": "Komili Natürel Sızma Zeytinyağı 1 Lt",
+        "change_pct": -23.4
+      },
+      {
+        "slot_id": "id:0OM4",
+        "title": "Dost %3.1 Yağlı Süt 1 Lt",
+        "change_pct": 23.16
+      },
+      {
+        "slot_id": "id:1GJZ",
+        "title": "Binvezir Şişe Ayran 1.5 Lt",
+        "change_pct": 22.88
+      },
+      {
+        "slot_id": "id:0JDD",
+        "title": "Soğan 1 Kg",
+        "change_pct": 22.74
+      },
+      {
+        "slot_id": "id:0K3T",
+        "title": "Bili Bili Yumurta 53-62 Gr 30 Adet",
+        "change_pct": 20.13
+      }
+    ],
+    "warnings": []
   }
 ]
