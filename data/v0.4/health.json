@@ -14801,5 +14801,49 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-16",
+    "rows": 1487,
+    "source_updated_today": 1487,
+    "source_within_3_days": 1487,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 2026,
+    "depot_source_updated_today": 2026,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1089,
+    "auditable_skus": 1487,
+    "source_age_days": {
+      "0": 1487
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-15",
+    "matched_slots": 1442,
+    "missing_slots": 29,
+    "new_slots": 45,
+    "large_price_moves": [
+      {
+        "slot_id": "id:21D1",
+        "title": "Nivea Kadın Pearl & Beauty Sprey Deodorant 150 Ml",
+        "change_pct": -66.68
+      },
+      {
+        "slot_id": "id:0VO9",
+        "title": "Rexona Sexy Bouquet Kadın Anti-Perspirant Deodorant 150 Ml",
+        "change_pct": 30.77
+      },
+      {
+        "slot_id": "id:12RV",
+        "title": "Blade Cool Fresh Deodorant 150 Ml",
+        "change_pct": -30.31
+      },
+      {
+        "slot_id": "id:1WLN",
+        "title": "Daily Perfection Şampuan 425 Ml",
+        "change_pct": 20.13
+      }
+    ],
+    "warnings": []
   }
 ]
