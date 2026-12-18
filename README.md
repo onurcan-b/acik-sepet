@@ -5,19 +5,19 @@
 <!-- ECB_RESEARCH_START -->
 ## ECB-style supermarket repricing research — provisional
 
-**Last observation:** 2026-12-17 · **1,282 comparable store–SKU quotes**. This experiment uses the existing main-branch snapshots, without additional scraping.
+**Last observation:** 2026-12-18 · **1,302 comparable store–SKU quotes**. This experiment uses the existing main-branch snapshots, without additional scraping.
 
 | Metric | Result |
 |:--|--:|
-| Food-only increasing quotations | **24.96%** |
-| Food-only decreasing quotations | **10.38%** |
-| All-basket increasing quotations | 23.96% |
-| All-basket decreasing quotations | 10.77% |
-| All-basket unchanged quotations | 65.27% |
-| Food repricing breadth (≥10% increases in category) | 74.16% |
+| Food-only increasing quotations | **27.78%** |
+| Food-only decreasing quotations | **15.59%** |
+| All-basket increasing quotations | 26.87% |
+| All-basket decreasing quotations | 15.39% |
+| All-basket unchanged quotations | 57.74% |
+| Food repricing breadth (≥10% increases in category) | 83.15% |
 | Research-category weight represented | 100.00% |
 
-**Like-for-like calendar comparison (all-basket increase frequency):** +0.85 percentage points versus 2026-11-17
+**Like-for-like calendar comparison (all-basket increase frequency):** +2.84 percentage points versus 2026-11-18
 
 ### Repricing frequency (monthly baseline, daily updates)
 
@@ -29,7 +29,7 @@
 
 ### Important quality warning
 
-**218 of 1282 raw matched store-SKU prices (17.0%) moved ≥20%** between previous month-end and latest observation; 0 approximately doubled. Promotion reversals are plausible but not confirmed. Price-change magnitudes are **not validated as structural repricing**.
+**251 of 1306 raw matched store-SKU prices (19.2%) moved ≥20%** between previous month-end and latest observation; 2 approximately doubled. Promotion reversals are plausible but not confirmed. Price-change magnitudes are **not validated as structural repricing**.
 
 Category-weight coverage means represented categories passed the minimum
 of five matched quotes; it **does not** mean a representative full basket.
