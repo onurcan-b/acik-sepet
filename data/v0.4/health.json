@@ -15104,5 +15104,30 @@
       }
     ],
     "warnings": []
+  },
+  {
+    "date": "2026-12-18",
+    "rows": 1494,
+    "source_updated_today": 0,
+    "source_within_3_days": 1494,
+    "source_date_unknown": 0,
+    "source_date_future": 0,
+    "depot_observations": 2035,
+    "depot_source_updated_today": 0,
+    "depot_source_date_unknown": 0,
+    "single_source_skus": 1097,
+    "auditable_skus": 1494,
+    "source_age_days": {
+      "1": 1494
+    },
+    "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
+    "previous_date": "2026-12-17",
+    "matched_slots": 1487,
+    "missing_slots": 0,
+    "new_slots": 7,
+    "large_price_moves": [],
+    "warnings": [
+      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
+    ]
   }
 ]
