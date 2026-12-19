@@ -15502,27 +15502,151 @@
   },
   {
     "date": "2026-12-19",
-    "rows": 1473,
-    "source_updated_today": 0,
-    "source_within_3_days": 1473,
+    "rows": 1467,
+    "source_updated_today": 1467,
+    "source_within_3_days": 1467,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 2003,
-    "depot_source_updated_today": 0,
+    "depot_observations": 1994,
+    "depot_source_updated_today": 1994,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1080,
-    "auditable_skus": 1473,
+    "single_source_skus": 1078,
+    "auditable_skus": 1467,
     "source_age_days": {
-      "1": 1473
+      "0": 1467
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-18",
-    "matched_slots": 1473,
-    "missing_slots": 9,
-    "new_slots": 0,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "matched_slots": 1458,
+    "missing_slots": 24,
+    "new_slots": 9,
+    "large_price_moves": [
+      {
+        "slot_id": "id:1QJH",
+        "title": "Calvé Trüflü Mayonez 235 Gr",
+        "change_pct": 118.95
+      },
+      {
+        "slot_id": "id:035F",
+        "title": "Yudum Sprey Ayçiçek Yağı Cam 250 Ml",
+        "change_pct": -60.02
+      },
+      {
+        "slot_id": "id:0LKE",
+        "title": "Jacobs Monarch Filtre Kahve 500 Gr",
+        "change_pct": -59.8
+      },
+      {
+        "slot_id": "id:20SM",
+        "title": "Scotch-Brite Renkli Bez 3 Adet",
+        "change_pct": -55.34
+      },
+      {
+        "slot_id": "id:1SMH",
+        "title": "Calvé Sriracha Mayonez 240 Gr",
+        "change_pct": 47.97
+      },
+      {
+        "slot_id": "id:20IP",
+        "title": "Ülker Dolu Dolu Antep Fıstıklı Sütlü Çikolata 77 Gr",
+        "change_pct": -47.22
+      },
+      {
+        "slot_id": "id:15TJ",
+        "title": "Reis Osmancık Pirinç 1 Kg",
+        "change_pct": -44.46
+      },
+      {
+        "slot_id": "id:1KAR",
+        "title": "Axe Deodorant 150 Ml",
+        "change_pct": -43.76
+      },
+      {
+        "slot_id": "id:114L",
+        "title": "Antebella Bomba Fıstık Ezmesi Kakaolu Fındık Kreması 320 Gr",
+        "change_pct": -40.0
+      },
+      {
+        "slot_id": "id:12CB",
+        "title": "Karaca Hatır Türk Kahvesi 100 Gr",
+        "change_pct": -36.33
+      },
+      {
+        "slot_id": "id:17X8",
+        "title": "Parex Çöp Torbası Büyük Boy 10 Adet",
+        "change_pct": -35.0
+      },
+      {
+        "slot_id": "id:01EP",
+        "title": "Ülker Gurme Kaymaklı Tereyağlı Kase Margarin 500 Gr",
+        "change_pct": -34.21
+      },
+      {
+        "slot_id": "id:1CJ6",
+        "title": "Milgo Tuzlu Tereyağı 250 Gr",
+        "change_pct": -33.91
+      },
+      {
+        "slot_id": "id:1QT3",
+        "title": "Tikveşli Az Yağlı Krema 200 Ml",
+        "change_pct": 33.03
+      },
+      {
+        "slot_id": "id:00IR",
+        "title": "Colgate Max White Fresh Diş Fırçası 1 Adet",
+        "change_pct": -30.3
+      },
+      {
+        "slot_id": "id:1O1F",
+        "title": "Colgate Diş Macunu 50 Ml",
+        "change_pct": -30.3
+      },
+      {
+        "slot_id": "id:0KHA",
+        "title": "Starbucks Türk Kahvesi Veranda Blend 100 Gr",
+        "change_pct": -26.15
+      },
+      {
+        "slot_id": "id:1ZC0",
+        "title": "Highgenic Sirkelim Yüzey Temizleyici 750 Ml",
+        "change_pct": 25.26
+      },
+      {
+        "slot_id": "id:0F6I",
+        "title": "Ariel Beyazlar Dağ Esintisi Toz Çamaşır Deterjanı 4 Kg",
+        "change_pct": -24.84
+      },
+      {
+        "slot_id": "id:1LZF",
+        "title": "Anadolu Çiftliği Yumurta 53-62 Gr 30 Adet",
+        "change_pct": -22.35
+      },
+      {
+        "slot_id": "id:1QGK",
+        "title": "Jacobs Origins Fusion Uganda & Kenya Filtre Kahve 200 Gr",
+        "change_pct": -21.28
+      },
+      {
+        "slot_id": "id:0R82",
+        "title": "Sole Ayçiçek Yağı 1 Lt",
+        "change_pct": -20.8
+      },
+      {
+        "slot_id": "id:01LH",
+        "title": "Tarım Kredi Fasulye 8 Mm 2.5 Kg",
+        "change_pct": 20.76
+      },
+      {
+        "slot_id": "id:0NMY",
+        "title": "Asperox Yüzey Temizleyici Okyanus Maviliği 2.5 Lt",
+        "change_pct": -20.64
+      },
+      {
+        "slot_id": "id:0TN2",
+        "title": "Nescafé Mocha Çikolatalı Köpüklü Kahve Karışımı 17 Gr",
+        "change_pct": -20.63
+      }
+    ],
+    "warnings": []
   }
 ]
