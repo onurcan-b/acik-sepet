@@ -15674,27 +15674,187 @@
   },
   {
     "date": "2026-12-21",
-    "rows": 1565,
-    "source_updated_today": 0,
-    "source_within_3_days": 1565,
+    "rows": 1554,
+    "source_updated_today": 1536,
+    "source_within_3_days": 1554,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 2167,
-    "depot_source_updated_today": 0,
+    "depot_observations": 2127,
+    "depot_source_updated_today": 2108,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1122,
-    "auditable_skus": 1565,
+    "single_source_skus": 1129,
+    "auditable_skus": 1554,
     "source_age_days": {
-      "1": 1565
+      "0": 1536,
+      "1": 18
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-20",
-    "matched_slots": 1487,
-    "missing_slots": 0,
-    "new_slots": 78,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "matched_slots": 1457,
+    "missing_slots": 30,
+    "new_slots": 97,
+    "large_price_moves": [
+      {
+        "slot_id": "id:1KAR",
+        "title": "Axe Deodorant 150 Ml",
+        "change_pct": 77.82
+      },
+      {
+        "slot_id": "id:114L",
+        "title": "Antebella Bomba Fıstık Ezmesi Kakaolu Fındık Kreması 320 Gr",
+        "change_pct": 66.67
+      },
+      {
+        "slot_id": "id:02T5",
+        "title": "Carrefour Selülozik Sünger 2 Adet",
+        "change_pct": -63.77
+      },
+      {
+        "slot_id": "id:0DPB",
+        "title": "Carrefour Yeşil Düz Bulaşık Süngeri 5 Adet",
+        "change_pct": -58.29
+      },
+      {
+        "slot_id": "id:07FQ",
+        "title": "Carrefour Bio Organik Dermason Fasulye 1 Kg",
+        "change_pct": -55.99
+      },
+      {
+        "slot_id": "id:0P51",
+        "title": "Veronelli Spagetti Makarna 500 Gr",
+        "change_pct": -55.32
+      },
+      {
+        "slot_id": "id:1ZNM",
+        "title": "Signal White System Güçlü Diş Minesi Diş Macunu 75 Ml",
+        "change_pct": 55.03
+      },
+      {
+        "slot_id": "id:1ZOJ",
+        "title": "Erikli Su 330 Ml",
+        "change_pct": 53.82
+      },
+      {
+        "slot_id": "id:0AWX",
+        "title": "Scotch-Brite Mikrofiber Bez 3 Adet",
+        "change_pct": -52.6
+      },
+      {
+        "slot_id": "id:03LZ",
+        "title": "Le Petit Marseillais Şeftali Sıvı Sabun 500 Ml",
+        "change_pct": 42.85
+      },
+      {
+        "slot_id": "id:20SL",
+        "title": "Dalan Antik Zeytinyağlı Argan Yağlı Banyo Sabunu 600 Gr",
+        "change_pct": 42.85
+      },
+      {
+        "slot_id": "id:04V8",
+        "title": "Carrefour Çilek Reçeli 2 Kg",
+        "change_pct": -38.98
+      },
+      {
+        "slot_id": "id:12MM",
+        "title": "Dalin Atopik Cilt Sıvı Çamaşır Deterjanı 1.5 Lt",
+        "change_pct": -38.77
+      },
+      {
+        "slot_id": "id:00KD",
+        "title": "Sinangil İrmik 500 Gr",
+        "change_pct": -37.43
+      },
+      {
+        "slot_id": "id:1YQD",
+        "title": "Tukaş Domates Salçası Cam 700 Gr",
+        "change_pct": -35.36
+      },
+      {
+        "slot_id": "id:2AT1",
+        "title": "Asperox Yüzey Temizleyici Temiz Koku Beyaz 1 Lt",
+        "change_pct": -34.97
+      },
+      {
+        "slot_id": "id:1KR1",
+        "title": "Ülker Yupo Kolalı Şekerleme 80 Gr",
+        "change_pct": -34.71
+      },
+      {
+        "slot_id": "id:1PEK",
+        "title": "Ülker Kakaolu Kremalı Bisküvi 4x61 Gr",
+        "change_pct": -30.97
+      },
+      {
+        "slot_id": "id:0INV",
+        "title": "Signal Performans Siyah Orta Diş Fırçası 2 Adet",
+        "change_pct": 29.81
+      },
+      {
+        "slot_id": "id:01XP",
+        "title": "Kırmızı Biber Paket 300 Gr",
+        "change_pct": 29.63
+      },
+      {
+        "slot_id": "id:1GEW",
+        "title": "Ariel Oxi Sıvı Çamaşır Deterjanı 24 Yıkama 1.08 Lt",
+        "change_pct": -29.03
+      },
+      {
+        "slot_id": "id:0PFF",
+        "title": "Carrefour Selection Naturel Sızma Zeytinyağı 500 Ml",
+        "change_pct": -28.54
+      },
+      {
+        "slot_id": "id:1QDO",
+        "title": "Macromax Extra Güçlü Çöp Torbası Büyük Boy 10 Adet",
+        "change_pct": -26.95
+      },
+      {
+        "slot_id": "id:1Z57",
+        "title": "Hellmann's Ketçap 460 Gr",
+        "change_pct": -26.79
+      },
+      {
+        "slot_id": "id:0ARD",
+        "title": "Züber Nutziila Kakaolu Fındık Kreması 315 Gr",
+        "change_pct": -26.06
+      },
+      {
+        "slot_id": "id:0VFU",
+        "title": "Fairy Mucize Bulaşık Makinesi Tableti 50 Adet",
+        "change_pct": -26.02
+      },
+      {
+        "slot_id": "id:1ZSW",
+        "title": "Heinz Mayonez 330 Gr",
+        "change_pct": -25.83
+      },
+      {
+        "slot_id": "id:20TK",
+        "title": "Bee'o Yayla Çiçek Balı Ham Bal 300 Gr",
+        "change_pct": 25.0
+      },
+      {
+        "slot_id": "id:1NSI",
+        "title": "Reis Arborio Risotto Vakumlu Pirinç 500 Gr",
+        "change_pct": -21.36
+      },
+      {
+        "slot_id": "id:20YI",
+        "title": "Calvé Cam Mayonez 500 Gr",
+        "change_pct": -21.22
+      },
+      {
+        "slot_id": "id:13WJ",
+        "title": "Biryağ Ayçiçek Yağı Köşeli Pet 5 Lt",
+        "change_pct": -21.05
+      },
+      {
+        "slot_id": "id:1LVQ",
+        "title": "Blendax Şampuan Çeşitleri 500 Ml",
+        "change_pct": 20.2
+      }
+    ],
+    "warnings": []
   }
 ]
