@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-21",
-  "checked_at": "2026-12-21T16:16:12.466106+03:00",
-  "status": "published_with_retained_types",
+  "date": "2026-12-22",
+  "checked_at": "2026-12-22T00:52:06.554303+03:00",
+  "status": "published",
   "errors": [],
-  "source_updated_today": 1536,
-  "observed_skus": 1549,
+  "source_updated_today": 0,
+  "observed_skus": 1556,
   "recovered_types": [],
   "recovery": [],
   "observed_by_type": {
@@ -75,7 +75,7 @@
     "onion": 5,
     "garlic": 3,
     "eggplant": 3,
-    "zucchini": 1,
+    "zucchini": 2,
     "carrot": 1,
     "lettuce": 0,
     "spinach": 1,
@@ -93,7 +93,7 @@
     "chips": 21,
     "nuts": 17,
     "icecream": 10,
-    "halva": 16,
+    "halva": 17,
     "spread": 20,
     "candy": 7,
     "tomato_paste": 20,
@@ -133,58 +133,10 @@
     "soap_bar": 24,
     "toothpaste": 23,
     "toothbrush": 18,
-    "deodorant": 19,
+    "deodorant": 24,
     "toilet_paper": 23,
     "paper_towel": 17,
     "wet_wipes": 8,
     "tissues": 10
-  },
-  "retained_same_day_types": [
-    {
-      "type_id": "bread_wholewheat",
-      "label": "Tam buğday ekmeği",
-      "reason": "Same-day coverage regression for bread_wholewheat: 5 -> 4",
-      "new_observed_skus": 4,
-      "retained_skus": 5,
-      "collected_at": [
-        "2026-12-21T03:27:43.985417+03:00",
-        "2026-12-21T03:27:43.985430+03:00",
-        "2026-12-21T03:27:43.985432+03:00",
-        "2026-12-21T03:27:43.985433+03:00",
-        "2026-12-21T03:27:43.985435+03:00"
-      ]
-    },
-    {
-      "type_id": "beef_cubes",
-      "label": "Dana kuşbaşı / sote",
-      "reason": "Same-day coverage regression for beef_cubes: 8 -> 5",
-      "new_observed_skus": 5,
-      "retained_skus": 8,
-      "collected_at": [
-        "2026-12-21T03:28:20.228438+03:00",
-        "2026-12-21T03:28:20.228450+03:00",
-        "2026-12-21T03:28:20.228452+03:00",
-        "2026-12-21T03:28:20.228453+03:00",
-        "2026-12-21T03:28:20.228455+03:00",
-        "2026-12-21T03:28:20.228456+03:00",
-        "2026-12-21T03:28:20.228458+03:00",
-        "2026-12-21T03:28:20.228459+03:00"
-      ]
-    },
-    {
-      "type_id": "mozzarella",
-      "label": "Mozzarella",
-      "reason": "Same-day coverage regression for mozzarella: 5 -> 4",
-      "new_observed_skus": 4,
-      "retained_skus": 5,
-      "collected_at": [
-        "2026-12-21T03:29:53.977898+03:00",
-        "2026-12-21T03:29:53.977912+03:00",
-        "2026-12-21T03:29:53.977914+03:00",
-        "2026-12-21T03:29:53.977915+03:00",
-        "2026-12-21T03:29:53.977916+03:00"
-      ]
-    }
-  ],
-  "published_skus": 1554
+  }
 }
