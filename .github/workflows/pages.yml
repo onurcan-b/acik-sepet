@@ -12,7 +12,7 @@ on:
       - '.github/workflows/pages.yml'
   workflow_dispatch:
   workflow_run:
-    workflows: ['Daily Açık Sepet']
+    workflows: ['Daily Açık Sepet', 'ECB Repricing Research (offline)']
     branches: [main]
     types: [completed]
 
@@ -34,13 +34,23 @@ jobs:
         with:
           ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
           persist-credentials: false
+      # Only read derived aggregates; never execute the research branch's code.
+      - name: Fetch experimental research aggregates
+        id: research
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          ref: research/ecb-repricing
+          path: _research
+          sparse-checkout: research/ecb/output
+          persist-credentials: false
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Test build
         run: python -m unittest discover -s site/tests -v
       - name: Build static dashboard
-        run: python site/build.py
+        run: python site/build.py --research-dir _research/research/ecb/output
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4

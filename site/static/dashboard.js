@@ -155,6 +155,96 @@ function renderProducts(){
   }
   if(!rows.length){const row=document.createElement("tr");const td=document.createElement("td");td.colSpan=4;td.textContent="Aramaya uygun ürün yok.";row.append(td);target.append(row);}
 }
+const researchPct = n => Number.isFinite(n) ? "%" + fmt(n) : "—";
+function researchMonthName(value) {
+  const d = new Date(value + "-01T00:00:00Z");
+  return d.toLocaleDateString("tr-TR", {timeZone:"UTC", month:"long", year:"numeric"});
+}
+function renderResearchCategories(research) {
+  const mode=$("research-sort").value;
+  const rows=[...research.categories].sort((a,b)=>{
+    if(mode==="name")return a.label.localeCompare(b.label,"tr");
+    const key=mode==="down"?"down_frequency_pct":"up_frequency_pct";
+    return (b[key]??-1)-(a[key]??-1);
+  });
+  const body=$("research-category-table");body.replaceChildren();
+  for(const item of rows){
+    const row=document.createElement("tr");
+    cell(row,item.label);cell(row,researchPct(item.up_frequency_pct),"up");
+    cell(row,researchPct(item.down_frequency_pct),"down");
+    cell(row,fmt(item.comparable_quotes,0));cell(row,pct(item.avg_increase_pct),trend(item.avg_increase_pct));
+    body.append(row);
+  }
+}
+function renderResearchChart(research) {
+  const host=$("research-chart"), month=$("research-month").value, mode=$("research-mode").value;
+  const records=research.series.filter(r=>r.date.startsWith(month+"-"));
+  const byDay=new Map(records.map(row=>[Number(row.date.slice(8)),row]));
+  if(!records.length){host.textContent="Bu ayda gözlem yok.";return;}
+  const end=Math.max(...byDay.keys()), w=Math.max(270,Math.floor(host.clientWidth)),
+    h=w<500?220:280, m={left:48,right:12,top:15,bottom:29};
+  const fields=mode==="breadth"?[["breadth","#8063a1"]]:[["food_up","#aa4a15"],["food_down","#07725b"]];
+  const values=records.flatMap(row=>fields.map(([key])=>row[key])).filter(Number.isFinite);
+  const ceiling=mode==="breadth"?100:Math.max(10,Math.ceil(Math.max(0,...values)/10)*10);
+  const x=day=>m.left+(day-1)*(w-m.left-m.right)/Math.max(end-1,1);
+  const y=value=>m.top+(ceiling-value)*(h-m.top-m.bottom)/ceiling;
+  const chart=svgTag("svg",{viewBox:"0 0 "+w+" "+h,role:"img","aria-label":researchMonthName(month)+" gıda fiyat değiştirme göstergesi"});
+  for(let i=0;i<5;i++){
+    const v=ceiling*i/4, dy=y(v);
+    chart.append(svgTag("line",{x1:m.left,x2:w-m.right,y1:dy,y2:dy,class:"axis"}));
+    chart.append(svgTag("text",{x:m.left-7,y:dy+4,"text-anchor":"end"},"%"+fmt(v,0)));
+  }
+  for(const day of new Set(Array.from({length:5},(_,i)=>Math.round(1+i*(end-1)/4)))){
+    chart.append(svgTag("text",{x:x(day),y:h-7,"text-anchor":day===1?"start":day===end?"end":"middle"},String(day)));
+  }
+  for(const [key,color] of fields){
+    let d="", continuous=false;const points=[];
+    for(let day=1;day<=end;day++){
+      const row=byDay.get(day), value=row?.[key];
+      if(!Number.isFinite(value)){continuous=false;continue;}
+      d+=(continuous?"L":"M")+x(day).toFixed(2)+","+y(value).toFixed(2)+" ";
+      continuous=true;
+      const point=svgTag("circle",{cx:x(day),cy:y(value),r:2.6,fill:color});
+      point.append(svgTag("title",{},dateText(row.date)+" · "+researchPct(value)));
+      points.push(point);
+    }
+    chart.append(svgTag("path",{d,class:"research-series",stroke:color}),...points);
+  }
+  host.replaceChildren(chart);
+  const legend=$("research-legend");legend.replaceChildren();
+  for(const [name,cls] of mode==="breadth"?[["Gıda yaygınlığı","research-breadth"]]:[["Artan gıda teklifleri","research-rise"],["Azalan gıda teklifleri","research-fall"]]){
+    const span=document.createElement("span"),i=document.createElement("i");i.className="line-key "+cls;span.append(i,document.createTextNode(name));legend.append(span);
+  }
+}
+function initResearch(research) {
+  if(!research){
+    $("research-unavailable").hidden=false;
+    set("research-date","Araştırma kaynağı ayrı bir daldan beslenir.");
+    return;
+  }
+  $("research-data").hidden=false;
+  set("research-date","Son araştırma gözlemi: "+dateText(research.date)+" · Bu ayın geçici görünümü");
+  for(const [id,key] of [["research-up","up_frequency_pct"],["research-down","down_frequency_pct"],
+    ["research-food-up","food_up_frequency_pct"],["research-breadth","breadth_10pct_food_pct"]]){
+    set(id,researchPct(research[key]),id==="research-down"?"down":id==="research-breadth"?"":"up");
+  }
+  const comparison=research.up_vs_prior_month_same_day_pp;
+  set("research-comparison",Number.isFinite(comparison)?(comparison>0?"+":comparison<0?"−":"")+fmt(Math.abs(comparison))+" puan":"—");
+  set("research-comparison-label",research.comparison_date?"Tüm sepet: artan teklif payının "+dateText(research.comparison_date)+" ile farkı":"Önceki ay aynı gün karşılaştırması yok.");
+  set("research-sample",fmt(research.comparable_quotes,0)+" karşılaştırılabilir mağaza–SKU teklifi · "+researchPct(research.unchanged_frequency_pct)+" değişmedi · Araştırma kategori ağırlığı kapsaması "+researchPct(research.category_coverage_pct)+" (ulusal temsiliyet değil).");
+  const q=research.quality;
+  set("research-quality",Number.isFinite(q.large_moves_20pct_count)&&Number.isFinite(q.matched_within_reasonableness_bounds)?
+    "Kalite uyarısı: Filtrelenmemiş eşleşmelerde "+fmt(q.large_moves_20pct_count,0)+" / "+fmt(q.matched_within_reasonableness_bounds,0)+" ("+researchPct(q.large_moves_20pct_share)+") en az %20 değişti. Bu farklar indirim başlangıcı/bitişi veya kaynak hatası olabilir. Yapısal zam olarak doğrulanmadı.":
+    "Kalite uyarısı: Büyük fiyat hareketleri kampanya veya kaynak hatası olabilir; ham hareket denetimi mevcut değil.");
+  for(const month of [...new Set(research.series.map(r=>r.date.slice(0,7)))].sort().reverse()){
+    const opt=document.createElement("option");opt.value=month;opt.textContent=researchMonthName(month);$("research-month").append(opt);
+  }
+  for(const id of ["research-month","research-mode"])$(id).addEventListener("change",()=>renderResearchChart(research));
+  $("research-sort").addEventListener("change",()=>renderResearchCategories(research));
+  renderResearchChart(research);renderResearchCategories(research);
+  let width=$("research-chart").clientWidth;
+  new ResizeObserver(()=>{const next=$("research-chart").clientWidth;if(next!==width){width=next;renderResearchChart(research);}}).observe($("research-chart"));
+}
 function init(value){
   data=value;
   const q=data.quality, attempt=data.attempt, warnings=[];
@@ -185,7 +275,7 @@ function init(value){
   $("category-period").addEventListener("change",renderCategories);
   for(const id of ["product-category","product-period","product-sort"])$(id).addEventListener("change",renderProducts);
   $("product-search").addEventListener("input",renderProducts);
-  renderChart();renderCategories();renderProducts();
+  renderChart();renderCategories();renderProducts();initResearch(data.research);
   let width=$("chart").clientWidth;
   new ResizeObserver(()=>{const next=$("chart").clientWidth;if(next!==width){width=next;renderChart(false);}}).observe($("chart"));
 }

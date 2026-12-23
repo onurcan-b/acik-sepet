@@ -11,14 +11,14 @@
 <body>
   <header class="masthead wrap">
     <a class="brand" href="./" aria-label="Açık Sepet ana sayfa"><span class="mark" aria-hidden="true">AS</span>Açık Sepet<span class="beta">v0.4</span></a>
-    <nav aria-label="Sayfa bağlantıları"><a href="#kategoriler">Kategoriler</a><a href="#yontem">Yöntem</a><a href="https://github.com/onurcan-b/acik-sepet">GitHub ↗</a></nav>
+    <nav aria-label="Sayfa bağlantıları"><a href="#kategoriler">Kategoriler</a><a href="#research">Araştırma</a><a href="#yontem">Yöntem</a><a href="https://github.com/onurcan-b/acik-sepet">GitHub ↗</a></nav>
   </header>
   <main class="wrap">
     <section class="intro">
       <p class="eyebrow"><span class="dot"></span> AÇIK VERİ · TÜRKİYE</p>
       <h1>Market fiyatları<br>nasıl değişiyor?</h1>
       <p class="lead">Türkiye'de zincir marketlerdeki fiyat hareketleri. Günlük, açık ve deneysel bir gösterge.</p>
-      <p class="timestamp" id="timestamp">Son yayın yükleniyor...</p>
+      <p class="timestamp" id="timestamp">Son yayın yükleniyor...</p><a class="research-jump" href="#research">ECB esinli fiyat değiştirme araştırması</a>
     </section>
     <div id="status" class="status" role="status">Veri yükleniyor...</div>
     <noscript><p class="status">Bu panel JavaScript gerektirir. <a href="https://github.com/onurcan-b/acik-sepet">Endekse GitHub'dan ulaşın.</a></p></noscript>
@@ -54,6 +54,35 @@
       <div class="section-head"><div><p class="eyebrow">04 / VERİ KALİTESİ</p><h2 id="quality-title">Ölçümün sağlığı</h2></div></div>
       <div class="quality-grid"><div><span>Ağırlık kapsaması</span><strong id="coverage">—</strong></div><div><span>Güncel kaynak (≤1 gün)</span><strong id="fresh">—</strong></div><div><span>Katkı veren tip / SKU</span><strong id="contributors">—</strong></div><div><span>Toplanan SKU</span><strong id="collected">—</strong></div></div>
       <div class="chart-grid"><figure><img loading="lazy" src="charts/category-heatmap.svg" alt="Kategori fiyat değişimlerinin ısı haritası"><figcaption>Son 30 gün · kategori hareketleri</figcaption></figure><figure><img loading="lazy" src="charts/movers.svg" alt="Günlük ürün hareketlerinin dağılımı"><figcaption>Günlük ürün hareketleri ve kaynak güncelliği</figcaption></figure><figure><img loading="lazy" src="charts/quality.svg" alt="Kapsam ve kaynak güncelliği grafiği"><figcaption>Ölçümün kalite geçmişi</figcaption></figure><figure><img loading="lazy" src="charts/retailers.svg" alt="Market ve depot katılım grafiği"><figcaption>Market ve depot katılımı</figcaption></figure></div>
+    </section>
+    <section class="panel research-panel" id="research" aria-labelledby="research-title">
+      <div class="section-head"><div><p class="eyebrow">ARAŞTIRMA LABORATUVARI · ECB ESİNLİ</p><h2 id="research-title">Fiyat değiştirme davranışı</h2></div><span class="research-tag">Deneysel · ön sonuç</span></div>
+      <p class="research-intro">Enflasyon yalnızca fiyatların ne kadar yükseldiğiyle değil, kaç farklı ürün ve mağazada yükseldiğiyle de ilgili. Avrupa Merkez Bankası'nın (ECB) günlük market fiyatları araştırmasından esinlenerek, Açık Sepet'in mevcut gözlemlerindeki fiyat değiştirme davranışını ayrı bir araştırma dalında inceliyoruz.</p>
+      <p class="hint" id="research-date">Son araştırma gözlemi yükleniyor...</p>
+      <div id="research-unavailable" class="status warning" hidden>Araştırma verisi şu anda alınamadı. <a href="https://github.com/onurcan-b/acik-sepet/tree/research/ecb-repricing">Araştırma dalını açın.</a> Ana endeks ayrı hesaplanır.</div>
+      <div id="research-data" hidden>
+        <div class="research-metrics">
+          <div class="research-stat"><span>Fiyatı artan teklifler</span><strong class="up" id="research-up">—</strong><small>Gıda dahil tüm araştırma sepeti</small></div>
+          <div class="research-stat"><span>Fiyatı düşen teklifler</span><strong class="down" id="research-down">—</strong><small>Önceki ay sonuna göre</small></div>
+          <div class="research-stat"><span>Gıdada artan teklifler</span><strong class="up" id="research-food-up">—</strong><small>Yalnız gıda kategorileri</small></div>
+          <div class="research-stat"><span>Gıda zammının yaygınlığı</span><strong id="research-breadth">—</strong><small>En az %10 teklifi artan kategorilerin gıda ağırlığı</small></div>
+        </div>
+        <div class="research-insight"><strong id="research-comparison">—</strong><span id="research-comparison-label">Bir önceki ayın aynı günüyle karşılaştırma</span></div>
+        <p class="hint" id="research-sample"></p>
+        <div class="research-subhead"><h3>Ay içinde fiyat değişim sıklığı</h3><div class="research-controls"><label>Ay <select id="research-month"></select></label><label>Gösterge <select id="research-mode"><option value="freq">Gıda: artan / azalan</option><option value="breadth">Gıda: yaygınlık</option></select></label></div></div>
+        <div id="research-chart" class="chart research-chart"></div>
+        <div id="research-legend" class="legend"><span><i class="line-key research-rise"></i> Artan</span><span><i class="line-key research-fall"></i> Azalan</span></div>
+        <p class="hint">Her ayın başlangıcında referans yenilenir. Grafik günlük enflasyon oranı değil, önceki ay sonuna göre fiyatı değişen eşleşmelerin payıdır.</p>
+        <div class="research-subhead"><h3>Son gözlemde kategori dağılımı</h3><label class="select-label">Sıralama <select id="research-sort"><option value="up">Artış sıklığı</option><option value="down">Düşüş sıklığı</option><option value="name">Kategori adı</option></select></label></div>
+        <div class="table-scroll"><table><thead><tr><th scope="col">Kategori</th><th scope="col">Artan</th><th scope="col">Düşen</th><th scope="col">Eşleşme</th><th scope="col">Ort. artış*</th></tr></thead><tbody id="research-category-table"></tbody></table></div>
+        <p class="hint">*Yalnız fiyatı artan teklifler arasındaki ortalama değişim; kategori enflasyonu değildir.</p>
+        <div class="status warning" id="research-quality"></div>
+      </div>
+      <details class="research-method" open><summary>Araştırma nasıl çalışıyor?</summary>
+        <ul><li>Aynı fiziksel mağaza/depot, gerçek SKU, paket miktarı ve birim fiyat eşleştirilir; farklı ürünler birbirinin yerine konmaz.</li><li>Her gün önceki ay sonu referans fiyatıyla karşılaştırılır. %0,1 toleransla artan, azalan ve değişmeyen fiyatlar ayrılır; ay sınırlarında referans sıfırlanır.</li><li>En az beş eşleşen teklifi olan kategoriler araştırma ağırlıklarıyla birleştirilir. Geçici indirimleri ayıklamak için yalnız gözlenen, kısa sürede geri dönen indirimler filtrelenir.</li><li>Yeni veri toplamadan ana daldaki kayıtlarla bağımsız araştırma iş akışı çalışır. Ana Açık Sepet v0.4 endeksi değişmez.</li></ul>
+        <p><strong>Sınırlar:</strong> Kampanya bitişleri, kaynak hataları ve değişen örneklem sonuçları etkileyebilir. Resmî TÜFE, ECB veri setinin Türkiye eşdeğeri, nedensellik kanıtı veya doğrulanmış bir enflasyon tahmini değildir.</p>
+        <div class="method-links"><a href="https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261102~871cc494e2.en.html">ECB araştırmasının aslı</a><a href="https://github.com/onurcan-b/acik-sepet/tree/research/ecb-repricing/research/ecb">Araştırma yöntem ve kodu</a><a href="https://github.com/onurcan-b/acik-sepet/blob/research/ecb-repricing/research/ecb/output/latest.md">Son araştırma raporu</a><a href="https://github.com/onurcan-b/acik-sepet/blob/research/ecb-repricing/research/ecb/output/daily_repricing.csv">Günlük araştırma serisi</a></div>
+      </details>
     </section>
     <section class="panel method" id="yontem"><p class="eyebrow">05 / ŞEFFAFLIK</p><h2>Ne ölçüyoruz?</h2><p>Açık Sepet, 130 ürün tipi ve 12 kategori için kg, litre ve adet başına karşılaştırılabilir fiyat hareketlerini izler. Zincir endeksin ağırlıkları araştırma amaçlıdır. Kira ve hizmetler yoktur; mağaza örneklemi nüfusa göre kurulmamıştır. Kampanyalar gözlenen fiyatın parçasıdır.</p><p><strong>Resmî TÜFE değildir.</strong> Eksik kategoriler tüm market sepetini temsil etmez. Kaynak güncelliği, tüm raf fiyatlarının aynı gün teyit edildiği anlamına gelmez.</p><div class="method-links"><a href="https://github.com/onurcan-b/acik-sepet/blob/main/METHOD.md">Metodoloji ↗</a><a href="https://github.com/onurcan-b/acik-sepet/blob/main/NOTICE.md">Veri ve hukuk notu ↗</a><a href="https://github.com/onurcan-b/acik-sepet/tree/main/data/v0.4">Hesaplanan endeks verileri ↗</a></div><p class="hint">Kaynak: <a href="https://marketfiyati.org.tr/">Market Fiyatı</a> (TÜBİTAK BİLGEM). Üçüncü taraf ham fiyat verisi ilgili hak sahiplerine aittir.</p></section>
   </main>

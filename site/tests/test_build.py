@@ -63,5 +63,46 @@ class PageBuildTest(unittest.TestCase):
             self.assertTrue((out / "index.html").exists())
 
 
+class ResearchBuildTest(unittest.TestCase):
+    def test_only_aggregate_data_and_separate_dates(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            latest = {"provisional": True, "latest": {
+                "as_of": "2026-12-22", "comparable_quotes": 120,
+                "category_coverage_pct": 90, "up_frequency_pct": 25,
+                "down_frequency_pct": 10, "unchanged_frequency_pct": 65,
+                "food_up_frequency_pct": 27, "food_down_frequency_pct": 11,
+                "breadth_10pct_food_pct": 70, "up_vs_prior_month_same_day_pp": 4,
+                "prior_month_comparison_date": "2026-11-22",
+                "raw_quotes": [{"store_key": "do-not-export"}],
+            }}
+            (root / "latest.json").write_text(json.dumps(latest), encoding="utf-8")
+            (root / "quality.json").write_text(json.dumps({
+                "date": "2026-12-22", "large_moves_20pct_count": 17,
+                "matched_within_reasonableness_bounds": 100,
+                "large_moves_20pct_share": 17, "by_retailer": {"private": 1},
+            }), encoding="utf-8")
+            (root / "daily_repricing.csv").write_text(
+                "as_of,food_up_frequency_pct,food_down_frequency_pct,breadth_10pct_food_pct\n"
+                "2026-11-22,23,19,80\n2026-12-22,27,11,70\n", encoding="utf-8")
+            (root / "category_repricing.csv").write_text(
+                "as_of,label,comparable_quotes,up_frequency_pct,down_frequency_pct,avg_increase_pct,avg_decrease_pct\n"
+                "2026-12-22,Sebze,5,60,20,24,-3\n", encoding="utf-8")
+            result = pages.research_payload(root)
+            self.assertEqual(result["date"], "2026-12-22")
+            self.assertEqual(result["comparison_date"], "2026-11-22")
+            self.assertEqual(result["categories"][0]["label"], "Sebze")
+            self.assertEqual(result["series"][0]["food_up"], 23)
+            self.assertEqual(result["quality"]["large_moves_20pct_count"], 17)
+            encoded = json.dumps(result)
+            self.assertNotIn("do-not-export", encoded)
+            self.assertNotIn("by_retailer", encoded)
+            latest["latest"]["food_up_frequency_pct"] = 101
+            (root / "latest.json").write_text(json.dumps(latest), encoding="utf-8")
+            self.assertIsNone(pages.research_payload(root))
+            self.assertIsNone(pages.research_payload(None))
+            self.assertIsNone(pages.research_payload(root / "absent"))
+
+
 if __name__ == "__main__":
     unittest.main()

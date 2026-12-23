@@ -32,3 +32,22 @@ sonuçları değiştirilmez.
 
 Kaynak veri koşullarını ve [NOTICE](../NOTICE.md) notunu koruyun. Başlık endeksinin
 %90 kapsam ve güncellik eşikleri operasyoneldir, ulusal temsiliyet garantisi değildir.
+
+## ECB-esinli araştırma bölümü
+
+Web paneli, üretim endeksinden ayrı bir deneysel gösterge bölümü içerir. Kaynak
+`research/ecb-repricing` dalının `research/ecb/output` dizinindeki **yalnızca**
+türetilmiş CSV/JSON metrikleridir. Üretim metodolojisi veya araştırma kodu
+birleştirilmez ve ek API çağrısı yapılmaz. Ayrı araştırma iş akışı
+`ECB Repricing Research (offline)` tamamlanınca Pages yeniden yayınlanır.
+Araştırma çıktısı eksik/uyumsuzsa ana endeks yayınlanır ve araştırma bölümü veri
+yok uyarısı gösterir.
+
+Yerelde gerçek araştırma sonuçlarıyla derlemek için:
+
+```sh
+python site/build.py --research-dir /path/to/research/ecb/output --output /tmp/acik-sepet-site
+```
+
+Her iki veri setinin gözlem tarihi ayrı gösterilir; araştırma payları önceki ay
+sonuna göre hesaplanan deneysel fiyat değiştirme sıklığıdır, TÜFE tahmini değildir.
