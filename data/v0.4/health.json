@@ -16458,27 +16458,51 @@
   },
   {
     "date": "2026-12-23",
-    "rows": 1543,
-    "source_updated_today": 0,
-    "source_within_3_days": 1543,
+    "rows": 1545,
+    "source_updated_today": 1545,
+    "source_within_3_days": 1545,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 2097,
-    "depot_source_updated_today": 0,
+    "depot_observations": 2095,
+    "depot_source_updated_today": 2095,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1126,
-    "auditable_skus": 1543,
+    "single_source_skus": 1135,
+    "auditable_skus": 1545,
     "source_age_days": {
-      "1": 1543
+      "0": 1545
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-22",
-    "matched_slots": 1541,
-    "missing_slots": 0,
-    "new_slots": 2,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "matched_slots": 1522,
+    "missing_slots": 19,
+    "new_slots": 23,
+    "large_price_moves": [
+      {
+        "slot_id": "id:2B29",
+        "title": "Solo Asılabilir Kağıt Havlu 1 Adet (1=7)",
+        "change_pct": 115.43
+      },
+      {
+        "slot_id": "id:20G5",
+        "title": "Bingo Fresh Mutlu Yuvam Yüzey Temizleyici 2.5 Lt",
+        "change_pct": -50.01
+      },
+      {
+        "slot_id": "id:12RV",
+        "title": "Blade Cool Fresh Deodorant 150 Ml",
+        "change_pct": 43.49
+      },
+      {
+        "slot_id": "id:0VX2",
+        "title": "Sana Paket Margarin 250 Gr",
+        "change_pct": -29.29
+      },
+      {
+        "slot_id": "id:1OMF",
+        "title": "Domates 1 Kg",
+        "change_pct": 20.01
+      }
+    ],
+    "warnings": []
   }
 ]
