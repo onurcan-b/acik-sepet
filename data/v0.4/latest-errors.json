@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
-  "checked_at": "2026-12-22T23:06:25.645774+03:00",
+  "date": "2026-12-23",
+  "checked_at": "2026-12-23T04:37:11.712938+03:00",
   "status": "published",
   "errors": [],
-  "source_updated_today": 1541,
-  "observed_skus": 1541,
+  "source_updated_today": 0,
+  "observed_skus": 1543,
   "recovered_types": [],
   "recovery": [],
   "observed_by_type": {
@@ -47,7 +47,7 @@
     "labneh": 18,
     "cream_cheese": 13,
     "mozzarella": 4,
-    "eggs": 18,
+    "eggs": 19,
     "cream": 17,
     "sunflower_oil": 23,
     "olive_oil": 17,
@@ -93,7 +93,7 @@
     "chips": 21,
     "nuts": 17,
     "icecream": 10,
-    "halva": 17,
+    "halva": 18,
     "spread": 20,
     "candy": 7,
     "tomato_paste": 20,
@@ -138,7 +138,5 @@
     "paper_towel": 17,
     "wet_wipes": 8,
     "tissues": 10
-  },
-  "retained_same_day_types": [],
-  "published_skus": 1541
+  }
 }
