@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Türkiye'de market fiyatlarının günlük hareketini izleyen açık ve deneysel fiyat endeksi.">
+  <title>Açık Sepet — Türkiye Market Fiyat Endeksi</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="dashboard.js"></script>
+</head>
+<body>
+  <header class="masthead wrap">
+    <a class="brand" href="./" aria-label="Açık Sepet ana sayfa"><span class="mark" aria-hidden="true">AS</span>Açık Sepet<span class="beta">v0.4</span></a>
+    <nav aria-label="Sayfa bağlantıları"><a href="#kategoriler">Kategoriler</a><a href="#yontem">Yöntem</a><a href="https://github.com/onurcan-b/acik-sepet">GitHub ↗</a></nav>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow"><span class="dot"></span> AÇIK VERİ · TÜRKİYE</p>
+      <h1>Market fiyatları<br>nasıl değişiyor?</h1>
+      <p class="lead">Türkiye'de zincir marketlerdeki fiyat hareketleri. Günlük, açık ve deneysel bir gösterge.</p>
+      <p class="timestamp" id="timestamp">Son yayın yükleniyor...</p>
+    </section>
+    <div id="status" class="status" role="status">Veri yükleniyor...</div>
+    <noscript><p class="status">Bu panel JavaScript gerektirir. <a href="https://github.com/onurcan-b/acik-sepet">Endekse GitHub'dan ulaşın.</a></p></noscript>
+    <section class="metrics" aria-label="Endeks özeti">
+      <div class="metric primary"><span>Market fiyat endeksi</span><strong id="index">—</strong><small id="baseline">Baz: —</small></div>
+      <div class="metric"><span>Günlük değişim</span><strong id="daily">—</strong><small>Önceki takvim gününe göre</small></div>
+      <div class="metric"><span>Son 7 gün</span><strong id="weekly">—</strong><small>7 takvim günü önceye göre</small></div>
+      <div class="metric"><span>Son 30 gün</span><strong id="monthly">—</strong><small>30 takvim günü önceye göre</small></div>
+    </section>
+    <section class="panel chart-panel" aria-labelledby="chart-title">
+      <div class="section-head"><div><p class="eyebrow">01 / ANA ENDEKS</p><h2 id="chart-title">Fiyat hareketi</h2></div>
+        <div class="segmented" role="group" aria-label="Grafik tarih aralığı"><button data-range="7">7G</button><button data-range="30">30G</button><button data-range="90">90G</button><button data-range="all" aria-pressed="true">Tümü</button></div>
+      </div>
+      <div id="chart" class="chart" aria-label="Günlük endeks grafiği"></div>
+      <label class="date-control">Tarihi incele <input type="range" id="date-slider" min="0" max="0" value="0" aria-label="Grafikte tarih seç"><output id="point-detail" aria-live="polite">—</output></label>
+      <div class="legend"><span><i class="line-key"></i> Endeks</span><span><i class="partial-key"></i> Kısmi kapsam</span><span><i class="event-key"></i> Ekonomik olay</span></div>
+      <p class="hint">Eksik ölçümler çizgiyle doldurulmaz. Olay işaretleri nedensellik göstermez.</p>
+      <ul class="events" id="events"></ul>
+    </section>
+    <section class="panel" id="kategoriler" aria-labelledby="category-title">
+      <div class="section-head"><div><p class="eyebrow">02 / SEPETİN İÇİ</p><h2 id="category-title">Kategori hareketleri</h2></div><label class="select-label">Dönem <select id="category-period"><option value="1">Günlük</option><option value="7" selected>7 gün</option><option value="30">30 gün</option></select></label></div>
+      <p class="hint">Kapsam ve endeks takvim tarihine göre karşılaştırılır. “—” veri yok demektir.</p>
+      <div class="table-scroll"><table><thead><tr><th scope="col">Kategori</th><th scope="col">Endeks</th><th scope="col">Değişim</th><th scope="col">Kapsam</th></tr></thead><tbody id="category-table"></tbody></table></div>
+    </section>
+    <section class="panel" aria-labelledby="product-title">
+      <div class="section-head"><div><p class="eyebrow">03 / ÜRÜNLER</p><h2 id="product-title">En çok ne değişti?</h2></div><label class="select-label">Dönem <select id="product-period"><option value="1">Günlük</option><option value="7">7 gün</option><option value="30">30 gün</option></select></label></div>
+      <div class="filters"><label>Ürün ara<input id="product-search" type="search" placeholder="Örn. domates, süt"></label><label>Kategori<select id="product-category"><option value="">Tümü</option></select></label><label>Sıralama<select id="product-sort"><option value="abs">En büyük hareket</option><option value="up">En çok artan</option><option value="down">En çok düşen</option><option value="name">Alfabetik</option></select></label></div>
+      <p class="hint" id="product-count"></p>
+      <div class="table-scroll"><table><thead><tr><th scope="col">Ürün tipi</th><th scope="col">Endeks</th><th scope="col">Değişim</th><th scope="col">SKU</th></tr></thead><tbody id="product-table"></tbody></table></div>
+      <p class="hint">Ürün tipi endeksleri; tekil raf fiyatı değildir. Küçük SKU panelleri ve sınırlı kaynak güncelliği temkinli yorumlanmalıdır.</p>
+    </section>
+    <section class="panel" aria-labelledby="quality-title">
+      <div class="section-head"><div><p class="eyebrow">04 / VERİ KALİTESİ</p><h2 id="quality-title">Ölçümün sağlığı</h2></div></div>
+      <div class="quality-grid"><div><span>Ağırlık kapsaması</span><strong id="coverage">—</strong></div><div><span>Güncel kaynak (≤1 gün)</span><strong id="fresh">—</strong></div><div><span>Katkı veren tip / SKU</span><strong id="contributors">—</strong></div><div><span>Toplanan SKU</span><strong id="collected">—</strong></div></div>
+      <div class="chart-grid"><figure><img loading="lazy" src="charts/category-heatmap.svg" alt="Kategori fiyat değişimlerinin ısı haritası"><figcaption>Son 30 gün · kategori hareketleri</figcaption></figure><figure><img loading="lazy" src="charts/movers.svg" alt="Günlük ürün hareketlerinin dağılımı"><figcaption>Günlük ürün hareketleri ve kaynak güncelliği</figcaption></figure><figure><img loading="lazy" src="charts/quality.svg" alt="Kapsam ve kaynak güncelliği grafiği"><figcaption>Ölçümün kalite geçmişi</figcaption></figure><figure><img loading="lazy" src="charts/retailers.svg" alt="Market ve depot katılım grafiği"><figcaption>Market ve depot katılımı</figcaption></figure></div>
+    </section>
+    <section class="panel method" id="yontem"><p class="eyebrow">05 / ŞEFFAFLIK</p><h2>Ne ölçüyoruz?</h2><p>Açık Sepet, 130 ürün tipi ve 12 kategori için kg, litre ve adet başına karşılaştırılabilir fiyat hareketlerini izler. Zincir endeksin ağırlıkları araştırma amaçlıdır. Kira ve hizmetler yoktur; mağaza örneklemi nüfusa göre kurulmamıştır. Kampanyalar gözlenen fiyatın parçasıdır.</p><p><strong>Resmî TÜFE değildir.</strong> Eksik kategoriler tüm market sepetini temsil etmez. Kaynak güncelliği, tüm raf fiyatlarının aynı gün teyit edildiği anlamına gelmez.</p><div class="method-links"><a href="https://github.com/onurcan-b/acik-sepet/blob/main/METHOD.md">Metodoloji ↗</a><a href="https://github.com/onurcan-b/acik-sepet/blob/main/NOTICE.md">Veri ve hukuk notu ↗</a><a href="https://github.com/onurcan-b/acik-sepet/tree/main/data/v0.4">Hesaplanan endeks verileri ↗</a></div><p class="hint">Kaynak: <a href="https://marketfiyati.org.tr/">Market Fiyatı</a> (TÜBİTAK BİLGEM). Üçüncü taraf ham fiyat verisi ilgili hak sahiplerine aittir.</p></section>
+  </main>
+  <footer class="wrap"><span>Açık Sepet · Onurcan Büyükkalkan</span><a href="https://github.com/onurcan-b/acik-sepet">Kaynak kodu ve katkı ↗</a></footer>
+</body>
+</html>
