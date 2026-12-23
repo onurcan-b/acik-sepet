@@ -71,7 +71,66 @@ def series_changes(rows, end, key, diagnostics):
     return result
 
 
-def build(root, output):
+def research_payload(directory):
+    """Read only explicitly allowed aggregates from the independent research branch.
+
+    Research failures must not block or alter the main published index.
+    """
+    if directory is None:
+        return None
+    directory = Path(directory)
+    try:
+        latest_file = json.loads((directory / "latest.json").read_text(encoding="utf-8"))
+        quality = json.loads((directory / "quality.json").read_text(encoding="utf-8"))
+        latest = latest_file["latest"]
+        observed = date.fromisoformat(latest["as_of"]).isoformat()
+        daily = read_csv(directory / "daily_repricing.csv")
+        categories = read_csv(directory / "category_repricing.csv")
+        if (latest_file.get("provisional") is not True or quality.get("date") != observed
+                or not daily or daily[-1]["as_of"] != observed
+                or not any(row["as_of"] == observed for row in categories)):
+            raise ValueError("Inconsistent latest research observation")
+        latest_fields = (
+            "comparable_quotes", "category_coverage_pct", "up_frequency_pct",
+            "down_frequency_pct", "unchanged_frequency_pct", "food_up_frequency_pct",
+            "food_down_frequency_pct", "breadth_10pct_food_pct",
+            "up_vs_prior_month_same_day_pp", "avg_increase_pct", "avg_decrease_pct",
+        )
+        result = {key: number(latest.get(key)) for key in latest_fields}
+        comparison = latest.get("prior_month_comparison_date")
+        result["comparison_date"] = date.fromisoformat(comparison).isoformat() if comparison else None
+        result["date"] = observed
+        result["series"] = [
+            {"date": date.fromisoformat(row["as_of"]).isoformat(),
+             "food_up": number(row.get("food_up_frequency_pct")),
+             "food_down": number(row.get("food_down_frequency_pct")),
+             "breadth": number(row.get("breadth_10pct_food_pct"))}
+            for row in daily if row["as_of"] <= observed
+        ]
+        category_fields = ("comparable_quotes", "up_frequency_pct", "down_frequency_pct",
+                           "avg_increase_pct", "avg_decrease_pct")
+        result["categories"] = [
+            {"label": row["label"], **{key: number(row.get(key)) for key in category_fields}}
+            for row in categories if row["as_of"] == observed
+        ]
+        result["quality"] = {key: number(quality.get(key)) for key in (
+            "matched_within_reasonableness_bounds", "large_moves_20pct_count",
+            "large_moves_20pct_share", "outliers_excluded_by_bounds",
+        )}
+        # Reject missing or nonsensical headline frequencies, but allow a missing
+        # prior-month comparison. Do not copy raw retailer IDs or research code.
+        for key in ("up_frequency_pct", "down_frequency_pct", "unchanged_frequency_pct",
+                    "food_up_frequency_pct", "food_down_frequency_pct", "breadth_10pct_food_pct"):
+            value = result[key]
+            if value is None or not 0 <= value <= 100:
+                raise ValueError(f"Invalid research frequency: {key}")
+        return result
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        print(f"Research unavailable: {error}")
+        return None
+
+
+def build(root, output, research_dir=None):
     data = root / "data" / "v0.4"
     source = sorted(read_csv(data / "index.csv"), key=lambda row: row["date"])
     if not source:
@@ -110,6 +169,7 @@ def build(root, output):
         "attempt": {"status": attempt.get("status"), "checked_at": attempt.get("checked_at"),
                     "retained_count": len(attempt.get("retained_same_day_types", []))},
         "categories": categories, "products": products, "events": EVENTS,
+        "research": research_payload(research_dir),
     }
     output.mkdir(parents=True, exist_ok=True)
     for filename in ("index.html", "styles.css", "dashboard.js"):
@@ -127,5 +187,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--output", type=Path, default=ROOT / "_site")
+    parser.add_argument("--research-dir", type=Path, help="Independent branch aggregate output directory")
     args = parser.parse_args()
-    build(args.root, args.output)
+    build(args.root, args.output, args.research_dir)
