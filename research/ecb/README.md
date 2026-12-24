@@ -57,3 +57,30 @@ Current analysis compares month-end reference quotes with latest fresh day/day-b
 The hourly supermarket collection pipeline on **main** is not modified by the research script. It only consumes pre-existing saved main snapshots. For source quality, inspect [the original collection diagnostics](../../data/v0.4/quality.json), the current research [quality audit](output/quality.json), and reproducible tests.
 
 Outstanding before publication: manually verify 20–30 extreme price events with retailer/source history, evaluate discount removal sensitivity, audit all snapshot dates and missing products, and validate out-of-sample forecast performance against Turkish official food inflation. No causal or predictive claim is justified yet.
+
+## 7/30/60-day earlier-price return sensitivity
+
+A separate **unweighted event diagnostic**, not part of the production index or
+the original monthly headline. Each daily offline run writes
+[price_returns.json](output/price_returns.json) using the existing same-SKU,
+same-store, same-unit and same-pack fresh observations.
+
+* Count increases of at least 5% between consecutive available quotes no more
+  than three calendar days apart, in the latest 30 calendar days.
+* Exclude fruit, vegetables, meat, fish, fresh bread types and ice cream as a
+  rough seasonal-product screen; other products can still have seasonal inputs.
+* For **all** three windows use the same events with at least 45 observed days
+  in their previous 60 days, starting within three days of the window start.
+  Report excluded/insufficient-history events separately.
+* A return matches a price seen **before** the preceding lower quote, within
+  1% of the new price. Use the most recent matching day. The 7-, 30-, and
+  60-day counts are cumulative, not additive. No future information is used
+  for return classification.
+* Separately, among eligible events with at least five follow-up observations
+  including day seven, count new 60-day observed highs (more than 1% above
+  all prior observed quotes) that never fall below 98% of the new level
+  during those seven calendar days. This is a persistence candidate, not proof.
+* Old-level matches can reflect campaigns, normal price cycles or source
+  changes; lack of a match does **not** establish permanent increases.
+  Incomplete observation and source errors remain possible. This is a different
+  denominator from the monthly weighted ECB proxy and cannot be subtracted from it.

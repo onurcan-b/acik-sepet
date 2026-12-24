@@ -184,3 +184,40 @@ def test_equal_elapsed_month_comparison_and_root_readme_not_mutated(tmp_path):
     assert latest["up_vs_prior_month_same_day_pp"] is not None
     assert (tmp_path / "out" / "breadth.svg").exists()
     assert (tmp_path / "out" / "quality.json").exists()
+
+
+def test_price_return_common_cohort_and_followup():
+    from datetime import timedelta
+    from acik_sepet.price_returns import price_return_audit
+    start = date(2026, 9, 1)
+    obs = {}
+    for i in range(91):
+        day = start + timedelta(days=i)
+        obs[day] = {
+            _key("short"): ("bread_cereals", 80 if 64 <= i < 68 else 100),
+            _key("long"): ("bread_cereals", 80 if 42 <= i < 70 else 100),
+            _key("very_long"): ("bread_cereals", 80 if 25 <= i < 70 else 100),
+            _key("high"): ("bread_cereals", 100 if i < 70 else 120),
+            _key("later"): ("bread_cereals", 100 if i < 89 else 130),
+            _key("excluded"): ("fruit", 100 if i < 70 else 130),
+        }
+        if i >= 65:
+            obs[day][_key("short_history")] = ("bread_cereals", 100 if i < 70 else 120)
+    out = price_return_audit(obs)
+    assert out["all_events"] == 6
+    assert out["eligible_events"] == 5
+    assert out["insufficient_history_events"] == 1
+    assert out["return_counts"] == {"7": 1, "30": 2, "60": 3}
+    assert out["not_returned_60d"] == 2
+    assert out["mature_events"] == 4
+    assert out["sustained_new_high_7d"] == 1
+
+
+def test_price_return_empty_eligible_cohort():
+    from acik_sepet.price_returns import price_return_audit
+    obs = {date(2026, 10, 1): {_key("a"): ("bread_cereals", 100)},
+           date(2026, 10, 2): {_key("a"): ("bread_cereals", 110)}}
+    out = price_return_audit(obs)
+    assert out["all_events"] == 1
+    assert out["eligible_events"] == 0
+    assert out["return_shares_pct"] == {"7": None, "30": None, "60": None}

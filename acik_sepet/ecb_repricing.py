@@ -400,6 +400,7 @@ def _refresh_root_readme(latest: dict, quality: dict):
         "**[Methods and limitations](research/ecb/README.md)** · "
         "**[Latest details](research/ecb/output/latest.md)** · "
         "**[Quality diagnostics](research/ecb/output/quality.json)** · "
+        "**[7/30/60-day price-return diagnostic](research/ecb/output/price_returns.json)** · "
         "**[Daily series](research/ecb/output/daily_repricing.csv)** · "
         "**[ECB article](https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261102~871cc494e2.en.html)**",
         "",
@@ -521,6 +522,14 @@ def run(snapshot_dir: Path, categories_path: Path, output_dir: Path, update_root
         "",
     ]
     (output_dir / "latest.md").write_text("\n".join(lines), encoding="utf-8")
+    from acik_sepet.price_returns import write_price_return_audit
+    returns = write_price_return_audit(observations, output_dir)
+    with (output_dir / "latest.md").open("a", encoding="utf-8") as stream:
+        stream.write("\n## Price-return sensitivity (separate event diagnostic)\n\n")
+        stream.write(f"{returns['window_start']}–{returns['as_of']}: {returns['eligible_events']} of {returns['all_events']} large increases have sufficient 60-day history.\n\n")
+        for window, count in returns["return_counts"].items():
+            stream.write(f"- Within {window} days: {count} earlier-price returns.\n")
+        stream.write("\nSee [event diagnostic](price_returns.json) and [methods](../README.md). Matches are not proven promotions; nonmatches are not proven permanent increases.\n")
     _chart(headline_rows, output_dir / "repricing.svg")
     _breadth_chart(headline_rows, output_dir / "breadth.svg")
     if update_root_readme:

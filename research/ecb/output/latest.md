@@ -40,3 +40,13 @@ Excludes extreme changes(below −50% or above +100%). Category weighting uses A
 **research weights**, not official TÜİK/HICP weights.
 Coverage is based on categories with at least five comparable quotes.
 This is not official inflation or the ECB Daily Price Dataset.
+
+## Price-return sensitivity (separate event diagnostic)
+
+2026-11-24–2026-12-23: 555 of 932 large increases have sufficient 60-day history.
+
+- Within 7 days: 121 earlier-price returns.
+- Within 30 days: 330 earlier-price returns.
+- Within 60 days: 340 earlier-price returns.
+
+See [event diagnostic](price_returns.json) and [methods](../README.md). Matches are not proven promotions; nonmatches are not proven permanent increases.
