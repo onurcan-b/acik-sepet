@@ -77,6 +77,20 @@
         <div class="table-scroll"><table><thead><tr><th scope="col">Kategori</th><th scope="col">Artan</th><th scope="col">Düşen</th><th scope="col">Eşleşme</th><th scope="col">Ort. artış*</th></tr></thead><tbody id="research-category-table"></tbody></table></div>
         <p class="hint">*Yalnız fiyatı artan teklifler arasındaki ortalama değişim; kategori enflasyonu değildir.</p>
         <div class="status warning" id="research-quality"></div>
+        <div class="research-subhead"><h3>Kampanya dönüşü mü, yeni fiyat seviyesi mi?</h3></div>
+        <p>En az %5'lik fiyat artışlarında, önceki fiyat seviyesine geri dönüşleri 7, 30 ve 60 günlük pencerelerde karşılaştırıyoruz. Mevsimselliği yüksek ürün grupları bu ayrı deneyin dışında.</p>
+        <div id="returns-unavailable" class="hint">Fiyat dönüşü verisi henüz mevcut değil.</div>
+        <div id="returns-data" hidden>
+          <p class="hint" id="returns-sample"></p>
+          <div class="research-metrics">
+            <div class="research-stat"><span>7 gün içinde</span><strong id="return-7">—</strong><small id="return-7-count"></small></div>
+            <div class="research-stat"><span>30 gün içinde</span><strong id="return-30">—</strong><small id="return-30-count"></small></div>
+            <div class="research-stat"><span>60 gün içinde</span><strong id="return-60">—</strong><small id="return-60-count"></small></div>
+            <div class="research-stat"><span>Yeni yüksek fiyat · 7 gün korundu</span><strong id="return-sustained">—</strong><small id="return-mature"></small></div>
+          </div>
+          <p class="hint">İlk üç oran aynı örneklemden hesaplanır ve kümülatiftir; birbirine eklenmez. Son gösterge, yeterli sonraki gözlemi olan artışlar içinde yeni 60 günlük zirvesini en az 7 gün koruyan fiyatlardır. Eski fiyata dönüş kampanya kanıtı, eşleşmeme kalıcı zam kanıtı değildir. Bu oranlar aylık ECB göstergesinden ayrı, ağırlıksız olay sayılarıdır.</p>
+          <a href="https://github.com/onurcan-b/acik-sepet/blob/research/ecb-repricing/research/ecb/output/price_returns.json">Güncel veri ve sayımlar</a> · <a href="https://github.com/onurcan-b/acik-sepet/tree/research/ecb-repricing/research/ecb">Yöntem</a>
+        </div>
       </div>
       <details class="research-method" open><summary>Araştırma nasıl çalışıyor?</summary>
         <ul><li>Aynı fiziksel mağaza/depot, gerçek SKU, paket miktarı ve birim fiyat eşleştirilir; farklı ürünler birbirinin yerine konmaz.</li><li>Her gün önceki ay sonu referans fiyatıyla karşılaştırılır. %0,1 toleransla artan, azalan ve değişmeyen fiyatlar ayrılır; ay sınırlarında referans sıfırlanır.</li><li>En az beş eşleşen teklifi olan kategoriler araştırma ağırlıklarıyla birleştirilir. Geçici indirimleri ayıklamak için yalnız gözlenen, kısa sürede geri dönen indirimler filtrelenir.</li><li>Yeni veri toplamadan ana daldaki kayıtlarla bağımsız araştırma iş akışı çalışır. Ana Açık Sepet v0.4 endeksi değişmez.</li></ul>

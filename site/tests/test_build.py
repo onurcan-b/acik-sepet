@@ -88,7 +88,17 @@ class ResearchBuildTest(unittest.TestCase):
             (root / "category_repricing.csv").write_text(
                 "as_of,label,comparable_quotes,up_frequency_pct,down_frequency_pct,avg_increase_pct,avg_decrease_pct\n"
                 "2026-12-22,Sebze,5,60,20,24,-3\n", encoding="utf-8")
+            returns = {"as_of": "2026-12-22", "window_start": "2026-11-23",
+                       "all_events": 100, "eligible_events": 80,
+                       "return_counts": {"7": 30, "30": 40, "60": 50},
+                       "mature_events": 60, "sustained_new_high_7d": 12,
+                       "raw_quotes": "do-not-export"}
+            (root / "price_returns.json").write_text(json.dumps(returns), encoding="utf-8")
             result = pages.research_payload(root)
+            self.assertEqual(result["price_returns"]["return_counts"]["60"], 50)
+            returns["return_counts"]["30"] = 20
+            (root / "price_returns.json").write_text(json.dumps(returns), encoding="utf-8")
+            self.assertIsNone(pages.research_payload(root)["price_returns"])
             self.assertEqual(result["date"], "2026-12-22")
             self.assertEqual(result["comparison_date"], "2026-11-22")
             self.assertEqual(result["categories"][0]["label"], "Sebze")

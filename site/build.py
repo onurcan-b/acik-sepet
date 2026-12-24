@@ -71,6 +71,31 @@ def series_changes(rows, end, key, diagnostics):
     return result
 
 
+def price_returns_payload(directory):
+    """Allowlist counts and validate the common cohort; independent failure."""
+    try:
+        raw = json.loads((directory / "price_returns.json").read_text(encoding="utf-8"))
+        as_of = date.fromisoformat(raw["as_of"])
+        start = date.fromisoformat(raw["window_start"])
+        if (as_of - start).days != 29:
+            raise ValueError("Invalid event window")
+        def count(value):
+            if type(value) is not int or value < 0:
+                raise ValueError("Invalid event count")
+            return value
+        total, eligible = count(raw["all_events"]), count(raw["eligible_events"])
+        returned = {str(w): count(raw["return_counts"][str(w)]) for w in (7, 30, 60)}
+        mature, sustained = count(raw["mature_events"]), count(raw["sustained_new_high_7d"])
+        if not (0 <= returned["7"] <= returned["30"] <= returned["60"] <= eligible <= total
+                and sustained <= mature <= eligible):
+            raise ValueError("Inconsistent event cohort")
+        return {"as_of": as_of.isoformat(), "window_start": start.isoformat(),
+                "all_events": total, "eligible_events": eligible, "return_counts": returned,
+                "mature_events": mature, "sustained_new_high_7d": sustained}
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
 def research_payload(directory):
     """Read only explicitly allowed aggregates from the independent research branch.
 
@@ -100,6 +125,7 @@ def research_payload(directory):
         comparison = latest.get("prior_month_comparison_date")
         result["comparison_date"] = date.fromisoformat(comparison).isoformat() if comparison else None
         result["date"] = observed
+        result["price_returns"] = price_returns_payload(directory)
         result["series"] = [
             {"date": date.fromisoformat(row["as_of"]).isoformat(),
              "food_up": number(row.get("food_up_frequency_pct")),

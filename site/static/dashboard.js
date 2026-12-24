@@ -216,6 +216,19 @@ function renderResearchChart(research) {
     const span=document.createElement("span"),i=document.createElement("i");i.className="line-key "+cls;span.append(i,document.createTextNode(name));legend.append(span);
   }
 }
+function renderPriceReturns(r) {
+  if(!r)return;
+  $("returns-unavailable").hidden=true;
+  $("returns-data").hidden=false;
+  set("returns-sample",dateText(r.window_start)+" – "+dateText(r.as_of)+" · "+fmt(r.eligible_events,0)+" / "+fmt(r.all_events,0)+" artış yeterli 60 günlük geçmişe sahip ("+fmt(r.all_events-r.eligible_events,0)+" yetersiz geçmiş nedeniyle hariç).");
+  for(const w of [7,30,60]){
+    const n=r.return_counts[String(w)];
+    set("return-"+w,r.eligible_events?researchPct(100*n/r.eligible_events):"—");
+    set("return-"+w+"-count",fmt(n,0)+" önceki fiyata dönüş");
+  }
+  set("return-sustained",r.mature_events?researchPct(100*r.sustained_new_high_7d/r.mature_events):"—");
+  set("return-mature",fmt(r.sustained_new_high_7d,0)+" / "+fmt(r.mature_events,0)+" yeterli takipli artış");
+}
 function initResearch(research) {
   if(!research){
     $("research-unavailable").hidden=false;
@@ -232,6 +245,7 @@ function initResearch(research) {
   set("research-comparison",Number.isFinite(comparison)?(comparison>0?"+":comparison<0?"−":"")+fmt(Math.abs(comparison))+" puan":"—");
   set("research-comparison-label",research.comparison_date?"Tüm sepet: artan teklif payının "+dateText(research.comparison_date)+" ile farkı":"Önceki ay aynı gün karşılaştırması yok.");
   set("research-sample",fmt(research.comparable_quotes,0)+" karşılaştırılabilir mağaza–SKU teklifi · "+researchPct(research.unchanged_frequency_pct)+" değişmedi · Araştırma kategori ağırlığı kapsaması "+researchPct(research.category_coverage_pct)+" (ulusal temsiliyet değil).");
+  renderPriceReturns(research.price_returns);
   const q=research.quality;
   set("research-quality",Number.isFinite(q.large_moves_20pct_count)&&Number.isFinite(q.matched_within_reasonableness_bounds)?
     "Kalite uyarısı: Filtrelenmemiş eşleşmelerde "+fmt(q.large_moves_20pct_count,0)+" / "+fmt(q.matched_within_reasonableness_bounds,0)+" ("+researchPct(q.large_moves_20pct_share)+") en az %20 değişti. Bu farklar indirim başlangıcı/bitişi veya kaynak hatası olabilir. Yapısal zam olarak doğrulanmadı.":
