@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-23",
-  "checked_at": "2026-12-23T22:47:57.226357+03:00",
+  "date": "2026-12-24",
+  "checked_at": "2026-12-24T04:41:07.848158+03:00",
   "status": "published",
   "errors": [],
-  "source_updated_today": 1545,
-  "observed_skus": 1545,
+  "source_updated_today": 0,
+  "observed_skus": 1549,
   "recovered_types": [],
   "recovery": [],
   "observed_by_type": {
@@ -21,7 +21,7 @@
     "breakfast_cereal": 16,
     "semolina": 9,
     "beef_mince": 8,
-    "beef_cubes": 5,
+    "beef_cubes": 6,
     "chicken_breast": 0,
     "chicken_thigh": 2,
     "whole_chicken": 13,
@@ -37,7 +37,7 @@
     "frozen_fish": 7,
     "fish_fingers": 0,
     "milk": 16,
-    "milk_lactosefree": 11,
+    "milk_lactosefree": 13,
     "yogurt": 13,
     "strained_yogurt": 7,
     "ayran": 24,
@@ -46,7 +46,7 @@
     "kasar": 20,
     "labneh": 18,
     "cream_cheese": 12,
-    "mozzarella": 4,
+    "mozzarella": 5,
     "eggs": 21,
     "cream": 17,
     "sunflower_oil": 23,
@@ -138,7 +138,5 @@
     "paper_towel": 19,
     "wet_wipes": 8,
     "tissues": 10
-  },
-  "retained_same_day_types": [],
-  "published_skus": 1545
+  }
 }
