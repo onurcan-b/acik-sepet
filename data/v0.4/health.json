@@ -16507,31 +16507,26 @@
   },
   {
     "date": "2026-12-24",
-    "rows": 1540,
-    "source_updated_today": 1532,
-    "source_within_3_days": 1540,
+    "rows": 1445,
+    "source_updated_today": 1437,
+    "source_within_3_days": 1445,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 2083,
-    "depot_source_updated_today": 2072,
+    "depot_observations": 1793,
+    "depot_source_updated_today": 1782,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1133,
-    "auditable_skus": 1540,
+    "single_source_skus": 1178,
+    "auditable_skus": 1445,
     "source_age_days": {
-      "0": 1532,
+      "0": 1437,
       "1": 8
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-23",
-    "matched_slots": 1527,
-    "missing_slots": 18,
-    "new_slots": 13,
+    "matched_slots": 1434,
+    "missing_slots": 111,
+    "new_slots": 11,
     "large_price_moves": [
-      {
-        "slot_id": "id:07OT",
-        "title": "Omo Express Fresh Beyazlar Ve Renkliler Sıvı Çamaşır Deterjanı 840 Ml",
-        "change_pct": -46.67
-      },
       {
         "slot_id": "id:1L5V",
         "title": "Jacobs Selection Filtre Kahve 250 Gr",
