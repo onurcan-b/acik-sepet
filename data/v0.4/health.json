@@ -16507,27 +16507,62 @@
   },
   {
     "date": "2026-12-24",
-    "rows": 1549,
-    "source_updated_today": 0,
-    "source_within_3_days": 1549,
+    "rows": 1540,
+    "source_updated_today": 1532,
+    "source_within_3_days": 1540,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 2101,
-    "depot_source_updated_today": 0,
+    "depot_observations": 2083,
+    "depot_source_updated_today": 2072,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1137,
-    "auditable_skus": 1549,
+    "single_source_skus": 1133,
+    "auditable_skus": 1540,
     "source_age_days": {
-      "1": 1549
+      "0": 1532,
+      "1": 8
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-23",
-    "matched_slots": 1545,
-    "missing_slots": 0,
-    "new_slots": 4,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "matched_slots": 1527,
+    "missing_slots": 18,
+    "new_slots": 13,
+    "large_price_moves": [
+      {
+        "slot_id": "id:07OT",
+        "title": "Omo Express Fresh Beyazlar Ve Renkliler Sıvı Çamaşır Deterjanı 840 Ml",
+        "change_pct": -46.67
+      },
+      {
+        "slot_id": "id:1L5V",
+        "title": "Jacobs Selection Filtre Kahve 250 Gr",
+        "change_pct": -30.22
+      },
+      {
+        "slot_id": "id:12Y7",
+        "title": "Kombinet Dana Kıyma 400 Gr",
+        "change_pct": -27.58
+      },
+      {
+        "slot_id": "id:11HO",
+        "title": "Omo Express Fresh Ultra Beyaz Sıvı Çamaşır Deterjanı 840 Ml",
+        "change_pct": -26.98
+      },
+      {
+        "slot_id": "id:05AX",
+        "title": "Portakal 1 Kg",
+        "change_pct": -25.32
+      },
+      {
+        "slot_id": "id:0KJX",
+        "title": "Kristal Sızma Zeytinyağı Pet 2 Lt",
+        "change_pct": -23.16
+      },
+      {
+        "slot_id": "id:3W82",
+        "title": "Yumurta L Boy 63-72 Gr 15 Adet",
+        "change_pct": -22.02
+      }
+    ],
+    "warnings": []
   }
 ]
