@@ -80,7 +80,9 @@ same-store, same-unit and same-pack fresh observations.
   including day seven, count new 60-day observed highs (more than 1% above
   all prior observed quotes) that never fall below 98% of the new level
   during those seven calendar days. This is a persistence candidate, not proof.
-* Old-level matches can reflect campaigns, normal price cycles or source
+* The end of a discount is a real increase in the consumer's observed price,
+  not inherently an error. This event diagnostic does not remove such rises
+  from the published index. Old-level matches can reflect campaigns, normal price cycles or source
   changes; lack of a match does **not** establish permanent increases.
   Incomplete observation and source errors remain possible. This is a different
   denominator from the monthly weighted ECB proxy and cannot be subtracted from it.
