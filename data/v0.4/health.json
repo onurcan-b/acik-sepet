@@ -16562,27 +16562,157 @@
   },
   {
     "date": "2026-12-25",
-    "rows": 1556,
-    "source_updated_today": 0,
-    "source_within_3_days": 1556,
+    "rows": 1542,
+    "source_updated_today": 1533,
+    "source_within_3_days": 1542,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 2106,
-    "depot_source_updated_today": 0,
+    "depot_observations": 2084,
+    "depot_source_updated_today": 2074,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1143,
-    "auditable_skus": 1556,
+    "single_source_skus": 1137,
+    "auditable_skus": 1542,
     "source_age_days": {
-      "1": 1556
+      "0": 1533,
+      "1": 9
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-24",
-    "matched_slots": 1443,
-    "missing_slots": 2,
-    "new_slots": 113,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "matched_slots": 1414,
+    "missing_slots": 31,
+    "new_slots": 128,
+    "large_price_moves": [
+      {
+        "slot_id": "id:1PP0",
+        "title": "Duru Fresh Sensations Kaktüs Duş Jeli 450 Ml",
+        "change_pct": 99.99
+      },
+      {
+        "slot_id": "id:1Z8B",
+        "title": "Duru Body Scrub Pink Delight Duş Jeli 450 Ml",
+        "change_pct": 99.99
+      },
+      {
+        "slot_id": "id:1ST6",
+        "title": "Palmolive Sensations Feel The Glow Duş Jeli 500 Ml",
+        "change_pct": 55.49
+      },
+      {
+        "slot_id": "id:0FNW",
+        "title": "Ettat Dondurulmuş Dana Kıyma 500 Gr",
+        "change_pct": -54.56
+      },
+      {
+        "slot_id": "id:0KFH",
+        "title": "Sensodyne Hassasiyet & Çürük Karşıtı Diş Macunu 75 Ml",
+        "change_pct": 52.28
+      },
+      {
+        "slot_id": "id:2B29",
+        "title": "Solo Asılabilir Kağıt Havlu 1 Adet (1=7)",
+        "change_pct": -50.01
+      },
+      {
+        "slot_id": "id:06D7",
+        "title": "Pepsi Zero Sugar Kola 1 Lt",
+        "change_pct": 49.44
+      },
+      {
+        "slot_id": "id:1QS8",
+        "title": "Le Petit Marseillais Men Mineraller ve Sedir Ağacı Duş Jeli 400 Ml",
+        "change_pct": 41.42
+      },
+      {
+        "slot_id": "id:1TB2",
+        "title": "Duru Lux Perfumes Orkide Özleri Duş Jeli 450 Ml",
+        "change_pct": 41.42
+      },
+      {
+        "slot_id": "id:0DR6",
+        "title": "Jacobs Cronat Gold Çözünebilir Kahve 100 Gr",
+        "change_pct": 38.11
+      },
+      {
+        "slot_id": "id:21QN",
+        "title": "Koroplast Büyük Boy Çöp Torbası 10 Adet",
+        "change_pct": -30.02
+      },
+      {
+        "slot_id": "id:1WOF",
+        "title": "Macromax Açık Mikrofiber Bez 4 Adet",
+        "change_pct": -30.0
+      },
+      {
+        "slot_id": "id:3WBB",
+        "title": "Macromax Extra Güçlü Çöp Torbası Küçük Boy 30 Adet",
+        "change_pct": -29.99
+      },
+      {
+        "slot_id": "id:1UEY",
+        "title": "Duru Body Scrub Ice Light Duş Jeli 450 Ml",
+        "change_pct": 29.11
+      },
+      {
+        "slot_id": "id:2CFM",
+        "title": "Mr. Oxy Soda & Arap Sabunlu Sıvı Çamaşır Deterjanı 1.48 Lt",
+        "change_pct": 26.5
+      },
+      {
+        "slot_id": "id:17W4",
+        "title": "Koroplast Mandarin Orta Boy Çöp Torbası 15 Adet",
+        "change_pct": -25.94
+      },
+      {
+        "slot_id": "id:02XX",
+        "title": "Karlıtepe Limon Aromalı Maden Suyu 1.2 Lt",
+        "change_pct": 25.25
+      },
+      {
+        "slot_id": "id:1ZWL",
+        "title": "Master Potato Sebzeli Patates Cipsi 160 Gr",
+        "change_pct": -25.22
+      },
+      {
+        "slot_id": "id:1H8T",
+        "title": "Omo Sıvı Çamaşır Deterjanı 1.5 Lt",
+        "change_pct": 25.13
+      },
+      {
+        "slot_id": "id:20TK",
+        "title": "Bee'o Yayla Çiçek Balı Ham Bal 300 Gr",
+        "change_pct": -25.0
+      },
+      {
+        "slot_id": "id:02UC",
+        "title": "Palmolive Body Butter Böğürtlen Duş Jeli 500 Ml",
+        "change_pct": 24.69
+      },
+      {
+        "slot_id": "id:20AY",
+        "title": "Palmolive Aroma Sensations So Firm Duş Jeli 500 Ml",
+        "change_pct": 24.69
+      },
+      {
+        "slot_id": "id:1J0K",
+        "title": "Ruffles Orijinal Peynirli Soğan Ketçap Patates Cipsi 125 Gr",
+        "change_pct": -21.33
+      },
+      {
+        "slot_id": "id:1R2Q",
+        "title": "Tikveşli %18 Yağlı Krema 200 Ml",
+        "change_pct": 21.3
+      },
+      {
+        "slot_id": "id:0K3T",
+        "title": "Bili Bili Yumurta 53-62 Gr 30 Adet",
+        "change_pct": -21.16
+      },
+      {
+        "slot_id": "id:00Z1",
+        "title": "Simbat Party Çiğ Karışık Kuruyemiş 200 Gr",
+        "change_pct": -20.51
+      }
+    ],
+    "warnings": []
   }
 ]
