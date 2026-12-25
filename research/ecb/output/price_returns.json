@@ -1,0 +1,263 @@
+{
+  "as_of": "2026-12-25",
+  "window_start": "2026-11-26",
+  "all_events": 888,
+  "eligible_events": 513,
+  "insufficient_history_events": 375,
+  "return_counts": {
+    "7": 104,
+    "30": 297,
+    "60": 307
+  },
+  "return_shares_pct": {
+    "7": 20.273,
+    "30": 57.895,
+    "60": 59.844
+  },
+  "not_returned_60d": 206,
+  "mature_events": 359,
+  "sustained_new_high_7d": 108,
+  "daily": [
+    {
+      "date": "2026-11-26",
+      "all_events": 7,
+      "eligible_events": 4,
+      "return_7d": 0,
+      "return_30d": 2,
+      "return_60d": 2
+    },
+    {
+      "date": "2026-11-27",
+      "all_events": 23,
+      "eligible_events": 15,
+      "return_7d": 0,
+      "return_30d": 8,
+      "return_60d": 9
+    },
+    {
+      "date": "2026-11-28",
+      "all_events": 23,
+      "eligible_events": 14,
+      "return_7d": 2,
+      "return_30d": 13,
+      "return_60d": 13
+    },
+    {
+      "date": "2026-11-29",
+      "all_events": 1,
+      "eligible_events": 0,
+      "return_7d": 0,
+      "return_30d": 0,
+      "return_60d": 0
+    },
+    {
+      "date": "2026-11-30",
+      "all_events": 14,
+      "eligible_events": 5,
+      "return_7d": 5,
+      "return_30d": 5,
+      "return_60d": 5
+    },
+    {
+      "date": "2026-12-01",
+      "all_events": 75,
+      "eligible_events": 31,
+      "return_7d": 6,
+      "return_30d": 22,
+      "return_60d": 23
+    },
+    {
+      "date": "2026-12-02",
+      "all_events": 79,
+      "eligible_events": 64,
+      "return_7d": 14,
+      "return_30d": 42,
+      "return_60d": 42
+    },
+    {
+      "date": "2026-12-03",
+      "all_events": 86,
+      "eligible_events": 50,
+      "return_7d": 2,
+      "return_30d": 34,
+      "return_60d": 36
+    },
+    {
+      "date": "2026-12-04",
+      "all_events": 35,
+      "eligible_events": 29,
+      "return_7d": 0,
+      "return_30d": 9,
+      "return_60d": 10
+    },
+    {
+      "date": "2026-12-05",
+      "all_events": 12,
+      "eligible_events": 10,
+      "return_7d": 0,
+      "return_30d": 4,
+      "return_60d": 5
+    },
+    {
+      "date": "2026-12-06",
+      "all_events": 2,
+      "eligible_events": 1,
+      "return_7d": 0,
+      "return_30d": 1,
+      "return_60d": 1
+    },
+    {
+      "date": "2026-12-07",
+      "all_events": 41,
+      "eligible_events": 22,
+      "return_7d": 8,
+      "return_30d": 9,
+      "return_60d": 9
+    },
+    {
+      "date": "2026-12-08",
+      "all_events": 46,
+      "eligible_events": 36,
+      "return_7d": 11,
+      "return_30d": 11,
+      "return_60d": 12
+    },
+    {
+      "date": "2026-12-09",
+      "all_events": 29,
+      "eligible_events": 15,
+      "return_7d": 1,
+      "return_30d": 1,
+      "return_60d": 1
+    },
+    {
+      "date": "2026-12-10",
+      "all_events": 26,
+      "eligible_events": 21,
+      "return_7d": 19,
+      "return_30d": 21,
+      "return_60d": 21
+    },
+    {
+      "date": "2026-12-11",
+      "all_events": 20,
+      "eligible_events": 16,
+      "return_7d": 0,
+      "return_30d": 7,
+      "return_60d": 7
+    },
+    {
+      "date": "2026-12-12",
+      "all_events": 9,
+      "eligible_events": 7,
+      "return_7d": 1,
+      "return_30d": 5,
+      "return_60d": 5
+    },
+    {
+      "date": "2026-12-13",
+      "all_events": 1,
+      "eligible_events": 1,
+      "return_7d": 1,
+      "return_30d": 1,
+      "return_60d": 1
+    },
+    {
+      "date": "2026-12-14",
+      "all_events": 12,
+      "eligible_events": 4,
+      "return_7d": 1,
+      "return_30d": 1,
+      "return_60d": 1
+    },
+    {
+      "date": "2026-12-15",
+      "all_events": 45,
+      "eligible_events": 29,
+      "return_7d": 14,
+      "return_30d": 15,
+      "return_60d": 15
+    },
+    {
+      "date": "2026-12-16",
+      "all_events": 15,
+      "eligible_events": 7,
+      "return_7d": 0,
+      "return_30d": 0,
+      "return_60d": 1
+    },
+    {
+      "date": "2026-12-17",
+      "all_events": 39,
+      "eligible_events": 13,
+      "return_7d": 0,
+      "return_30d": 9,
+      "return_60d": 9
+    },
+    {
+      "date": "2026-12-18",
+      "all_events": 68,
+      "eligible_events": 38,
+      "return_7d": 0,
+      "return_30d": 16,
+      "return_60d": 16
+    },
+    {
+      "date": "2026-12-19",
+      "all_events": 28,
+      "eligible_events": 17,
+      "return_7d": 0,
+      "return_30d": 12,
+      "return_60d": 13
+    },
+    {
+      "date": "2026-12-20",
+      "all_events": 1,
+      "eligible_events": 1,
+      "return_7d": 1,
+      "return_30d": 1,
+      "return_60d": 1
+    },
+    {
+      "date": "2026-12-21",
+      "all_events": 17,
+      "eligible_events": 7,
+      "return_7d": 3,
+      "return_30d": 7,
+      "return_60d": 7
+    },
+    {
+      "date": "2026-12-22",
+      "all_events": 94,
+      "eligible_events": 41,
+      "return_7d": 15,
+      "return_30d": 33,
+      "return_60d": 33
+    },
+    {
+      "date": "2026-12-23",
+      "all_events": 16,
+      "eligible_events": 6,
+      "return_7d": 0,
+      "return_30d": 2,
+      "return_60d": 2
+    },
+    {
+      "date": "2026-12-24",
+      "all_events": 1,
+      "eligible_events": 0,
+      "return_7d": 0,
+      "return_30d": 0,
+      "return_60d": 0
+    },
+    {
+      "date": "2026-12-25",
+      "all_events": 23,
+      "eligible_events": 9,
+      "return_7d": 0,
+      "return_30d": 6,
+      "return_60d": 7
+    }
+  ],
+  "note": "Unweighted event counts, not a CPI or confirmed promotions. A non-match does not establish a permanent price increase."
+}
