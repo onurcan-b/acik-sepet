@@ -16717,27 +16717,166 @@
   },
   {
     "date": "2026-12-26",
-    "rows": 1550,
-    "source_updated_today": 0,
-    "source_within_3_days": 1550,
+    "rows": 1557,
+    "source_updated_today": 1557,
+    "source_within_3_days": 1557,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 2096,
-    "depot_source_updated_today": 0,
+    "depot_observations": 2110,
+    "depot_source_updated_today": 2110,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1141,
-    "auditable_skus": 1550,
+    "single_source_skus": 1143,
+    "auditable_skus": 1557,
     "source_age_days": {
-      "1": 1550
+      "0": 1557
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-25",
-    "matched_slots": 1540,
-    "missing_slots": 2,
-    "new_slots": 10,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "matched_slots": 1532,
+    "missing_slots": 10,
+    "new_slots": 25,
+    "large_price_moves": [
+      {
+        "slot_id": "id:1ODU",
+        "title": "Head & Shoulders Şampuan 330 Ml",
+        "change_pct": -50.2
+      },
+      {
+        "slot_id": "id:1UHP",
+        "title": "Rexona Kadın Deodorant 150 Ml",
+        "change_pct": -50.17
+      },
+      {
+        "slot_id": "id:1ISZ",
+        "title": "Emotion Ocean Fresh Deodorant 150 Ml",
+        "change_pct": -49.39
+      },
+      {
+        "slot_id": "id:1SVD",
+        "title": "Blade Green Dream Deodorant 150 Ml",
+        "change_pct": -49.39
+      },
+      {
+        "slot_id": "id:1NF1",
+        "title": "Nivea Kadın Deodorant Çeşitleri 150 Ml",
+        "change_pct": -48.62
+      },
+      {
+        "slot_id": "id:1WLN",
+        "title": "Daily Perfection Şampuan 425 Ml",
+        "change_pct": -44.41
+      },
+      {
+        "slot_id": "id:00IR",
+        "title": "Colgate Max White Fresh Diş Fırçası 1 Adet",
+        "change_pct": 43.48
+      },
+      {
+        "slot_id": "id:1O1F",
+        "title": "Colgate Diş Macunu 50 Ml",
+        "change_pct": 43.48
+      },
+      {
+        "slot_id": "id:1H9B",
+        "title": "Pantene Kepek Karşıtı Şampuan 400 Ml",
+        "change_pct": -42.28
+      },
+      {
+        "slot_id": "id:0VX2",
+        "title": "Sana Paket Margarin 250 Gr",
+        "change_pct": 41.42
+      },
+      {
+        "slot_id": "id:1TYR",
+        "title": "Head & Shoulders Dökülme Karşıtı Şampuan 330 Ml",
+        "change_pct": -39.96
+      },
+      {
+        "slot_id": "id:059W",
+        "title": "Işıl Doğal Katı Sabun 4x200 Gr",
+        "change_pct": 37.97
+      },
+      {
+        "slot_id": "id:2B28",
+        "title": "Solo Ultra Tuvalet Kağıdı 40 Adet",
+        "change_pct": 33.56
+      },
+      {
+        "slot_id": "id:21DO",
+        "title": "Axe Erkek Deodorant 150 Ml",
+        "change_pct": -29.4
+      },
+      {
+        "slot_id": "id:1NAZ",
+        "title": "Blendax Şampuan 500 Ml",
+        "change_pct": -29.29
+      },
+      {
+        "slot_id": "id:0R82",
+        "title": "Sole Ayçiçek Yağı 1 Lt",
+        "change_pct": 26.26
+      },
+      {
+        "slot_id": "id:0TN2",
+        "title": "Nescafé Mocha Çikolatalı Köpüklü Kahve Karışımı 17 Gr",
+        "change_pct": 25.99
+      },
+      {
+        "slot_id": "id:01PZ",
+        "title": "Domestos Çamaşır Suyu 1.25 Lt",
+        "change_pct": -25.75
+      },
+      {
+        "slot_id": "id:1R6R",
+        "title": "Sarson's Malt Sirkesi 250 Ml",
+        "change_pct": -25.08
+      },
+      {
+        "slot_id": "id:00FB",
+        "title": "Pantene Güç Ve Parlaklık Şampuan 400 Ml",
+        "change_pct": -24.02
+      },
+      {
+        "slot_id": "id:1F0F",
+        "title": "Pantene Onarım Ve Koruma Şampuan 400 Ml",
+        "change_pct": -24.02
+      },
+      {
+        "slot_id": "id:1NZ2",
+        "title": "Pantene Dökülme Karşıtı Şampuan 400 Ml",
+        "change_pct": -24.02
+      },
+      {
+        "slot_id": "id:1LBX",
+        "title": "Clear Men Cool Sport Mentol Şampuan 350 Ml",
+        "change_pct": -22.51
+      },
+      {
+        "slot_id": "id:1Y7J",
+        "title": "Clear Men Legend CR7 Kepeğe Karşı Etkili Şampuan 350 Ml",
+        "change_pct": -22.51
+      },
+      {
+        "slot_id": "id:1SLD",
+        "title": "Colgate Max White Diş Macunu 75 Ml",
+        "change_pct": 21.36
+      },
+      {
+        "slot_id": "id:0XRZ",
+        "title": "Eti Lifalif İnce Öğütülmüş Yulaf Ezmesi 350 Gr",
+        "change_pct": -20.5
+      },
+      {
+        "slot_id": "id:1QE9",
+        "title": "Nestlé Nesquik Mısır Gevreği 1 Kg",
+        "change_pct": 20.13
+      },
+      {
+        "slot_id": "id:2244",
+        "title": "Fairy Sıvı Bulaşık Deterjanı Limon 650 Ml",
+        "change_pct": -20.1
+      }
+    ],
+    "warnings": []
   }
 ]
