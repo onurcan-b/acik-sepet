@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-25",
-  "checked_at": "2026-12-25T22:31:06.183185+03:00",
-  "status": "published_with_retained_types",
+  "date": "2026-12-26",
+  "checked_at": "2026-12-26T04:25:47.264399+03:00",
+  "status": "published",
   "errors": [],
-  "source_updated_today": 1533,
-  "observed_skus": 1540,
+  "source_updated_today": 0,
+  "observed_skus": 1550,
   "recovered_types": [],
   "recovery": [],
   "observed_by_type": {
     "bread_white": 2,
-    "bread_toast": 7,
+    "bread_toast": 8,
     "bread_wholewheat": 5,
     "flour_wheat": 21,
     "rice": 19,
@@ -21,7 +21,7 @@
     "breakfast_cereal": 19,
     "semolina": 9,
     "beef_mince": 8,
-    "beef_cubes": 6,
+    "beef_cubes": 7,
     "chicken_breast": 0,
     "chicken_thigh": 1,
     "whole_chicken": 11,
@@ -34,7 +34,7 @@
     "sardine": 0,
     "smoked_salmon": 4,
     "salmon": 4,
-    "frozen_fish": 7,
+    "frozen_fish": 9,
     "fish_fingers": 0,
     "milk": 15,
     "milk_lactosefree": 12,
@@ -50,7 +50,7 @@
     "eggs": 20,
     "cream": 17,
     "sunflower_oil": 21,
-    "olive_oil": 17,
+    "olive_oil": 22,
     "butter": 18,
     "margarine": 22,
     "corn_oil": 1,
@@ -112,7 +112,7 @@
     "filter_coffee": 19,
     "cola": 20,
     "fruit_juice": 0,
-    "iced_tea": 18,
+    "iced_tea": 19,
     "mineral_water": 19,
     "water": 22,
     "energy_drink": 20,
@@ -138,26 +138,5 @@
     "paper_towel": 16,
     "wet_wipes": 7,
     "tissues": 10
-  },
-  "retained_same_day_types": [
-    {
-      "type_id": "bread_toast",
-      "label": "Tost ekmeği",
-      "reason": "Same-day coverage regression for bread_toast: 9 -> 7",
-      "new_observed_skus": 7,
-      "retained_skus": 9,
-      "collected_at": [
-        "2026-12-25T04:24:28.857220+03:00",
-        "2026-12-25T04:24:28.857233+03:00",
-        "2026-12-25T04:24:28.857235+03:00",
-        "2026-12-25T04:24:28.857236+03:00",
-        "2026-12-25T04:24:28.857238+03:00",
-        "2026-12-25T04:24:28.857239+03:00",
-        "2026-12-25T04:24:28.857241+03:00",
-        "2026-12-25T04:24:28.857242+03:00",
-        "2026-12-25T04:24:28.857243+03:00"
-      ]
-    }
-  ],
-  "published_skus": 1542
+  }
 }
