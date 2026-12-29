@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-28",
-  "checked_at": "2026-12-28T17:36:37.106924+03:00",
-  "status": "published_with_retained_types",
+  "date": "2026-12-29",
+  "checked_at": "2026-12-29T06:54:22.959144+03:00",
+  "status": "published",
   "errors": [],
-  "source_updated_today": 1566,
-  "observed_skus": 1573,
+  "source_updated_today": 0,
+  "observed_skus": 1594,
   "recovered_types": [],
   "recovery": [],
   "observed_by_type": {
@@ -22,7 +22,7 @@
     "semolina": 9,
     "beef_mince": 6,
     "beef_cubes": 7,
-    "chicken_breast": 0,
+    "chicken_breast": 1,
     "chicken_thigh": 1,
     "whole_chicken": 11,
     "turkey": 1,
@@ -39,7 +39,7 @@
     "milk": 15,
     "milk_lactosefree": 11,
     "yogurt": 12,
-    "strained_yogurt": 8,
+    "strained_yogurt": 11,
     "ayran": 22,
     "kefir": 16,
     "white_cheese": 16,
@@ -85,8 +85,8 @@
     "mushroom": 5,
     "green_beans": 0,
     "sugar": 19,
-    "honey": 10,
-    "jam": 19,
+    "honey": 13,
+    "jam": 24,
     "chocolate": 19,
     "biscuits": 13,
     "wafer": 9,
@@ -97,7 +97,7 @@
     "spread": 20,
     "candy": 8,
     "tomato_paste": 18,
-    "lentils": 19,
+    "lentils": 24,
     "beans": 19,
     "chickpeas": 23,
     "canned_veg": 6,
@@ -125,7 +125,7 @@
     "bleach": 17,
     "surface_cleaner": 23,
     "garbage_bags": 23,
-    "sponge": 12,
+    "sponge": 16,
     "cleaning_cloth": 9,
     "shampoo": 22,
     "shower_gel": 22,
@@ -138,37 +138,5 @@
     "paper_towel": 16,
     "wet_wipes": 8,
     "tissues": 10
-  },
-  "retained_same_day_types": [
-    {
-      "type_id": "beef_mince",
-      "label": "Dana kıyma",
-      "reason": "Same-day coverage regression for beef_mince: 8 -> 6",
-      "new_observed_skus": 6,
-      "retained_skus": 8,
-      "collected_at": [
-        "2026-12-28T04:17:26.306637+03:00",
-        "2026-12-28T04:17:26.306652+03:00",
-        "2026-12-28T04:17:26.306655+03:00",
-        "2026-12-28T04:17:26.306657+03:00",
-        "2026-12-28T04:17:26.306660+03:00",
-        "2026-12-28T04:17:26.306662+03:00",
-        "2026-12-28T04:17:26.306664+03:00",
-        "2026-12-28T04:17:26.306666+03:00"
-      ]
-    },
-    {
-      "type_id": "eggplant",
-      "label": "Patlıcan",
-      "reason": "Same-day coverage regression for eggplant: 3 -> 1",
-      "new_observed_skus": 1,
-      "retained_skus": 3,
-      "collected_at": [
-        "2026-12-28T04:19:48.856978+03:00",
-        "2026-12-28T04:19:48.856991+03:00",
-        "2026-12-28T04:19:48.856994+03:00"
-      ]
-    }
-  ],
-  "published_skus": 1577
+  }
 }
