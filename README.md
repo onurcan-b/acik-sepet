@@ -1,5 +1,7 @@
 # Açık Sepet
 
+**[GitHub Pages’te Açık Sepet’i aç](https://onurcan-b.github.io/acik-sepet/)**
+
 Türkiye'de market ürünlerinin günlük fiyat hareketini izleyen açık, deneysel gösterge.
 
 <!-- STATUS_START -->
