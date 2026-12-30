@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-29",
-  "checked_at": "2026-12-29T16:47:14.562356+03:00",
+  "date": "2026-12-30",
+  "checked_at": "2026-12-30T05:04:26.673597+03:00",
   "status": "published",
   "errors": [],
-  "source_updated_today": 1583,
-  "observed_skus": 1583,
+  "source_updated_today": 0,
+  "observed_skus": 1584,
   "recovered_types": [],
   "recovery": [],
   "observed_by_type": {
-    "bread_white": 1,
+    "bread_white": 2,
     "bread_toast": 8,
     "bread_wholewheat": 5,
     "flour_wheat": 21,
@@ -138,7 +138,5 @@
     "paper_towel": 16,
     "wet_wipes": 8,
     "tissues": 10
-  },
-  "retained_same_day_types": [],
-  "published_skus": 1583
+  }
 }
