@@ -17139,27 +17139,57 @@
   },
   {
     "date": "2026-12-31",
-    "rows": 1597,
-    "source_updated_today": 0,
-    "source_within_3_days": 1597,
+    "rows": 1582,
+    "source_updated_today": 1566,
+    "source_within_3_days": 1582,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 2127,
-    "depot_source_updated_today": 0,
+    "depot_observations": 2101,
+    "depot_source_updated_today": 2081,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1196,
-    "auditable_skus": 1597,
+    "single_source_skus": 1188,
+    "auditable_skus": 1582,
     "source_age_days": {
-      "1": 1597
+      "0": 1566,
+      "1": 16
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-30",
-    "matched_slots": 1585,
-    "missing_slots": 2,
-    "new_slots": 12,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "matched_slots": 1562,
+    "missing_slots": 25,
+    "new_slots": 20,
+    "large_price_moves": [
+      {
+        "slot_id": "id:1V49",
+        "title": "Dove Hindistan Cevizi Yağı Ve Badem Sütü Özlü Sıvı Sabun 450 Ml",
+        "change_pct": 66.64
+      },
+      {
+        "slot_id": "id:1W9H",
+        "title": "Fairy Platinum Fresh Bulaşık Makinesi Tableti 30 Adet 447 Gr",
+        "change_pct": 60.01
+      },
+      {
+        "slot_id": "id:1W72",
+        "title": "Becel Zeytinyağlı Kase Margarin 250 Gr",
+        "change_pct": 48.94
+      },
+      {
+        "slot_id": "id:1L5V",
+        "title": "Jacobs Selection Filtre Kahve 250 Gr",
+        "change_pct": 43.3
+      },
+      {
+        "slot_id": "id:11HO",
+        "title": "Omo Express Fresh Ultra Beyaz Sıvı Çamaşır Deterjanı 840 Ml",
+        "change_pct": 36.94
+      },
+      {
+        "slot_id": "id:0K45",
+        "title": "Mare Ekstra Kağıt Havlu 6 Adet",
+        "change_pct": -33.35
+      }
+    ],
+    "warnings": []
   }
 ]
