@@ -1,10 +1,10 @@
 # Açık Sepet · ECB repricing experiment
 
-**Latest: 2026-12-30 (provisional month-to-date)** · 1218 comparable store-SKU quotes · 100.0% basket-weight coverage.
+**Latest: 2026-12-31 (provisional month-to-date)** · 1205 comparable store-SKU quotes · 100.0% basket-weight coverage.
 
-**Increased:** 31.38% · **Decreased:** 16.53% · **Unchanged:** 52.09%.
+**Increased:** 31.91% · **Decreased:** 16.10% · **Unchanged:** 51.99%.
 
-**Food-only increase frequency:** 32.82% · decrease frequency: 16.27%.
+**Food-only increase frequency:** 33.41% · decrease frequency: 15.78%.
 
 **Food breadth (categories with ≥10% increasing):** 82.0% of configured food weight.
 
@@ -12,25 +12,25 @@
 
 ![Food breadth over time](breadth.svg)
 
-**Quality warning:** 231 / 1217 raw matched quotations (19.0%) changed by ≥20%; 0 almost doubled. Promotions and other outliers remain under investigation.
+**Quality warning:** 223 / 1203 raw matched quotations (18.5%) changed by ≥20%; 0 almost doubled. Promotions and other outliers remain under investigation.
 
-**All-basket matched previous-month same-day change:** +6.40 pp (versus 2026-11-30).
+**All-basket matched previous-month same-day change:** +6.93 pp (versus 2026-11-30).
 
 
 | Category | Quotes | Increases | Decreases | Avg rise | Avg fall |
 |---|---:|---:|---:|---:|---:|
-| Ekmek, tahıllar ve makarna | 126 | 30.2% | 16.7% | +16.90% | -18.53% |
-| Et ve et ürünleri | 68 | 19.1% | 10.3% | +19.66% | -19.27% |
-| Balık ve deniz ürünleri | 24 | 20.8% | 20.8% | +15.51% | -23.22% |
-| Süt ürünleri ve yumurta | 167 | 51.5% | 13.2% | +11.89% | -14.82% |
-| Yağlar | 79 | 27.8% | 29.1% | +18.87% | -18.90% |
-| Meyve | 34 | 8.8% | 35.3% | +19.27% | -18.59% |
-| Sebze | 44 | 84.1% | 2.3% | +30.34% | -5.56% |
-| Şeker, tatlı ve atıştırmalık | 158 | 8.9% | 19.0% | +30.80% | -25.99% |
-| Diğer gıda | 150 | 18.0% | 25.3% | +15.63% | -22.31% |
-| Alkolsüz içecekler | 122 | 20.5% | 11.5% | +15.50% | -19.72% |
+| Ekmek, tahıllar ve makarna | 127 | 29.9% | 16.5% | +16.90% | -18.53% |
+| Et ve et ürünleri | 67 | 19.4% | 10.4% | +19.66% | -19.27% |
+| Balık ve deniz ürünleri | 25 | 20.0% | 20.0% | +15.51% | -23.22% |
+| Süt ürünleri ve yumurta | 164 | 52.4% | 12.8% | +11.86% | -14.96% |
+| Yağlar | 79 | 32.9% | 24.1% | +16.75% | -17.18% |
+| Meyve | 33 | 9.1% | 36.4% | +19.27% | -18.32% |
+| Sebze | 44 | 84.1% | 2.3% | +30.88% | -5.56% |
+| Şeker, tatlı ve atıştırmalık | 156 | 9.0% | 18.6% | +30.80% | -26.38% |
+| Diğer gıda | 145 | 18.6% | 25.5% | +15.63% | -22.18% |
+| Alkolsüz içecekler | 120 | 21.7% | 9.2% | +15.01% | -17.75% |
 | Ev temizlik sarf malzemeleri | 92 | 23.9% | 15.2% | +31.74% | -22.45% |
-| Kişisel bakım ve kağıt ürünleri | 154 | 12.3% | 24.7% | +28.30% | -28.59% |
+| Kişisel bakım ve kağıt ürünleri | 153 | 12.4% | 24.8% | +28.30% | -28.59% |
 
 Method: matched product **and** store, normalized price, same pack size;
 fresh source (≤1 day), previous month-end price within seven days,
@@ -43,10 +43,10 @@ This is not official inflation or the ECB Daily Price Dataset.
 
 ## Price-return sensitivity (separate event diagnostic)
 
-2026-12-01–2026-12-30: 509 of 877 large increases have sufficient 60-day history.
+2026-12-02–2026-12-31: 484 of 815 large increases have sufficient 60-day history.
 
-- Within 7 days: 111 earlier-price returns.
-- Within 30 days: 293 earlier-price returns.
-- Within 60 days: 302 earlier-price returns.
+- Within 7 days: 105 earlier-price returns.
+- Within 30 days: 276 earlier-price returns.
+- Within 60 days: 284 earlier-price returns.
 
 See [event diagnostic](price_returns.json) and [methods](../README.md). Matches are not proven promotions; nonmatches are not proven permanent increases.
