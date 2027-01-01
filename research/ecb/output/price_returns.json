@@ -1,31 +1,23 @@
 {
-  "as_of": "2026-12-31",
-  "window_start": "2026-12-02",
-  "all_events": 815,
-  "eligible_events": 484,
-  "insufficient_history_events": 331,
+  "as_of": "2027-01-01",
+  "window_start": "2026-12-03",
+  "all_events": 801,
+  "eligible_events": 463,
+  "insufficient_history_events": 338,
   "return_counts": {
-    "7": 105,
-    "30": 276,
+    "7": 94,
+    "30": 267,
     "60": 284
   },
   "return_shares_pct": {
-    "7": 21.694,
-    "30": 57.025,
-    "60": 58.678
+    "7": 20.302,
+    "30": 57.667,
+    "60": 61.339
   },
-  "not_returned_60d": 200,
-  "mature_events": 364,
-  "sustained_new_high_7d": 111,
+  "not_returned_60d": 179,
+  "mature_events": 318,
+  "sustained_new_high_7d": 101,
   "daily": [
-    {
-      "date": "2026-12-02",
-      "all_events": 79,
-      "eligible_events": 64,
-      "return_7d": 14,
-      "return_30d": 42,
-      "return_60d": 42
-    },
     {
       "date": "2026-12-03",
       "all_events": 86,
@@ -249,6 +241,14 @@
       "return_7d": 0,
       "return_30d": 5,
       "return_60d": 5
+    },
+    {
+      "date": "2027-01-01",
+      "all_events": 65,
+      "eligible_events": 43,
+      "return_7d": 3,
+      "return_30d": 33,
+      "return_60d": 42
     }
   ],
   "note": "Unweighted event counts, not a CPI or confirmed promotions. A non-match does not establish a permanent price increase."
