@@ -17194,27 +17194,197 @@
   },
   {
     "date": "2027-01-01",
-    "rows": 1588,
-    "source_updated_today": 0,
-    "source_within_3_days": 1588,
+    "rows": 1579,
+    "source_updated_today": 1559,
+    "source_within_3_days": 1579,
     "source_date_unknown": 0,
     "source_date_future": 0,
-    "depot_observations": 2115,
-    "depot_source_updated_today": 0,
+    "depot_observations": 2107,
+    "depot_source_updated_today": 2085,
     "depot_source_date_unknown": 0,
-    "single_source_skus": 1186,
-    "auditable_skus": 1588,
+    "single_source_skus": 1175,
+    "auditable_skus": 1579,
     "source_age_days": {
-      "1": 1588
+      "0": 1559,
+      "1": 20
     },
     "freshness_basis": "Her SKU'nun kullanılan depotları arasındaki en yeni kaynak tarihi; tüm depotların güncelliğini kanıtlamaz.",
     "previous_date": "2026-12-31",
-    "matched_slots": 1577,
-    "missing_slots": 5,
-    "new_slots": 11,
-    "large_price_moves": [],
-    "warnings": [
-      "Gözlemlerin çoğunda kaynak güncelleme tarihi bugünden eski veya bilinmiyor."
-    ]
+    "matched_slots": 1553,
+    "missing_slots": 29,
+    "new_slots": 26,
+    "large_price_moves": [
+      {
+        "slot_id": "id:20O6",
+        "title": "Signal Ergonomik Diş Fırçası 2 Adet",
+        "change_pct": 105.61
+      },
+      {
+        "slot_id": "id:11TH",
+        "title": "Signal Nazik Diş Eti Bakımı Diş Fırçası 2 Adet",
+        "change_pct": 100.04
+      },
+      {
+        "slot_id": "id:04OE",
+        "title": "Master Potato Original Patates Cipsi 160 Gr",
+        "change_pct": 78.83
+      },
+      {
+        "slot_id": "id:1C4H",
+        "title": "Master Potato Sirkeli Cips 160 Gr",
+        "change_pct": 78.83
+      },
+      {
+        "slot_id": "id:0ZEQ",
+        "title": "Oral-B Pro-3DW Çay & Kahve İçenler İçin Diş Macunu 75 Ml",
+        "change_pct": 71.45
+      },
+      {
+        "slot_id": "id:1U3E",
+        "title": "Yayla Onlife İnce Öğütülmüş Yulaf Ezmesi 350 Gr",
+        "change_pct": 66.64
+      },
+      {
+        "slot_id": "id:01EP",
+        "title": "Ülker Gurme Kaymaklı Tereyağlı Kase Margarin 500 Gr",
+        "change_pct": 52.0
+      },
+      {
+        "slot_id": "id:204V",
+        "title": "Uni Baby Aktif Sıvı Çamaşır Deterjanı 1.5 Lt",
+        "change_pct": 50.01
+      },
+      {
+        "slot_id": "id:21QN",
+        "title": "Koroplast Büyük Boy Çöp Torbası 10 Adet",
+        "change_pct": 42.89
+      },
+      {
+        "slot_id": "id:0INV",
+        "title": "Signal Performans Siyah Orta Diş Fırçası 2 Adet",
+        "change_pct": 41.69
+      },
+      {
+        "slot_id": "id:0ZB4",
+        "title": "Oral-B Pro-Expert Advanced Derin Temizlik Diş Fırçası Orta 2'li",
+        "change_pct": 41.43
+      },
+      {
+        "slot_id": "id:1R0P",
+        "title": "Signal White Now Diş Macunu Lekesiz Beyazlık 75 Ml",
+        "change_pct": 41.43
+      },
+      {
+        "slot_id": "id:1IYP",
+        "title": "Master Potato Original Patates Cipsi 160 Gr",
+        "change_pct": 37.11
+      },
+      {
+        "slot_id": "id:0NYI",
+        "title": "Karışık Kuruyemiş Extra 400 Gr",
+        "change_pct": 36.37
+      },
+      {
+        "slot_id": "id:1ON5",
+        "title": "Filiz Burgu Makarna 500 Gr",
+        "change_pct": 36.13
+      },
+      {
+        "slot_id": "id:17W4",
+        "title": "Koroplast Mandarin Orta Boy Çöp Torbası 15 Adet",
+        "change_pct": 35.02
+      },
+      {
+        "slot_id": "id:2JMQ",
+        "title": "Master Potato Acılı Baharatlı Cips 160 Gr",
+        "change_pct": 33.73
+      },
+      {
+        "slot_id": "id:07G3",
+        "title": "Piliç Salam 1 Kg",
+        "change_pct": 33.71
+      },
+      {
+        "slot_id": "id:0D47",
+        "title": "Nuh'un Ankara Vitaminli Arpa Şehriye 500 Gr",
+        "change_pct": 32.77
+      },
+      {
+        "slot_id": "id:20JV",
+        "title": "Colgate Total Black Whitening Restore Diş Fırçası 2'li",
+        "change_pct": 31.91
+      },
+      {
+        "slot_id": "id:1PMO",
+        "title": "Colgate Optik Beyaz Diş Macunu 75 Ml",
+        "change_pct": 29.62
+      },
+      {
+        "slot_id": "id:1J0K",
+        "title": "Ruffles Orijinal Peynirli Soğan Ketçap Patates Cipsi 125 Gr",
+        "change_pct": 27.12
+      },
+      {
+        "slot_id": "id:0K3T",
+        "title": "Bili Bili Yumurta 53-62 Gr 30 Adet",
+        "change_pct": 26.85
+      },
+      {
+        "slot_id": "id:1O1J",
+        "title": "Yumoş Extra Çamaşır Yumuşatıcısı 1.44 Lt",
+        "change_pct": -26.76
+      },
+      {
+        "slot_id": "id:056A",
+        "title": "Taze Bütün Poşet Piliç 1 Kg",
+        "change_pct": 26.09
+      },
+      {
+        "slot_id": "id:00Z1",
+        "title": "Simbat Party Çiğ Karışık Kuruyemiş 200 Gr",
+        "change_pct": 25.81
+      },
+      {
+        "slot_id": "id:1YKR",
+        "title": "Avokado 1 Adet",
+        "change_pct": 25.64
+      },
+      {
+        "slot_id": "id:1Y7O",
+        "title": "Colgate Mikro İnce Siyah Diş Fırçası 2 Adet",
+        "change_pct": 25.5
+      },
+      {
+        "slot_id": "id:20PV",
+        "title": "Fibril Sedir Ağacı Islak Mendil 90 Adet",
+        "change_pct": 25.03
+      },
+      {
+        "slot_id": "id:011I",
+        "title": "Saban Yeşil Mercimek 1 Kg",
+        "change_pct": 25.0
+      },
+      {
+        "slot_id": "id:0T09",
+        "title": "Eti Hoşbeş Çilekli Gofret 142 Gr",
+        "change_pct": 21.83
+      },
+      {
+        "slot_id": "id:0BCZ",
+        "title": "Master Potato Cheddar Peynir Soslu Cips 160 Gr",
+        "change_pct": 21.38
+      },
+      {
+        "slot_id": "id:2CFM",
+        "title": "Mr. Oxy Soda & Arap Sabunlu Sıvı Çamaşır Deterjanı 1.48 Lt",
+        "change_pct": -20.95
+      },
+      {
+        "slot_id": "id:1Q4D",
+        "title": "Pasta Veneta Spagetti Makarna 500 Gr",
+        "change_pct": 20.93
+      }
+    ],
+    "warnings": []
   }
 ]

@@ -15339,65 +15339,65 @@ date,type_id,label,group,index,coverage,skus,baseline_skus,baseline_date
 2026-12-31,paper_towel,Kağıt havlu,personal_paper,98.1901,1.0,17,20,2026-09-05
 2026-12-31,wet_wipes,Islak mendil,personal_paper,107.3293,1.0,8,8,2026-09-05
 2026-12-31,tissues,Kağıt mendil,personal_paper,95.0869,1.0,10,11,2026-09-05
-2027-01-01,bread_white,Beyaz ekmek,bread_cereals,,0.2857,2,6,2026-09-05
+2027-01-01,bread_white,Beyaz ekmek,bread_cereals,,0.1429,1,6,2026-09-05
 2027-01-01,bread_toast,Tost ekmeği,bread_cereals,110.1293,0.7778,7,9,2026-09-07
 2027-01-01,bread_wholewheat,Tam buğday ekmeği,bread_cereals,116.4815,1.0,5,6,2026-09-05
 2027-01-01,flour_wheat,Buğday unu,bread_cereals,118.3339,1.0,21,22,2026-09-07
 2027-01-01,rice,Pirinç,bread_cereals,114.5362,1.0,20,21,2026-09-05
 2027-01-01,bulgur,Bulgur,bread_cereals,105.7543,1.0,20,23,2026-09-05
-2027-01-01,pasta_spaghetti,Spagetti makarna,bread_cereals,110.7057,1.0,10,10,2026-09-05
-2027-01-01,pasta_other,Diğer makarna,bread_cereals,106.3725,1.0,19,24,2026-09-05
-2027-01-01,vermicelli,Şehriye,bread_cereals,108.4091,1.0,16,18,2026-09-05
-2027-01-01,oats,Yulaf ezmesi,bread_cereals,105.2662,1.0,12,14,2026-09-05
-2027-01-01,breakfast_cereal,Kahvaltılık gevrek,bread_cereals,138.0181,1.0,20,24,2026-09-05
-2027-01-01,semolina,İrmik,bread_cereals,125.3975,1.0,9,13,2026-09-05
-2027-01-01,beef_mince,Dana kıyma,meat,109.582,1.0,7,7,2026-09-05
-2027-01-01,beef_cubes,Dana kuşbaşı / sote,meat,113.8164,1.0,8,8,2026-09-05
+2027-01-01,pasta_spaghetti,Spagetti makarna,bread_cereals,112.8297,1.0,10,10,2026-09-05
+2027-01-01,pasta_other,Diğer makarna,bread_cereals,111.6593,1.0,19,24,2026-09-05
+2027-01-01,vermicelli,Şehriye,bread_cereals,110.4855,1.0,16,18,2026-09-05
+2027-01-01,oats,Yulaf ezmesi,bread_cereals,109.8423,1.0,12,14,2026-09-05
+2027-01-01,breakfast_cereal,Kahvaltılık gevrek,bread_cereals,138.0181,0.95,19,24,2026-09-05
+2027-01-01,semolina,İrmik,bread_cereals,123.1705,1.0,9,13,2026-09-05
+2027-01-01,beef_mince,Dana kıyma,meat,112.6914,0.8571,6,7,2026-09-05
+2027-01-01,beef_cubes,Dana kuşbaşı / sote,meat,119.4256,0.875,7,8,2026-09-05
 2027-01-01,chicken_breast,Tavuk göğüs,meat,,0.0,0,0,
 2027-01-01,chicken_thigh,Tavuk but / baget,meat,,0.2,1,5,2026-09-07
-2027-01-01,whole_chicken,Bütün piliç,meat,100.6347,1.0,13,13,2026-09-05
+2027-01-01,whole_chicken,Bütün piliç,meat,103.192,0.9231,12,13,2026-09-05
 2027-01-01,turkey,Hindi eti,meat,,0.2,1,5,2026-09-05
 2027-01-01,sucuk,Sucuk,meat,103.332,1.0,23,24,2026-09-05
-2027-01-01,salami,Salam,meat,105.0329,1.0,21,21,2026-09-05
+2027-01-01,salami,Salam,meat,106.4958,1.0,21,21,2026-09-05
 2027-01-01,sausage,Sosis,meat,100.7816,1.0,19,22,2026-09-05
 2027-01-01,meatballs,Köfte,meat,96.752,1.0,11,13,2026-09-05
 2027-01-01,tuna,Ton balığı,fish,88.4966,1.0,17,15,2026-09-05
 2027-01-01,sardine,Konserve sardalya,fish,,0.0,0,1,
 2027-01-01,smoked_salmon,Somon füme,fish,96.9355,1.0,4,2,2026-09-05
-2027-01-01,salmon,Somon fileto,fish,120.4638,1.0,5,3,2026-09-05
+2027-01-01,salmon,Somon fileto,fish,120.4638,0.8,4,3,2026-09-05
 2027-01-01,frozen_fish,Dondurulmuş balık,fish,95.7678,1.0,8,6,2026-09-05
 2027-01-01,fish_fingers,Balık parmak,fish,,0.0,0,0,
-2027-01-01,milk,İçme sütü,dairy_eggs,107.602,1.0,16,22,2026-09-05
+2027-01-01,milk,İçme sütü,dairy_eggs,107.6785,1.0,16,22,2026-09-05
 2027-01-01,milk_lactosefree,Laktozsuz süt,dairy_eggs,103.7556,1.0,11,15,2026-09-05
 2027-01-01,yogurt,Yoğurt,dairy_eggs,103.7411,1.0,11,19,2026-09-05
 2027-01-01,strained_yogurt,Süzme yoğurt,dairy_eggs,113.1846,1.0,9,10,2026-09-05
-2027-01-01,ayran,Ayran,dairy_eggs,104.2135,1.0,23,22,2026-09-05
-2027-01-01,kefir,Kefir,dairy_eggs,103.0112,1.0,16,19,2026-09-05
-2027-01-01,white_cheese,Beyaz peynir,dairy_eggs,108.7558,1.0,15,23,2026-09-05
+2027-01-01,ayran,Ayran,dairy_eggs,104.7211,1.0,23,22,2026-09-05
+2027-01-01,kefir,Kefir,dairy_eggs,103.3253,0.9375,15,19,2026-09-05
+2027-01-01,white_cheese,Beyaz peynir,dairy_eggs,110.8122,1.0,15,23,2026-09-05
 2027-01-01,kasar,Kaşar peyniri,dairy_eggs,110.7694,1.0,20,22,2026-09-05
-2027-01-01,labneh,Labne,dairy_eggs,104.9159,1.0,22,20,2026-09-05
-2027-01-01,cream_cheese,Krem peynir,dairy_eggs,106.327,1.0,16,13,2026-09-05
-2027-01-01,mozzarella,Mozzarella,dairy_eggs,101.1426,1.0,6,6,2026-09-05
-2027-01-01,eggs,Yumurta,dairy_eggs,113.5279,1.0,21,18,2026-09-05
-2027-01-01,cream,Krema,dairy_eggs,112.7093,1.0,17,20,2026-09-05
-2027-01-01,sunflower_oil,Ayçiçek yağı,oils_fats,93.9872,1.0,23,21,2026-09-05
-2027-01-01,olive_oil,Zeytinyağı,oils_fats,88.5929,1.0,22,21,2026-09-05
+2027-01-01,labneh,Labne,dairy_eggs,105.9851,0.9545,21,20,2026-09-05
+2027-01-01,cream_cheese,Krem peynir,dairy_eggs,107.1687,1.0,16,13,2026-09-05
+2027-01-01,mozzarella,Mozzarella,dairy_eggs,101.1426,0.8333,5,6,2026-09-05
+2027-01-01,eggs,Yumurta,dairy_eggs,116.0558,0.8571,18,18,2026-09-05
+2027-01-01,cream,Krema,dairy_eggs,113.5063,1.0,17,20,2026-09-05
+2027-01-01,sunflower_oil,Ayçiçek yağı,oils_fats,94.1791,1.0,23,21,2026-09-05
+2027-01-01,olive_oil,Zeytinyağı,oils_fats,88.4735,1.0,22,21,2026-09-05
 2027-01-01,butter,Tereyağı,oils_fats,101.0285,1.0,23,20,2026-09-05
-2027-01-01,margarine,Margarin,oils_fats,104.6351,1.0,20,21,2026-09-05
+2027-01-01,margarine,Margarin,oils_fats,107.4088,1.0,20,21,2026-09-05
 2027-01-01,corn_oil,Mısırözü yağı,oils_fats,,0.0,0,1,
 2027-01-01,banana,Muz,fruit,108.1569,1.0,2,2,2026-09-05
-2027-01-01,apple,Elma,fruit,86.5706,1.0,4,5,2026-09-05
-2027-01-01,orange,Portakal,fruit,,0.0,0,2,2026-09-05
-2027-01-01,mandarin,Mandalina,fruit,99.9227,1.0,2,2,2026-10-29
+2027-01-01,apple,Elma,fruit,88.9446,1.0,4,5,2026-09-05
+2027-01-01,orange,Portakal,fruit,,0.5,1,2,2026-09-05
+2027-01-01,mandarin,Mandalina,fruit,104.7326,1.0,2,2,2026-10-29
 2027-01-01,lemon,Limon,fruit,,0.6667,2,3,2026-09-05
-2027-01-01,pear,Armut,fruit,74.5217,1.0,2,2,2026-09-05
+2027-01-01,pear,Armut,fruit,86.1984,1.0,2,2,2026-09-05
 2027-01-01,peach,Şeftali,fruit,100.0,1.0,2,2,2026-12-10
-2027-01-01,grape,Üzüm,fruit,100.5473,1.0,4,6,2026-09-05
+2027-01-01,grape,Üzüm,fruit,100.5473,0.75,3,6,2026-09-05
 2027-01-01,watermelon,Karpuz,fruit,66.3421,1.0,3,3,2026-09-05
-2027-01-01,melon,Kavun,fruit,110.0853,1.0,7,8,2026-09-05
+2027-01-01,melon,Kavun,fruit,110.0853,0.8571,6,8,2026-09-05
 2027-01-01,strawberry,Çilek,fruit,,0.0,0,0,
 2027-01-01,kiwi,Kivi,fruit,,0.0,0,0,
-2027-01-01,avocado,Avokado,fruit,,0.5,1,2,2026-09-06
+2027-01-01,avocado,Avokado,fruit,55.8144,1.0,2,2,2026-09-06
 2027-01-01,tomato,Domates,vegetables,169.7922,1.0,7,9,2026-09-05
 2027-01-01,cherry_tomato,Cherry domates,vegetables,,0.0,0,0,
 2027-01-01,cucumber,Salatalık,vegetables,222.9619,1.0,3,3,2026-09-05
@@ -15418,23 +15418,23 @@ date,type_id,label,group,index,coverage,skus,baseline_skus,baseline_date
 2027-01-01,sugar,Toz şeker,sugar_snacks,108.6966,1.0,20,21,2026-09-05
 2027-01-01,honey,Bal,sugar_snacks,107.8837,1.0,12,12,2026-09-05
 2027-01-01,jam,Reçel,sugar_snacks,94.3478,1.0,22,24,2026-09-05
-2027-01-01,chocolate,Çikolata,sugar_snacks,98.4868,1.0,21,24,2026-09-05
-2027-01-01,biscuits,Bisküvi,sugar_snacks,105.4731,1.0,13,21,2026-09-05
-2027-01-01,wafer,Gofret,sugar_snacks,108.5286,1.0,10,21,2026-09-05
-2027-01-01,chips,Patates cipsi,sugar_snacks,100.8675,1.0,20,22,2026-09-05
-2027-01-01,nuts,Kuruyemiş,sugar_snacks,92.1189,1.0,16,15,2026-09-05
+2027-01-01,chocolate,Çikolata,sugar_snacks,98.8786,1.0,21,24,2026-09-05
+2027-01-01,biscuits,Bisküvi,sugar_snacks,107.6162,1.0,13,21,2026-09-05
+2027-01-01,wafer,Gofret,sugar_snacks,114.3937,0.9,9,21,2026-09-05
+2027-01-01,chips,Patates cipsi,sugar_snacks,115.029,0.9,18,22,2026-09-05
+2027-01-01,nuts,Kuruyemiş,sugar_snacks,96.0246,0.8125,13,15,2026-09-05
 2027-01-01,icecream,Dondurma,sugar_snacks,106.4843,1.0,10,20,2026-09-07
-2027-01-01,halva,Helva,sugar_snacks,90.073,1.0,16,16,2026-09-05
-2027-01-01,spread,Kakaolu fındık kreması,sugar_snacks,98.6244,1.0,20,21,2026-09-05
-2027-01-01,candy,Şekerleme,sugar_snacks,,0.4615,6,15,2026-09-05
-2027-01-01,tomato_paste,Salça,other_food,96.9572,1.0,19,25,2026-09-05
-2027-01-01,lentils,Mercimek,other_food,99.8356,1.0,22,22,2026-09-05
+2027-01-01,halva,Helva,sugar_snacks,90.073,0.9375,15,16,2026-09-05
+2027-01-01,spread,Kakaolu fındık kreması,sugar_snacks,99.2139,1.0,20,21,2026-09-05
+2027-01-01,candy,Şekerleme,sugar_snacks,,0.3846,5,15,2026-09-05
+2027-01-01,tomato_paste,Salça,other_food,96.6663,1.0,19,25,2026-09-05
+2027-01-01,lentils,Mercimek,other_food,101.3427,1.0,22,22,2026-09-05
 2027-01-01,beans,Kuru fasulye,other_food,112.6618,1.0,18,24,2026-09-05
-2027-01-01,chickpeas,Nohut,other_food,93.686,1.0,17,19,2026-09-05
+2027-01-01,chickpeas,Nohut,other_food,94.6253,1.0,17,19,2026-09-05
 2027-01-01,canned_veg,Konserve sebze,other_food,105.4701,1.0,5,5,2026-09-05
 2027-01-01,soup,Hazır çorba,other_food,86.832,1.0,20,21,2026-09-05
 2027-01-01,ketchup,Ketçap,other_food,97.6346,1.0,21,21,2026-09-05
-2027-01-01,mayonnaise,Mayonez,other_food,85.8361,1.0,21,22,2026-09-05
+2027-01-01,mayonnaise,Mayonez,other_food,85.8361,0.9524,20,22,2026-09-05
 2027-01-01,salt,Tuz,other_food,98.546,1.0,10,16,2026-09-05
 2027-01-01,vinegar,Sirke,other_food,79.6711,1.0,22,19,2026-09-05
 2027-01-01,black_tea,Siyah çay,drinks,112.7665,1.0,20,22,2026-09-05
@@ -15447,25 +15447,25 @@ date,type_id,label,group,index,coverage,skus,baseline_skus,baseline_date
 2027-01-01,mineral_water,Maden suyu,drinks,100.1742,1.0,21,19,2026-09-05
 2027-01-01,water,İçme suyu,drinks,93.2181,1.0,21,20,2026-09-05
 2027-01-01,energy_drink,Enerji içeceği,drinks,97.0542,1.0,19,21,2026-09-05
-2027-01-01,soda,Gazoz,drinks,96.4652,1.0,20,17,2026-09-05
+2027-01-01,soda,Gazoz,drinks,96.8246,1.0,20,17,2026-09-05
 2027-01-01,dish_liquid,Elde bulaşık deterjanı,household_cleaning,92.9294,1.0,16,18,2026-09-05
-2027-01-01,dishwasher_tabs,Bulaşık makinesi tableti,household_cleaning,97.1383,1.0,10,10,2026-09-05
-2027-01-01,laundry_powder,Toz çamaşır deterjanı,household_cleaning,98.957,1.0,11,13,2026-12-10
-2027-01-01,laundry_liquid,Sıvı çamaşır deterjanı,household_cleaning,97.8589,1.0,21,23,2026-09-05
-2027-01-01,softener,Yumuşatıcı,household_cleaning,95.6643,1.0,12,11,2026-09-05
+2027-01-01,dishwasher_tabs,Bulaşık makinesi tableti,household_cleaning,98.6473,1.0,10,10,2026-09-05
+2027-01-01,laundry_powder,Toz çamaşır deterjanı,household_cleaning,98.957,0.9091,10,13,2026-12-10
+2027-01-01,laundry_liquid,Sıvı çamaşır deterjanı,household_cleaning,98.6563,1.0,21,23,2026-09-05
+2027-01-01,softener,Yumuşatıcı,household_cleaning,93.214,1.0,12,11,2026-09-05
 2027-01-01,bleach,Çamaşır suyu,household_cleaning,105.0261,1.0,17,18,2026-09-05
 2027-01-01,surface_cleaner,Yüzey temizleyici,household_cleaning,77.2945,1.0,22,20,2026-09-05
-2027-01-01,garbage_bags,Çöp torbası,household_cleaning,91.2484,1.0,23,23,2026-09-05
+2027-01-01,garbage_bags,Çöp torbası,household_cleaning,96.2069,0.9565,22,23,2026-09-05
 2027-01-01,sponge,Bulaşık süngeri,household_cleaning,89.7104,1.0,16,18,2026-09-05
 2027-01-01,cleaning_cloth,Temizlik bezi,household_cleaning,106.9936,1.0,9,9,2026-09-05
 2027-01-01,shampoo,Şampuan,personal_paper,85.5522,1.0,21,21,2026-09-05
 2027-01-01,shower_gel,Duş jeli,personal_paper,84.9827,1.0,22,28,2026-09-05
 2027-01-01,soap_liquid,Sıvı sabun,personal_paper,125.2544,1.0,19,20,2026-09-05
-2027-01-01,soap_bar,Kalıp sabun,personal_paper,98.5468,1.0,24,22,2026-09-05
-2027-01-01,toothpaste,Diş macunu,personal_paper,102.7534,1.0,24,21,2026-09-05
-2027-01-01,toothbrush,Diş fırçası,personal_paper,84.9316,1.0,23,24,2026-09-05
+2027-01-01,soap_bar,Kalıp sabun,personal_paper,99.2513,1.0,24,22,2026-09-05
+2027-01-01,toothpaste,Diş macunu,personal_paper,107.7754,1.0,24,21,2026-09-05
+2027-01-01,toothbrush,Diş fırçası,personal_paper,95.1519,1.0,23,24,2026-09-05
 2027-01-01,deodorant,Deodorant,personal_paper,66.806,1.0,24,22,2026-09-05
 2027-01-01,toilet_paper,Tuvalet kağıdı,personal_paper,108.6515,1.0,20,21,2026-09-05
-2027-01-01,paper_towel,Kağıt havlu,personal_paper,98.1901,1.0,20,20,2026-09-05
-2027-01-01,wet_wipes,Islak mendil,personal_paper,107.3293,1.0,8,8,2026-09-05
+2027-01-01,paper_towel,Kağıt havlu,personal_paper,98.6935,1.0,20,20,2026-09-05
+2027-01-01,wet_wipes,Islak mendil,personal_paper,110.3686,1.0,8,8,2026-09-05
 2027-01-01,tissues,Kağıt mendil,personal_paper,95.0869,1.0,10,11,2026-09-05
