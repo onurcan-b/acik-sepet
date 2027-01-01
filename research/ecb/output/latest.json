@@ -1,0 +1,27 @@
+{
+  "method": "ECB-inspired matched-store-SKU month-on-month repricing proxy",
+  "source": "Açık Sepet v0.4 snapshots from main; no independent scraping",
+  "excluded_v_shaped_reduction_quote_days": 6469,
+  "provisional": true,
+  "quality_warning": "Large jumps may be promotion starts/ends or source errors; the dataset cannot independently identify active promotions.",
+  "large_moves_20pct_share_unfiltered": 2.267,
+  "latest": {
+    "as_of": "2027-01-01",
+    "month": "2027-01",
+    "comparable_quotes": 2072,
+    "category_coverage_pct": 100.0,
+    "breadth_10pct_food_pct": 0.0,
+    "up_vs_prior_month_same_day_pp": -3.7561,
+    "prior_month_comparison_date": "2026-12-01",
+    "up_frequency_pct": 2.0266,
+    "down_frequency_pct": 0.5477,
+    "unchanged_frequency_pct": 97.4257,
+    "net_change_pct": 0.4871,
+    "avg_increase_pct": 24.7524,
+    "avg_decrease_pct": -13.2608,
+    "food_up_frequency_pct": 2.1551,
+    "food_down_frequency_pct": 0.5397,
+    "food_avg_increase_pct": 24.2422,
+    "food_avg_decrease_pct": -9.7844
+  }
+}
