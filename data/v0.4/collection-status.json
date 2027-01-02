@@ -1,10 +1,10 @@
 {
-  "date": "2027-01-01",
-  "checked_at": "2027-01-01T16:54:10.626255+03:00",
-  "status": "published_with_retained_types",
+  "date": "2027-01-02",
+  "checked_at": "2027-01-02T05:10:28.108041+03:00",
+  "status": "published",
   "errors": [],
-  "source_updated_today": 1559,
-  "observed_skus": 1573,
+  "source_updated_today": 0,
+  "observed_skus": 1584,
   "recovered_types": [],
   "recovery": [],
   "observed_by_type": {
@@ -96,7 +96,7 @@
     "halva": 18,
     "spread": 20,
     "candy": 7,
-    "tomato_paste": 19,
+    "tomato_paste": 24,
     "lentils": 22,
     "beans": 18,
     "chickpeas": 17,
@@ -119,7 +119,7 @@
     "soda": 20,
     "dish_liquid": 17,
     "dishwasher_tabs": 10,
-    "laundry_powder": 10,
+    "laundry_powder": 11,
     "laundry_liquid": 21,
     "softener": 12,
     "bleach": 17,
@@ -129,7 +129,7 @@
     "cleaning_cloth": 6,
     "shampoo": 22,
     "shower_gel": 28,
-    "soap_liquid": 19,
+    "soap_liquid": 24,
     "soap_bar": 24,
     "toothpaste": 24,
     "toothbrush": 23,
@@ -138,55 +138,5 @@
     "paper_towel": 21,
     "wet_wipes": 8,
     "tissues": 10
-  },
-  "retained_same_day_types": [
-    {
-      "type_id": "strained_yogurt",
-      "label": "Süzme yoğurt",
-      "reason": "Same-day coverage regression for strained_yogurt: 9 -> 7",
-      "new_observed_skus": 7,
-      "retained_skus": 9,
-      "collected_at": [
-        "2027-01-01T04:58:26.748789+03:00",
-        "2027-01-01T04:58:26.748801+03:00",
-        "2027-01-01T04:58:26.748804+03:00",
-        "2027-01-01T04:58:26.748807+03:00",
-        "2027-01-01T04:58:26.748809+03:00",
-        "2027-01-01T04:58:26.748811+03:00",
-        "2027-01-01T04:58:26.748813+03:00",
-        "2027-01-01T04:58:26.748815+03:00",
-        "2027-01-01T04:58:26.748817+03:00"
-      ]
-    },
-    {
-      "type_id": "parsley",
-      "label": "Maydanoz",
-      "reason": "Same-day coverage regression for parsley: 2 -> 1",
-      "new_observed_skus": 1,
-      "retained_skus": 2,
-      "collected_at": [
-        "2027-01-01T04:59:56.739694+03:00",
-        "2027-01-01T04:59:56.739706+03:00"
-      ]
-    },
-    {
-      "type_id": "cleaning_cloth",
-      "label": "Temizlik bezi",
-      "reason": "Same-day coverage regression for cleaning_cloth: 9 -> 6",
-      "new_observed_skus": 6,
-      "retained_skus": 9,
-      "collected_at": [
-        "2027-01-01T05:04:05.521987+03:00",
-        "2027-01-01T05:04:05.521999+03:00",
-        "2027-01-01T05:04:05.522002+03:00",
-        "2027-01-01T05:04:05.522004+03:00",
-        "2027-01-01T05:04:05.522006+03:00",
-        "2027-01-01T05:04:05.522008+03:00",
-        "2027-01-01T05:04:05.522011+03:00",
-        "2027-01-01T05:04:05.522013+03:00",
-        "2027-01-01T05:04:05.522015+03:00"
-      ]
-    }
-  ],
-  "published_skus": 1579
+  }
 }
